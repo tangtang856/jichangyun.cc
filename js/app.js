@@ -293,4 +293,98 @@
       selectRegion(keys[idx], false);
     }, 3400);
   }
+
+  // Generic copy handler for contact channels (Gmail / Telegram)
+  document.addEventListener("click", function (e) {
+    var copyBtn = e.target.closest ? e.target.closest("[data-copy-text]") : null;
+    if (!copyBtn) return;
+    var val = copyBtn.getAttribute("data-copy-text");
+    var label = copyBtn.getAttribute("data-copy-label") || "内容";
+    if (!val) return;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(val).catch(function () {});
+    }
+    showToast("已复制" + label + "：" + val);
+  });
+
+  // Contact Us Modal ([data-open-contact])
+  function ensureContactModal() {
+    var existing = document.getElementById("contact-modal");
+    if (existing) return existing;
+    var modal = document.createElement("div");
+    modal.id = "contact-modal";
+    modal.className = "search-backdrop";
+    modal.setAttribute("role", "dialog");
+    modal.setAttribute("aria-modal", "true");
+    modal.setAttribute("aria-labelledby", "contact-dialog-title");
+    modal.innerHTML =
+      '<div class="contact-dialog">' +
+        '<div class="contact-modal-head">' +
+          '<div>' +
+            '<h2 id="contact-dialog-title" class="contact-modal-title">联络我们 · 商务合作与资料勘误</h2>' +
+            '<p class="contact-modal-sub">机场品牌收录与评测更新 · 推广商务合作 · 教程错误反馈</p>' +
+          '</div>' +
+          '<button id="contact-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button>' +
+        '</div>' +
+        '<div class="contact-modal-body">' +
+          '<div class="contact-channel-grid">' +
+            '<div class="contact-channel-card">' +
+              '<div class="contact-channel-top">' +
+                '<span class="icon-badge contact-icon-gmail" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>' +
+                '<span class="badge badge-warn">官方邮箱</span>' +
+              '</div>' +
+              '<div><strong style="color:var(--text-heading);font-size:0.95rem;">Gmail 电子邮箱</strong></div>' +
+              '<div class="contact-handle">xintangtang888@gmail.com</div>' +
+              '<div class="contact-channel-actions">' +
+                '<a class="btn btn-sm contact-btn-gmail" href="mailto:xintangtang888@gmail.com?subject=%E6%9C%BA%E5%9C%BA%E4%BA%91%E5%90%88%E4%BD%9C%E4%B8%8E%E5%92%A8%E8%AF%A2">发送 Gmail</a>' +
+                '<button type="button" class="btn btn-outline btn-sm" data-copy-text="xintangtang888@gmail.com" data-copy-label="Gmail 邮箱">复制邮箱</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="contact-channel-card">' +
+              '<div class="contact-channel-top">' +
+                '<span class="icon-badge contact-icon-tg" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></span>' +
+                '<span class="badge badge-blue">即时沟通</span>' +
+              '</div>' +
+              '<div><strong style="color:var(--text-heading);font-size:0.95rem;">Telegram 官方号</strong></div>' +
+              '<div class="contact-handle">@xintangtang</div>' +
+              '<div class="contact-channel-actions">' +
+                '<a class="btn btn-sm contact-btn-tg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">联系 Telegram</a>' +
+                '<button type="button" class="btn btn-outline btn-sm" data-copy-text="@xintangtang" data-copy-label="Telegram 账号">复制账号</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+          '<p style="margin:0;font-size:0.82rem;color:var(--text-muted);line-height:1.6;">受理说明：支持品牌测速档案提交、套餐价格变动勘误与站内推广商务对接；通常于 24 小时内予以回复。本站为独立技术资讯门户，不直接代销套餐或处理第三方账户售后。</p>' +
+        '</div>' +
+        '<div class="contact-modal-foot">' +
+          '<span>机场云编辑与商务对接团队 · jichangyun.cc</span>' +
+          '<a href="' + rootPrefix + 'contact/index.html" style="font-weight:700;">查看完整联系页面 →</a>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(modal);
+
+    var closeEl = modal.querySelector("#contact-close-btn");
+    if (closeEl) {
+      closeEl.addEventListener("click", function () {
+        modal.classList.remove("open");
+      });
+    }
+    modal.addEventListener("click", function (ev) {
+      if (ev.target === modal) modal.classList.remove("open");
+    });
+    return modal;
+  }
+
+  document.addEventListener("click", function (e) {
+    var openContact = e.target.closest ? e.target.closest("[data-open-contact]") : null;
+    if (!openContact) return;
+    var modal = ensureContactModal();
+    modal.classList.add("open");
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") {
+      var cm = document.getElementById("contact-modal");
+      if (cm) cm.classList.remove("open");
+    }
+  });
 })();
