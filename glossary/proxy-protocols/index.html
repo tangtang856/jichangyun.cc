@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VPN 与机场常见协议解析：Shadowsocks、Trojan、VMess 与 VLESS 对比 - 机场云</title>
+  <meta name="description" content="对比主流 VPN 与机场代理协议 Shadowsocks (SS)、Trojan、VMess 与 VLESS 的特点、加密开销及客户端支持情况。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://jichangyun.cc/glossary/proxy-protocols/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangyun.cc/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "知识百科", "item": "https://jichangyun.cc/glossary/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "常见代理协议", "item": "https://jichangyun.cc/glossary/proxy-protocols/index.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "常见 VPN 与机场代理协议解析：SS、Trojan 与 VLESS 差异",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "author": { "@type": "Organization", "name": "机场云编辑部" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">云</span><span>机场云</span><span class="brand-sub">jichangyun.cc</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="btn btn-outline btn-sm" data-open-search>站内搜索</button><button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav">菜单</button></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">知识百科</a><span>/</span><span>常见代理协议</span></nav>
+      <h1>常见 VPN 与机场代理协议解析：SS、Trojan 与 VLESS 差异</h1>
+      <div class="page-meta"><span>分类：传输协议</span><span>更新：2026-12-02</span></div>
+    </div>
+  </section>
+
+  <main class="container content-layout">
+    <article class="prose">
+      <h2>四大常见代理协议对比</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>协议名称</th><th>核心特征</th><th>常见使用场景</th></tr></thead>
+          <tbody>
+            <tr><td>Shadowsocks (SS)</td><td>轻量、开销极低、全平台客户端兼容最好</td><td>IEPL/IPLC 专线机场主力协议（如 FlyingBird、TAG、FlowerCloud）</td></tr>
+            <tr><td>Trojan</td><td>直接依托 TLS 加密伪装成常见 HTTPS 流量</td><td>中转机场或直连环境抗检测</td></tr>
+            <tr><td>VMess</td><td>V2Ray 体系经典加密协议，依赖准确系统时间</td><td>部分传统 V2Ray 服务与跨平台客户端</td></tr>
+            <tr><td>VLESS</td><td>去掉重复加密开销，常配合 Reality/TLS 使用</td><td>新内核（Mihomo / sing-box / v2rayNG）支持良好</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>在实际使用时，不同协议的客户端支持略有差异，请参考<a href="../../guides/windows/index.html">Windows 教程</a>、<a href="../../guides/android/index.html">Android 教程</a>与<a href="../../guides/macos/index.html">macOS 教程</a>，优先使用支持多协议的现代内核（如 Clash Verge Rev / Mihomo 或 sing-box）。</p>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>对应教程</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../guides/windows/index.html">Windows 客户端配置</a></li>
+          <li><a href="../../guides/android/index.html">Android 客户端配置</a></li>
+          <li><a href="../../guides/ios/index.html">iOS 客户端配置</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
+  <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
+  <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+Keyword,Intent,Target URL,Page Type,Priority,Title,H1
+"机场推荐,梯子推荐,vpn推荐,vpn机场",Transactional/Commercial Investigation,https://jichangyun.cc/index.html,Pillar Home,P0,2026 机场推荐与梯子选购指南｜透明资料库与多维对比 - 机场云,2026 机场推荐与梯子选购指南：公开资料核验与多维对比
+vpn推荐,Commercial Investigation,https://jichangyun.cc/recommend/index.html,Category Hub,P0,按场景筛选机场推荐与 VPN 方案｜六大使用需求专题 - 机场云,按使用场景筛选机场与 VPN 推荐方案
+性价比机场,Commercial Investigation,https://jichangyun.cc/recommend/budget/index.html,Cluster Page,P0,低预算与高性价比机场推荐｜按量计费与平价套餐解析 - 机场云,低预算与高性价比机场推荐方案
+高端专线机场,Commercial Investigation,https://jichangyun.cc/recommend/premium/index.html,Cluster Page,P1,高端专线机场推荐｜IEPL 内网专线与多地区节点方案 - 机场云,高端 IEPL 专线机场推荐与适用评估
+新手梯子推荐,Informational/Commercial,https://jichangyun.cc/recommend/beginner/index.html,Cluster Page,P0,新手梯子与入门机场推荐｜低试错门槛与客户端上手指南 - 机场云,新手梯子与入门机场推荐：降低试错成本的选择思路
+稳定 vpn机场,Commercial Investigation,https://jichangyun.cc/recommend/stable/index.html,Cluster Page,P1,晚高峰稳定机场与线路架构参考｜双入口与专线对比 - 机场云,追求稳定性如何选机场与 VPN 线路架构
+AI 机场节点,Commercial/Informational,https://jichangyun.cc/recommend/ai/index.html,Cluster Page,P0,AI 工具适用机场节点筛选｜ChatGPT 与 Claude 地区及原生 IP 说明 - 机场云,AI 服务适用机场节点筛选与地区兼容说明
+流媒体机场节点,Commercial/Informational,https://jichangyun.cc/recommend/streaming/index.html,Cluster Page,P1,流媒体解锁机场节点说明｜Netflix 与 Disney+ 地区支持核验 - 机场云,流媒体解锁机场节点说明与已核验资料汇总
+机场排行榜,Commercial Investigation,https://jichangyun.cc/ranking/index.html,Category Hub,P0,机场多维排行榜中心｜综合透明度、性价比、低预算与稳定性榜 - 机场云,2026 机场多维排行榜中心（基于公开核验资料）
+综合机场推荐,Commercial Investigation,https://jichangyun.cc/ranking/overall/index.html,Ranking Page,P0,2026 机场综合排行榜｜基于公开资料透明度与覆盖度评分 - 机场云,2026 机场综合排行榜（公开可核验维度评分）
+性价比机场排行,Commercial Investigation,https://jichangyun.cc/ranking/value/index.html,Ranking Page,P0,性价比机场排行榜｜每 GB 流量单价折算与计费周期对比 - 机场云,性价比机场排行榜：每 GB 单价自动折算对比
+平价机场排行,Commercial Investigation,https://jichangyun.cc/ranking/budget/index.html,Ranking Page,P1,低预算机场门槛排行｜按起步价格与按量门槛排序 - 机场云,低预算机场门槛排行：按最低入手成本排序
+稳定线路机场排行,Commercial Investigation,https://jichangyun.cc/ranking/stable/index.html,Ranking Page,P1,稳定架构机场参考榜｜IEPL/IPLC 专线与 CN2 GIA 机制对比 - 机场云,稳定架构机场参考榜：专线与基础设施透明度对比
+机场对比,Comparison Tool,https://jichangyun.cc/compare/index.html,Interactive Tool,P0,机场横向比较工具｜支持 2-4 家套餐价格、每 GB 成本与协议对比 - 机场云,机场横向比较工具：套餐价格、节点与协议逐项对比
+机场资料库,Directory Hub,https://jichangyun.cc/airport/index.html,Directory Hub,P1,机场资料档案库｜已核验品牌官方套餐、协议与节点地区汇总 - 机场云,机场资料档案库：公开套餐与技术参数汇总
+Just My Socks 套餐价格,Navigational/Informational,https://jichangyun.cc/airport/just-my-socks/index.html,Brand Profile,P1,Just My Socks 官网套餐价格、CN2 GIA 线路与参数资料 - 机场云,Just My Socks 套餐价格与官方技术参数档案
+魔戒机场套餐价格,Navigational/Informational,https://jichangyun.cc/airport/mojie/index.html,Brand Profile,P1,魔戒机场 MoJie 按量计费套餐价格与不限时长资料 - 机场云,魔戒机场（MoJie）按量计费套餐与技术参数档案
+TAG机场套餐节点,Navigational/Informational,https://jichangyun.cc/airport/tag/index.html,Brand Profile,P1,TAG 机场（TAGInternet）IEPL 专线套餐与全球节点资料 - 机场云,TAG 机场（TAGInternet）套餐规格与节点覆盖档案
+FlyingBird 飞鸟机场资料,Navigational/Informational,https://jichangyun.cc/airport/flyingbird/index.html,Brand Profile,P1,FlyingBird 飞鸟机场月付套餐、IPLC 专线与客户端支持资料 - 机场云,FlyingBird 飞鸟机场套餐规格与线路参数档案
+FlowerCloud 花云机场资料,Navigational/Informational,https://jichangyun.cc/airport/flowercloud/index.html,Brand Profile,P1,FlowerCloud 花云机场套餐价格、双入口专线与订阅机制资料 - 机场云,FlowerCloud 花云机场套餐规格与安全机制档案
+机场评测汇总,Review Hub,https://jichangyun.cc/review/index.html,Review Hub,P1,独立机场评测与适用性分析汇总｜区分公开资料与未核实项 - 机场云,独立机场评测与适用性分析汇总
+Just My Socks 评测,Review/Investigation,https://jichangyun.cc/review/just-my-socks/index.html,Review Page,P1,Just My Socks 怎么样？CN2 GIA 线路优势、局限与购买注意事项 - 机场云,Just My Socks 独立分析：优势局限与适用人群评估
+魔戒机场评测,Review/Investigation,https://jichangyun.cc/review/mojie/index.html,Review Page,P1,魔戒机场怎么样？按量计费适合哪些人及风险注意事项 - 机场云,魔戒机场（MoJie）独立分析：按量计费优缺点与风险提示
+TAG 机场评测,Review/Investigation,https://jichangyun.cc/review/tag/index.html,Review Page,P1,TAG 机场怎么样？多国家家宽节点定位、成本与购买前检查 - 机场云,TAG 机场独立分析：多地区节点价值与成本评估
+FlyingBird 飞鸟机场评测,Review/Investigation,https://jichangyun.cc/review/flyingbird/index.html,Review Page,P1,FlyingBird 飞鸟机场怎么样？IPLC 专线月付定位与优缺点分析 - 机场云,FlyingBird 飞鸟机场独立分析：月付梯队与适用场景
+FlowerCloud 花云机场评测,Review/Investigation,https://jichangyun.cc/review/flowercloud/index.html,Review Page,P1,FlowerCloud 花云机场怎么样？老牌 IEPL 专线特点与订阅机制解析 - 机场云,FlowerCloud 花云机场独立分析：架构特点与使用门槛
+代理客户端教程,Tutorial Hub,https://jichangyun.cc/guides/index.html,Tutorial Hub,P1,全平台机场客户端使用教程中心｜Windows、Android、iOS 与 macOS - 机场云,全平台机场节点客户端安装与订阅配置教程中心
+Windows 机场教程,How-To,https://jichangyun.cc/guides/windows/index.html,Tutorial Page,P1,Windows 电脑机场使用教程｜Clash Verge Rev 安装与节点导入指南 - 机场云,Windows 机场使用教程：Clash Verge Rev 配置与分流指南
+Android 机场教程,How-To,https://jichangyun.cc/guides/android/index.html,Tutorial Page,P1,Android 安卓手机机场教程｜Clash Meta 与 v2rayNG 节点导入步骤 - 机场云,Android 安卓机场节点配置教程：常见客户端上手指南
+iOS 机场教程,How-To,https://jichangyun.cc/guides/ios/index.html,Tutorial Page,P1,iPhone / iPad iOS 机场使用教程｜Shadowrocket 与 Stash 注意事项 - 机场云,iOS 苹果设备机场教程：外区账号与客户端配置流程
+macOS 机场教程,How-To,https://jichangyun.cc/guides/macos/index.html,Tutorial Page,P1,macOS Mac 电脑机场教程｜Clash Verge Rev 与 Surge 基础配置 - 机场云,macOS 机场使用教程：系统代理与 TUN 模式选择说明
+Clash Verge 进阶配置,How-To,https://jichangyun.cc/guides/clash-verge/index.html,Tutorial Page,P2,Clash Verge Rev 分流规则与延迟测试指南｜避免流量浪费 - 机场云,Clash Verge Rev 规则分流与节点切换实用设置
+机场选购攻略,Informational Hub,https://jichangyun.cc/blog/index.html,Blog Hub,P1,机场选购指南与避坑专栏｜计费逻辑、节点筛选与安全常识 - 机场云,机场选购指南与防踩坑资讯专栏
+如何选择机场,Informational,https://jichangyun.cc/blog/how-to-choose-airport/index.html,Guide Article,P0,新手如何挑选靠谱机场与梯子？五大核查维度拆解 - 机场云,新手如何挑选靠谱机场与梯子：五大客观核查维度
+机场流量单价怎么算,Informational,https://jichangyun.cc/blog/calculate-traffic-cost/index.html,Guide Article,P1,机场套餐划算吗？每 GB 成本、倍率折算与虚标识别方法 - 机场云,如何计算性价比机场的真实每 GB 流量成本
+月付机场与按量付费对比,Informational,https://jichangyun.cc/blog/monthly-vs-payg/index.html,Guide Article,P1,月付机场还是按量计费不限时好？不同使用频率方案对比 - 机场云,月付套餐与按量计费不限时套餐如何选择
+如何避坑跑路机场,Informational,https://jichangyun.cc/blog/avoid-scam-airports/index.html,Guide Article,P1,购买机场前必查清单：如何识别高风险跑路机场与钓鱼仿冒站 - 机场云,购买前必查：降低机场跑路与钓鱼网站风险的实用清单
+机场节点与 vpn节点 怎么选,Informational,https://jichangyun.cc/blog/ai-node-selection/index.html,Guide Article,P0,机场节点与 VPN 节点怎么选？香港、日本、美国节点用途与 AI 兼容解析 - 机场云,机场节点与 VPN 节点怎么选：地区差异与 AI 兼容解析
+机场与 VPN 术语百科,Informational Hub,https://jichangyun.cc/glossary/index.html,Glossary Hub,P1,机场节点与 VPN 基础知识百科｜专线、协议、倍率与原生 IP 解析 - 机场云,机场节点与 VPN 技术术语知识百科
+IEPL 与 IPLC 专线是什么,Informational,https://jichangyun.cc/glossary/iepl-iplc/index.html,Glossary Entry,P1,什么是 IEPL 和 IPLC 专线？内网专线与普通公网中转区别解析 - 机场云,什么是 IEPL 与 IPLC 专线：原理、优缺点与适用场景
+CN2 GIA 线路是什么,Informational,https://jichangyun.cc/glossary/cn2-gia/index.html,Glossary Entry,P1,什么是 CN2 GIA 线路？与普通 163 骨干网、CMI 线路的差异 - 机场云,CN2 GIA 线路解析：它为什么常用于美西与香港节点
+机场流量倍率是什么,Informational,https://jichangyun.cc/glossary/traffic-multiplier/index.html,Glossary Entry,P1,机场流量倍率是什么意思？0.2x、1x 与高倍率节点计费规则 - 机场云,机场节点流量倍率解析：避免套餐流量快速耗尽
+原生 IP 与家宽 IP 区别,Informational,https://jichangyun.cc/glossary/native-ip/index.html,Glossary Entry,P1,什么是原生 IP、广播 IP 与家宽 IP？流媒体和 AI 解锁为何看重它 - 机场云,原生 IP、广播 IP 与住宅家宽 IP 的区别及用途
+常见代理协议对比,Informational,https://jichangyun.cc/glossary/proxy-protocols/index.html,Glossary Entry,P1,vpn 与机场常见协议解析：Shadowsocks、Trojan、VMess 与 VLESS 对比 - 机场云,常见 VPN 与机场代理协议解析：SS、Trojan 与 VLESS 差异
+关于机场云,Trust/About,https://jichangyun.cc/about/index.html,Trust Page,P2,关于机场云 (jichangyun.cc)｜项目定位与资料整理原则 - 机场云,关于机场云（jichangyun.cc）
+联系方式,Trust/Contact,https://jichangyun.cc/contact/index.html,Trust Page,P2,联系我们｜纠错反馈、资料更新提交与商务说明 - 机场云,联系我们与资料纠错反馈
+编辑政策,Trust/Policy,https://jichangyun.cc/editorial-policy/index.html,Trust Page,P1,编辑政策与评分标准｜资料来源、核验流程与联盟披露 - 机场云,编辑政策、排行评分标准与资料核验规范
+隐私政策,Trust/Legal,https://jichangyun.cc/privacy-policy/index.html,Trust Page,P2,隐私政策｜静态站点数据收集说明与 Cookie 声明 - 机场云,隐私政策声明
+免责声明,Trust/Legal,https://jichangyun.cc/disclaimer/index.html,Trust Page,P2,免责声明｜网络合规提示、价格变动与非实测声明 - 机场云,免责声明与合规使用提示
+404 页面,Error,https://jichangyun.cc/404.html,Error Page,P3,页面未找到 (404) - 机场云,页面未找到（404）

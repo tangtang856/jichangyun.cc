@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Windows 电脑机场使用教程｜Clash Verge Rev 安装与节点导入指南 - 机场云</title>
+  <meta name="description" content="Windows 10/11 机场使用教程：如何安全下载 Clash Verge Rev、导入机场订阅链接、开启 Rule 规则分流及排查浏览器无法联网。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://jichangyun.cc/guides/windows/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangyun.cc/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://jichangyun.cc/guides/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "Windows 教程", "item": "https://jichangyun.cc/guides/windows/index.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Windows 机场使用教程：Clash Verge Rev 配置与分流指南",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "author": { "@type": "Organization", "name": "机场云编辑部" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">云</span><span>机场云</span><span class="brand-sub">jichangyun.cc</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a class="active" href="../index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="btn btn-outline btn-sm" data-open-search>站内搜索</button><button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav">菜单</button></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">使用教程</a><span>/</span><span>Windows 教程</span></nav>
+      <h1>Windows 机场使用教程：Clash Verge Rev 配置与分流指南</h1>
+      <div class="page-meta"><span>适用系统：Windows 10 / 11 (x64/ARM64)</span><span>更新：2026-12-02</span></div>
+    </div>
+  </section>
+
+  <main class="container content-layout">
+    <article class="prose">
+      <div class="callout callout-warn">
+        <div class="callout-title">安全下载提醒</div>
+        <p style="margin-bottom:0;">原版 Clash for Windows 已于 2023 年停止维护，请勿从搜索引擎第三方下载站下载来路不明的旧安装包。当前 Windows 主流开源选择为基于 Mihomo 内核的 <strong>Clash Verge Rev</strong>（请认准 GitHub 官方开源仓库或机场后台提供的核验镜像）。</p>
+      </div>
+
+      <h2>第一步：安装 Clash Verge Rev</h2>
+      <ol>
+        <li>根据电脑 CPU 架构选择安装程序（绝大多数台式机/笔记本选择 <code>x64-setup.exe</code>）。</li>
+        <li>安装完成后首次打开，若 Windows 防火墙弹出网络访问权限请求，允许专用与公用网络权限。</li>
+      </ol>
+
+      <h2>第二步：导入机场订阅链接</h2>
+      <ol>
+        <li>登录你购买的机场官网面板，复制 <strong>Clash 订阅链接</strong>（注意：如使用 FlowerCloud 花云，需先打开后台“订阅开关”）。</li>
+        <li>打开 Clash Verge Rev，进入左侧菜单 <strong>订阅（Profiles）</strong>。</li>
+        <li>将复制的 URL 粘贴到顶部输入框，点击 <strong>导入（Import）</strong>，随后点击刚出现的配置文件使其处于激活高亮状态。</li>
+      </ol>
+
+      <h2>第三步：选择节点与开启系统代理</h2>
+      <ol>
+        <li>进入左侧 <strong>代理（Proxies）</strong> 页面，确保顶部模式为 <strong>规则（Rule）</strong>，不要长期使用全局（Global），否则国内视频与系统更新会走代理消耗流量。</li>
+        <li>在节点列表中点击测速按钮（闪电/延迟图标），选择延迟适中、无高倍率标记的地区节点（用 ChatGPT 建议避开香港，选日/新/美节点）。</li>
+        <li>回到 <strong>设置（Settings）</strong>，打开 <strong>系统代理（System Proxy）</strong> 开关即可在浏览器正常访问。若命令行工具或游戏需要代理，可开启 TUN 模式。</li>
+      </ol>
+
+      <h2>常见问题排查</h2>
+      <ul>
+        <li><strong>导入订阅提示网络错误：</strong>检查系统时间是否准确，或确认机场备用域名是否能直连。</li>
+        <li><strong>关闭软件前忘记关系统代理导致断网：</strong>请正常通过托盘右键退出，或到 Windows 设置 → 网络和 Internet → 代理 中关闭手动代理服务器。</li>
+      </ul>
+
+      <p>关联知识：<a href="../../glossary/proxy-protocols/index.html">代理协议差异解析</a> · <a href="../clash-verge/index.html">Clash Verge 分流进阶</a> · <a href="../../recommend/beginner/index.html">新手入门推荐</a></p>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>其他平台教程</h3>
+        <ul class="sidebar-links">
+          <li><a href="index.html"><strong>Windows 教程（当前）</strong></a></li>
+          <li><a href="../android/index.html">Android 安卓教程</a></li>
+          <li><a href="../ios/index.html">iOS 苹果设备教程</a></li>
+          <li><a href="../macos/index.html">macOS 教程</a></li>
+          <li><a href="../clash-verge/index.html">Clash Verge 分流进阶</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
+  <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
+  <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clash Verge Rev 分流规则与延迟测试指南｜避免流量浪费 - 机场云</title>
+  <meta name="description" content="Clash Verge Rev 实用进阶教程：理解 Rule、Global 与 Direct 模式区别，正确进行延迟测速、定时更新订阅与排查网盘/视频偷跑流量。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://jichangyun.cc/guides/clash-verge/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangyun.cc/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://jichangyun.cc/guides/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "Clash Verge 进阶", "item": "https://jichangyun.cc/guides/clash-verge/index.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Clash Verge Rev 规则分流与节点切换实用设置",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "author": { "@type": "Organization", "name": "机场云编辑部" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">云</span><span>机场云</span><span class="brand-sub">jichangyun.cc</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a class="active" href="../index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="btn btn-outline btn-sm" data-open-search>站内搜索</button><button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav">菜单</button></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">使用教程</a><span>/</span><span>Clash Verge 进阶</span></nav>
+      <h1>Clash Verge Rev 规则分流与节点切换实用设置</h1>
+      <div class="page-meta"><span>适用平台：Windows / macOS / Linux</span><span>更新：2026-12-02</span></div>
+    </div>
+  </section>
+
+  <main class="container content-layout">
+    <article class="prose">
+      <h2>1. 选对代理模式：Rule vs Global vs Direct</h2>
+      <ul>
+        <li><strong>规则（Rule · 日常首选）：</strong>由机场或规则集自动判断，国内网站（微信、国内网盘、B 站、淘宝等）直连不耗流量；境外站点走选定节点。</li>
+        <li><strong>全局（Global · 仅排查故障用）：</strong>几乎所有连接都发往选定代理节点。若忘关此模式刷国内视频或下载 Steam 游戏，几十 GB 套餐流量很快就会耗光。</li>
+        <li><strong>直连（Direct）：</strong>全部流量不走代理，等同于暂时关闭代理。</li>
+      </ul>
+
+      <h2>2. 正确理解延迟测试</h2>
+      <p>Clash 默认的 URL-Test 延迟数值（例如 <code>180ms</code>）包含握手与目标测试 URL 响应时间，只适合用来判断<strong>节点是否连通以及横向对比节点响应快慢</strong>，不能直接等同于带宽下载速度。建议避开标注了 <code>2x / 3x</code> 等高倍率节点，除非明确需要该地区特定解锁。</p>
+
+      <h2>3. 防止软件内流量统计误解</h2>
+      <p>在客户端“连接（Connections）”面板中可以看到实时哪些进程走的是代理（PROXY）还是直连（DIRECT）。如果发现某国内下载软件走了 PROXY，说明它未命中直连规则或被强制全局，可及时切换回 Rule 或重启对应软件生效。</p>
+
+      <p>关联知识：<a href="../../glossary/traffic-multiplier/index.html">流量倍率详细解析</a> · <a href="../../recommend/ai/index.html">AI 域名单独分流思路</a></p>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>教程目录</h3>
+        <ul class="sidebar-links">
+          <li><a href="../windows/index.html">Windows 教程</a></li>
+          <li><a href="../android/index.html">Android 安卓教程</a></li>
+          <li><a href="../ios/index.html">iOS 苹果设备教程</a></li>
+          <li><a href="../macos/index.html">macOS 教程</a></li>
+          <li><a href="index.html"><strong>Clash Verge 进阶（当前）</strong></a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
+  <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
+  <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Android 安卓手机机场教程｜Clash Meta 与 v2rayNG 节点导入步骤 - 机场云</title>
+  <meta name="description" content="Android 安卓手机机场配置指南：Clash Meta for Android 与 v2rayNG 安装要点、订阅导入与电池后台保活设置。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://jichangyun.cc/guides/android/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangyun.cc/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://jichangyun.cc/guides/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "Android 教程", "item": "https://jichangyun.cc/guides/android/index.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Android 安卓机场节点配置教程：常见客户端上手指南",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "author": { "@type": "Organization", "name": "机场云编辑部" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">云</span><span>机场云</span><span class="brand-sub">jichangyun.cc</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a class="active" href="../index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="btn btn-outline btn-sm" data-open-search>站内搜索</button><button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav">菜单</button></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">使用教程</a><span>/</span><span>Android 教程</span></nav>
+      <h1>Android 安卓机场节点配置教程：常见客户端上手指南</h1>
+      <div class="page-meta"><span>适用系统：Android 8.0 及以上</span><span>更新：2026-12-02</span></div>
+    </div>
+  </section>
+
+  <main class="container content-layout">
+    <article class="prose">
+      <div class="callout callout-info">
+        <div class="callout-title">客户端选择建议</div>
+        <p style="margin-bottom:0;">希望获得完整国内外规则分流，优先使用 <strong>Clash Meta for Android</strong>（或 FlClash / Sing-box）；若机场主要提供 V2Ray/VLESS 通用订阅，<strong>v2rayNG</strong> 也是轻量可靠的选择。</p>
+      </div>
+
+      <h2>配置步骤（以 Clash Meta for Android 为例）</h2>
+      <ol>
+        <li><strong>安装客户端：</strong>从 GitHub 官方 Release 或 Google Play 核对签名安装 <code>arm64-v8a</code> 版本 APK。</li>
+        <li><strong>导入订阅：</strong>打开应用点击 <strong>配置</strong> → 右上角 <strong>+</strong> → <strong>从 URL 导入</strong>，填入名称并粘贴机场 Clash 订阅链接，点击右上角保存。</li>
+        <li><strong>激活并启动：</strong>选中刚保存的配置卡片，返回主界面点击顶部 <strong>已停止（点击启动）</strong>，系统提示“建立 VPN 连接请求”时点击确定。</li>
+        <li><strong>切换节点与模式：</strong>点击 <strong>代理</strong> 确认处于 <code>Rule</code> 模式，在策略组中选择延迟健康的节点。</li>
+      </ol>
+
+      <h2>安卓端防断连重要设置</h2>
+      <ul>
+        <li><strong>关闭省电限制：</strong>在手机系统设置 → 应用管理 → 找到客户端 → 电池设置改为“无限制 / 允许后台高耗电”，并在多任务界面给应用加锁，防止锁屏后系统杀掉 VPN 进程。</li>
+        <li><strong>校对系统时间：</strong>V2Ray/Trojan 等协议依赖准确时间，请开启网络自动同步时间。</li>
+      </ul>
+
+      <p>关联知识：<a href="../../glossary/traffic-multiplier/index.html">什么是流量倍率</a> · <a href="../../glossary/proxy-protocols/index.html">Shadowsocks 与 VLESS 协议区别</a></p>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>其他平台教程</h3>
+        <ul class="sidebar-links">
+          <li><a href="../windows/index.html">Windows 教程</a></li>
+          <li><a href="index.html"><strong>Android 教程（当前）</strong></a></li>
+          <li><a href="../ios/index.html">iOS 苹果设备教程</a></li>
+          <li><a href="../macos/index.html">macOS 教程</a></li>
+          <li><a href="../clash-verge/index.html">Clash Verge 分流进阶</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
+  <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
+  <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
+</body>
+</html>

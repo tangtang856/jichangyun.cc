@@ -1,0 +1,20 @@
+{
+  "name": "jichangyun-cc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "机场云 (jichangyun.cc) - 中文机场资讯、透明资料库与 Bing SEO 静态站点",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "audit:seo": "tsx scripts/audit-seo.ts",
+    "audit:links": "tsx scripts/check-links.ts",
+    "audit:content": "tsx scripts/validate-content.ts",
+    "qa": "tsx scripts/audit-seo.ts && tsx scripts/check-links.ts && tsx scripts/validate-content.ts",
+    "indexnow": "tsx scripts/indexnow.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

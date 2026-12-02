@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>什么是 IEPL 和 IPLC 专线？内网专线与普通公网中转区别解析 - 机场云</title>
+  <meta name="description" content="科普 IEPL（国际以太网专线）与 IPLC（国际专线电路）的技术含义、与普通公网中转的延迟稳定性差异，以及为何专线机场定价更高。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://jichangyun.cc/glossary/iepl-iplc/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangyun.cc/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "知识百科", "item": "https://jichangyun.cc/glossary/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "IEPL 与 IPLC 专线", "item": "https://jichangyun.cc/glossary/iepl-iplc/index.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "什么是 IEPL 与 IPLC 专线：原理、优缺点与适用场景",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "author": { "@type": "Organization", "name": "机场云编辑部" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">云</span><span>机场云</span><span class="brand-sub">jichangyun.cc</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="btn btn-outline btn-sm" data-open-search>站内搜索</button><button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav">菜单</button></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">知识百科</a><span>/</span><span>IEPL 与 IPLC 专线</span></nav>
+      <h1>什么是 IEPL 与 IPLC 专线：原理、优缺点与适用场景</h1>
+      <div class="page-meta"><span>分类：线路架构</span><span>更新：2026-12-02</span></div>
+    </div>
+  </section>
+
+  <main class="container content-layout">
+    <article class="prose">
+      <h2>基本定义</h2>
+      <p><strong>IPLC</strong>（International Private Leased Circuit，国际专线电路）与 <strong>IEPL</strong>（International Ethernet Private Line，国际以太网专线）本质上是运营商提供的点对点跨境内网链路（常见如深港、沪日物理链路）。</p>
+
+      <h2>与普通公网直连/中转有什么区别？</h2>
+      <ul>
+        <li><strong>绕开公网国际出口拥堵：</strong>普通公网数据包在晚高峰需与其他海量民用流量共同抢占国际出口带宽，容易出现延迟暴涨或高丢包；内网专线在端到端之间走独立预留通道，路由跳数少、抖动小。</li>
+        <li><strong>入口段依然依赖本地网络：</strong>用户从家里先连接国内入口服务器（如深圳、广州、上海），再经过内网专线到达香港或日本，因此多运营商双入口（如联通+移动）能进一步提升不同宽带用户的连接稳定度。</li>
+      </ul>
+
+      <h2>成本与选购建议</h2>
+      <p>内网专线的按 Mbps 采购成本远高于普通 VPS 公网流量，这也是为何 <a href="../../airport/tag/index.html">TAG 机场</a>、<a href="../../airport/flowercloud/index.html">FlowerCloud</a> 等全专线服务商通常定价高于纯公网机场。配合教程<a href="../../guides/clash-verge/index.html">开启 Rule 分流</a>可以只让必要流量走专线，避免浪费。</p>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>相关教程与榜单</h3>
+        <ul class="sidebar-links">
+          <li><a href="../../ranking/stable/index.html">稳定架构参考榜</a></li>
+          <li><a href="../../recommend/premium/index.html">高端专线推荐专题</a></li>
+          <li><a href="../cn2-gia/index.html">下一词条：CN2 GIA 线路</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
+  <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
+  <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
+</body>
+</html>
