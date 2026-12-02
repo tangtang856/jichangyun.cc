@@ -64,7 +64,7 @@ function generateSitemaps() {
     });
   }
 
-  const latestDate = indexable.reduce((max, item) => (item.lastmod > max ? item.lastmod : max), "2027-12-02");
+  const latestDate = indexable.reduce((max, item) => (item.lastmod > max ? item.lastmod : max), new Date().toISOString().slice(0, 10));
 
   const sitemapXml = [
     '<?xml version="1.0" encoding="UTF-8"?>',
