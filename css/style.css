@@ -785,13 +785,22 @@ code {
   border-radius: var(--radius-md); margin-bottom: 20px;
   box-shadow: var(--shadow-sm);
 }
-table { width: 100%; border-collapse: collapse; min-width: 660px; font-size: 0.875rem; }
-th, td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: middle; white-space: nowrap; }
+table { width: 100%; border-collapse: collapse; min-width: 0; font-size: 0.865rem; }
+th, td {
+  padding: 10px 11px; text-align: left; border-bottom: 1px solid var(--border);
+  vertical-align: middle; white-space: normal; word-break: keep-all; overflow-wrap: break-word;
+}
 th {
   background: linear-gradient(180deg, #f8fafc 0%, #eff4fb 100%);
-  color: var(--text-heading); font-weight: 800; white-space: nowrap; font-size: 0.83rem;
+  color: var(--text-heading); font-weight: 800; font-size: 0.82rem;
 }
-#compare-table-wrap td { white-space: normal; }
+@media (min-width: 1140px) {
+  .layout-full th, .layout-full td,
+  .home-ledger th, .home-ledger td {
+    white-space: nowrap;
+    padding: 10px 10px;
+  }
+}
 tr:last-child td { border-bottom: none; }
 tbody tr { transition: background-color 0.13s ease; }
 tbody tr:nth-child(even) { background: #fafcff; }
@@ -959,6 +968,7 @@ details.faq-acc p { margin-top: 11px; margin-bottom: 0; font-size: 0.93rem; colo
 }
 
 @media (max-width: 640px) {
+  .table-scroll table { min-width: 580px; }
   .grid-2, .grid-3, .grid-4, .footer-grid, .bento-grid, .scenario-grid, .answer-strip, .pros-cons-split, .kpi-strip {
     grid-template-columns: 1fr;
   }
