@@ -12,10 +12,9 @@
 
   if (!selectEl || !chipsEl || !tableWrap) return;
 
-  var defaultIds = ["just-my-socks", "mojie", "flyingbird"];
+  var defaultIds = ["breezenet", "yinxingren", "feiv"];
   var selectedIds = defaultIds.slice();
 
-  // Populate dropdown
   data.airports.forEach(function (a) {
     var opt = document.createElement("option");
     opt.value = a.id;
@@ -24,7 +23,6 @@
   });
 
   function render() {
-    // Chips
     chipsEl.innerHTML = selectedIds
       .map(function (id) {
         var airport = data.airports.find(function (a) { return a.id === id; });
@@ -81,13 +79,15 @@
       { label: "设备限制", fn: function (a) { return a.deviceLimit; } },
       { label: "AI 工具支持", fn: function (a) { return a.aiSupport; } },
       { label: "流媒体支持", fn: function (a) { return a.streamingSupport; } },
+      { label: "优惠码", fn: function (a) { return a.couponCode ? "<code>" + a.couponCode + "</code>" : "暂无"; } },
       { label: "主要优点", fn: function (a) { return "<ul>" + a.advantages.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>"; } },
       { label: "注意事项与缺点", fn: function (a) { return "<ul>" + a.disadvantages.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>"; } },
-      { label: "核验状态", fn: function (a) { return "公开资料整理（核验于 " + a.lastVerified + "，未进行实测）"; } },
+      { label: "核验状态", fn: function (a) { return "参考源公开参数整理（核验于 " + a.lastVerified + "，未进行实测）"; } },
       {
-        label: "详细档案与评测",
+        label: "官网与站内详情",
         fn: function (a) {
           return (
+            '<a class="btn btn-primary btn-sm" href="' + a.affiliateUrl + '" target="_blank" rel="sponsored noopener noreferrer">直达官网</a><br />' +
             '<a href="' + rootPrefix + "airport/" + a.slug + '/index.html">参数档案</a> · ' +
             '<a href="' + rootPrefix + "review/" + a.slug + '/index.html">独立评测</a>'
           );
@@ -97,11 +97,7 @@
 
     var headHtml =
       "<thead><tr><th>比较维度</th>" +
-      chosen
-        .map(function (a) {
-          return "<th>" + a.name + "</th>";
-        })
-        .join("") +
+      chosen.map(function (a) { return "<th>" + a.name + "</th>"; }).join("") +
       "</tr></thead>";
 
     var bodyHtml =
@@ -112,11 +108,7 @@
             "<tr><td><strong>" +
             r.label +
             "</strong></td>" +
-            chosen
-              .map(function (a) {
-                return "<td>" + r.fn(a) + "</td>";
-              })
-              .join("") +
+            chosen.map(function (a) { return "<td>" + r.fn(a) + "</td>"; }).join("") +
             "</tr>"
           );
         })

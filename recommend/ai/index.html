@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI 工具适用机场节点筛选｜ChatGPT 与 Claude 地区及原生 IP 说明 - 机场云</title>
-  <meta name="description" content="用 ChatGPT、Claude、Gemini 该选哪里的机场节点与 VPN 节点？解析香港节点受限原因、IP 纯净度与原生家宽节点在防风控中的作用。" />
+  <title>AI 工具适用机场节点筛选｜ChatGPT 与 Claude 节点方案 - 机场云</title>
+  <meta name="description" content="用 ChatGPT Plus、Claude 3.5、Midjourney 与 Gemini 该选哪家机场节点？对比隐形人双 ISP 落地、微风网络、浪网 WaveNet 与闪跃等 AI 支持方案。" />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://jichangyun.cc/recommend/ai/index.html" />
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
@@ -44,18 +44,19 @@
     <article class="prose">
       <div class="callout callout-info">
         <div class="callout-title">核心原则</div>
-        <p style="margin-bottom:0;">绝大多数 AI 平台（OpenAI / Anthropic Claude / Google Gemini）对<strong>香港地区 IP</strong> 存在访问限制；日常使用请优先将 Clash 分流组切换至<strong>日本、新加坡、台湾或美国节点</strong>。</p>
+        <p style="margin-bottom:0;">绝大多数 AI 平台（OpenAI / Anthropic Claude / Google Gemini）对<strong>香港地区 IP</strong> 存在访问限制；日常使用请优先在客户端把 AI 规则分流至<strong>新加坡、日本、台湾或美国节点</strong>。</p>
       </div>
 
-      <h2>不同 AI 场景的节点筛选重点</h2>
+      <h2>公开资料标注 AI 支持较丰富的候选</h2>
       <ul>
-        <li><strong>日常网页与对话使用：</strong>需支持日本、新加坡或美国节点且落地具备干净的解锁分流（如 FlyingBird、FlowerCloud、魔戒公开资料均标注支持 ChatGPT，但实时风控仍取决于当下出口 IP 状态）。</li>
-        <li><strong>高频注册 / 账号防封需求：</strong>多人共享普通机房 IP 易触发验证码或降级限制，若涉及敏感账号养护，需关注是否提供<strong>原生 IP 或住宅家宽节点</strong>（如 <a href="../../airport/tag/index.html">TAG 机场</a> 公开提供部分国家家宽落地）。</li>
-        <li><strong>未承诺 AI 解锁的服务：</strong>例如 <a href="../../airport/just-my-socks/index.html">Just My Socks</a> 官方重点在于通道本身与自动换 IP，并未把 ChatGPT 解锁作为 SLA 承诺，因此本站对其 AI 支持标注为“尚未核实”。</li>
+        <li><strong><a href="../../airport/yinxingren/index.html">隐形人</a>：</strong>明确标注针对 AI 与流媒体配备原生双 ISP 落地，支持 ChatGPT、Claude 3.5、Midjourney、Gemini 与 Copilot（¥24/144GB 起，码 <code>yxr888</code>）。</li>
+        <li><strong><a href="../../airport/breezenet/index.html">微风网络 Breezenet</a>：</strong>公开支持 ChatGPT Plus、Claude 3.5 Sonnet、Perplexity 与 Midjourney（¥8/200GB 起，码 <code>weifeng90</code>）。</li>
+        <li><strong><a href="../../airport/wavenet/index.html">浪网 WaveNet</a>：</strong>公开支持 ChatGPT Plus、Claude 3.5 Sonnet、Perplexity，覆盖英、德及亚太美区 7 地（¥30/150GB 起）。</li>
+        <li><strong><a href="../../airport/lingmao/index.html">灵猫</a> / <a href="../../airport/flashleap/index.html">闪跃</a> / <a href="../../airport/kuajiecloud/index.html">跨界</a> / <a href="../../airport/feimaoyun/index.html">飞猫云</a>：</strong>均公开标注支持 ChatGPT 与 Claude 等主流模型访问。</li>
       </ul>
 
       <h2>客户端分流小技巧</h2>
-      <p>不要只把全站代理切到日本，建议在 <a href="../../guides/clash-verge/index.html">Clash Verge Rev</a> 中利用规则分组，单独把 <code>OpenAI / Claude / Gemini</code> 域名指向“新加坡 / 日本 / 美国”策略组，日常其它站点继续走低延迟节点，兼顾速度与账号安全。</p>
+      <p>建议在 <a href="../../guides/clash-verge/index.html">Clash Verge Rev</a> 中利用规则分组，单独把 <code>OpenAI / Claude / Gemini</code> 域名指向“新加坡 / 日本 / 美国”策略组，避免切节点时误选香港导致账号触发风控或降级。</p>
     </article>
 
     <aside class="sidebar">

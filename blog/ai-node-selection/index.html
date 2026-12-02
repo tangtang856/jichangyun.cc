@@ -72,7 +72,7 @@
       </div>
 
       <h2>为何同一批机场节点有时也会“拒登” AI？</h2>
-      <p>除了地区政策限制，AI 平台与流媒体还会评估出口 IP 的“纯净度”（ASN 类型与并发人数）。如果数百人同时挤在同一个廉价数据中心 IP 上请求接口，极易触发 Cloudflare 盾或账号异常。需要较高 IP 纯净度时，可关注提供原生/家宽 IP 的服务（例如 <a href="../../airport/tag/index.html">TAG 机场</a>），并阅读<a href="../../glossary/native-ip/index.html">《原生 IP 与家宽 IP 区别》</a>。</p>
+      <p>除了地区政策限制，AI 平台与流媒体还会评估出口 IP 的“纯净度”（ASN 类型与并发人数）。如果数百人同时挤在同一个廉价数据中心 IP 上请求接口，极易触发 Cloudflare 盾或账号异常。需要较高 IP 纯净度时，可关注标注双 ISP 原生落地的服务（例如 <a href="../../airport/yinxingren/index.html">隐形人</a>），并阅读<a href="../../glossary/native-ip/index.html">《原生 IP 与家宽 IP 区别》</a>。</p>
 
       <h2>推荐分流设置方式</h2>
       <p>在 <a href="../../guides/clash-verge/index.html">Clash Verge Rev</a> 中启用 <code>Rule</code> 模式后，把“OpenAI/AI”规则组固定指向新加坡或美国节点，同时把“默认/漏网之鱼”指向香港或日本低延迟节点，这样既能保证网页秒开又不必频繁手动切换。</p>

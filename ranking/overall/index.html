@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2026 机场综合排行榜｜基于公开资料透明度与覆盖度评分 - 机场云</title>
-  <meta name="description" content="2026 年机场综合排行榜：公开透明的评分依据，依据官方资料完整度、计费清晰度、协议兼容性与专线定位评估主流机场，无虚构测速数据。" />
+  <title>2026 机场综合排行榜｜14 家品牌公开资料透明度与规格对比 - 机场云</title>
+  <meta name="description" content="2026 年 14 家机场综合排行榜：依据公开套餐价格、每 GB 成本、IEPL/IPLC 专线定位、协议兼容性与设备并发数客观排位，无虚构测速分。" />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://jichangyun.cc/ranking/overall/index.html" />
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
@@ -23,13 +23,13 @@
       },
       {
         "@type": "ItemList",
-        "name": "2026 机场综合排行榜",
+        "name": "2026 机场综合排行榜（14 家）",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Just My Socks", "url": "https://jichangyun.cc/review/just-my-socks/index.html" },
-          { "@type": "ListItem", "position": 2, "name": "FlyingBird (飞鸟机场)", "url": "https://jichangyun.cc/review/flyingbird/index.html" },
-          { "@type": "ListItem", "position": 3, "name": "FlowerCloud (花云)", "url": "https://jichangyun.cc/review/flowercloud/index.html" },
-          { "@type": "ListItem", "position": 4, "name": "TAG 机场", "url": "https://jichangyun.cc/review/tag/index.html" },
-          { "@type": "ListItem", "position": 5, "name": "魔戒机场 (MoJie)", "url": "https://jichangyun.cc/review/mojie/index.html" }
+          { "@type": "ListItem", "position": 1, "name": "微风网络 Breezenet", "url": "https://jichangyun.cc/review/breezenet/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "隐形人", "url": "https://jichangyun.cc/review/yinxingren/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "飞猫云", "url": "https://jichangyun.cc/review/feimaoyun/index.html" },
+          { "@type": "ListItem", "position": 4, "name": "闪跃 FlashLeap", "url": "https://jichangyun.cc/review/flashleap/index.html" },
+          { "@type": "ListItem", "position": 5, "name": "无忧", "url": "https://jichangyun.cc/review/wuyou/index.html" }
         ]
       }
     ]
@@ -50,7 +50,7 @@
   <section class="page-banner">
     <div class="container">
       <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">机场排行</a><span>/</span><span>综合排行榜</span></nav>
-      <h1>2026 机场综合排行榜（公开可核验维度评分）</h1>
+      <h1>2026 机场综合排行榜（14 家公开可核验维度对比）</h1>
       <div class="page-meta"><span>更新时间：2026-12-02</span><span>数据源：<code>src/data/airports.ts</code></span><span>状态：未采信实测测速分</span></div>
     </div>
   </section>
@@ -59,99 +59,39 @@
     <article class="prose prose-wide">
       <div class="callout callout-info">
         <div class="callout-title">快速结论</div>
-        <p style="margin-bottom:0;">看重品牌公开度与美西大流量选 <strong>Just My Socks</strong>；希望 ¥15 月付入门且不限设备选 <strong>FlyingBird</strong>；需要 0.2x 实验节点与双入口机制看 <strong>FlowerCloud</strong>；有冷门地区与原生/家宽需求看 <strong>TAG</strong>；低频轻度或备用优先考虑按量不限时的 <strong>魔戒机场</strong>。</p>
+        <p style="margin-bottom:0;">高性价比大流量入门优先看 <strong>微风网络 Breezenet（¥8/200GB）</strong> 与 <strong>飞猫云（单月 ¥16/350GB）</strong>；AI 生产力与 5–8 台多设备优选 <strong>隐形人（¥24/144GB）</strong> 或 <strong>浪网 WaveNet</strong>；IPLC 纯专线选 <strong>闪跃 FlashLeap</strong> / <strong>无忧</strong> / <strong>灵猫</strong>；超低门槛及应急不限时包选 <strong>飞V（¥4.9/月 或 ¥29不限时）</strong>。</p>
       </div>
 
-      <h2>公开排名依据（总分制说明）</h2>
-      <p>依据本站<a href="../../editorial-policy/index.html">编辑政策</a>，目前未进行跨地区长期测速采样，因此<strong>不使用测速速率或伪造评分参与排序</strong>。本榜单严格基于以下 4 项可核验事实进行综合排位：</p>
-      <ul>
-        <li><strong>参数透明度（35%）：</strong>官方是否明确公开端口速率、设备限制、流量重置周期与计费币种。</li>
-        <li><strong>线路与容灾架构（25%）：</strong>是否具备 CN2 GIA 自动换 IP、IEPL/IPLC 专线或国内双入口设计。</li>
-        <li><strong>计费灵活度与设备限制（20%）：</strong>是否支持月付低门槛试错，以及是否限制同时在线设备数量。</li>
-        <li><strong>地区覆盖与协议生态（20%）：</strong>覆盖地区数、标准 Clash/SS/Trojan 兼容性及特殊业务支持。</li>
-      </ul>
+      <h2>公开排名依据说明</h2>
+      <p>依据本站<a href="../../editorial-policy/index.html">编辑政策</a>，未进行跨地区长期实测前<strong>不使用虚构测速数字参与排名</strong>。综合榜单基于：1）单价与流量配额竞争力（30%）；2）IEPL/IPLC 专线或优化架构定位（30%）；3）VLESS/Trojan/Hysteria2/SS 协议生态与设备并发上限（20%）；4）地区覆盖与优惠码透明度（20%）。</p>
 
-      <h2>综合排行榜比较表格</h2>
+      <h2>14 家综合比较表格</h2>
       <div class="table-scroll">
         <table>
           <thead>
-            <tr>
-              <th>排名</th>
-              <th>品牌</th>
-              <th>起步价与周期</th>
-              <th>流量配额</th>
-              <th>线路架构</th>
-              <th>设备限制</th>
-              <th>资料核验</th>
-              <th>详情与评测</th>
-            </tr>
+            <tr><th>排名</th><th>品牌</th><th>起步价与周期</th><th>流量范围</th><th>线路架构</th><th>支持协议</th><th>设备上限</th><th>详情与官网</th></tr>
           </thead>
           <tbody>
-            <tr>
-              <td><strong>1</strong></td>
-              <td><strong>Just My Socks</strong></td>
-              <td>$5.88/月起（约 ¥42.6）</td>
-              <td>500GB–10TB/月</td>
-              <td>CN2 GIA / 移动 CMI</td>
-              <td>3–5 台或不限（按套餐）</td>
-              <td>官方公开参数完整</td>
-              <td><a href="../../airport/just-my-socks/index.html">档案</a> · <a href="../../review/just-my-socks/index.html">评测</a></td>
-            </tr>
-            <tr>
-              <td><strong>2</strong></td>
-              <td><strong>FlyingBird (飞鸟)</strong></td>
-              <td>¥15.00/月起</td>
-              <td>100GB–1000GB/月</td>
-              <td>IPLC / IEPL 专线</td>
-              <td>不限设备数</td>
-              <td>公开资料已核</td>
-              <td><a href="../../airport/flyingbird/index.html">档案</a> · <a href="../../review/flyingbird/index.html">评测</a></td>
-            </tr>
-            <tr>
-              <td><strong>3</strong></td>
-              <td><strong>FlowerCloud (花云)</strong></td>
-              <td>¥39.00/月起</td>
-              <td>100GB–1000GB/月</td>
-              <td>双入口 + IEPL 专线</td>
-              <td>Air 限本人；其余尚未核实</td>
-              <td>部分字段尚未核实</td>
-              <td><a href="../../airport/flowercloud/index.html">档案</a> · <a href="../../review/flowercloud/index.html">评测</a></td>
-            </tr>
-            <tr>
-              <td><strong>4</strong></td>
-              <td><strong>TAG 机场</strong></td>
-              <td>¥185/季（¥114/月）</td>
-              <td>250GB–500GB/月</td>
-              <td>IEPL / IPLC 专线</td>
-              <td>尚未核实</td>
-              <td>部分字段尚未核实</td>
-              <td><a href="../../airport/tag/index.html">档案</a> · <a href="../../review/tag/index.html">评测</a></td>
-            </tr>
-            <tr>
-              <td><strong>5</strong></td>
-              <td><strong>魔戒机场 (MoJie)</strong></td>
-              <td>¥14.90 起（不限时长）</td>
-              <td>130GB–10TB 按量</td>
-              <td>专线比例尚未核实</td>
-              <td>不限设备数</td>
-              <td>部分字段与波动价待核</td>
-              <td><a href="../../airport/mojie/index.html">档案</a> · <a href="../../review/mojie/index.html">评测</a></td>
-            </tr>
+            <tr><td><strong>1</strong></td><td><strong>微风网络 Breezenet</strong></td><td>¥8/月</td><td>200GB–500GB</td><td>IEPL / IPLC 专线</td><td>VLESS / SS / Trojan</td><td>4–6 台</td><td><a href="../../airport/breezenet/index.html">档案</a> · <a href="../../review/breezenet/index.html">评测</a> · <a href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>2</strong></td><td><strong>隐形人</strong></td><td>¥24/月</td><td>144GB–350GB</td><td>IEPL 纯专线 + 双 ISP</td><td>SS / Trojan / Hy2</td><td>5–8 台</td><td><a href="../../airport/yinxingren/index.html">档案</a> · <a href="../../review/yinxingren/index.html">评测</a> · <a href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>3</strong></td><td><strong>飞猫云</strong></td><td>¥7年折 / ¥16月</td><td>150GB–350GB</td><td>IEPL/IPLC + 中转</td><td>SS / V2Ray / Trojan</td><td>4–6 台</td><td><a href="../../airport/feimaoyun/index.html">档案</a> · <a href="../../review/feimaoyun/index.html">评测</a> · <a href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>4</strong></td><td><strong>闪跃 FlashLeap</strong></td><td>¥24/月</td><td>150GB–360GB</td><td>IPLC 纯专线</td><td>SS / Trojan / V2Ray</td><td>4–6 台</td><td><a href="../../airport/flashleap/index.html">档案</a> · <a href="../../review/flashleap/index.html">评测</a> · <a href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>5</strong></td><td><strong>无忧</strong></td><td>¥19/月</td><td>100GB–260GB</td><td>IPLC 内网专线</td><td>SS / V2Ray</td><td>4–6 台</td><td><a href="../../airport/wuyou/index.html">档案</a> · <a href="../../review/wuyou/index.html">评测</a> · <a href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>6</strong></td><td><strong>暮光网络</strong></td><td>¥20/月</td><td>120GB–300GB</td><td>专线节点架构</td><td>VLESS / SS</td><td>4–6 台</td><td><a href="../../airport/muguang/index.html">档案</a> · <a href="../../review/muguang/index.html">评测</a> · <a href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>7</strong></td><td><strong>跨界</strong></td><td>¥20/月</td><td>120GB–320GB</td><td>全专线架构</td><td>SS / Trojan</td><td>4–6 台</td><td><a href="../../airport/kuajiecloud/index.html">档案</a> · <a href="../../review/kuajiecloud/index.html">评测</a> · <a href="https://vip02.kuajieaff.com/#/?code=CpJKZicY" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>8</strong></td><td><strong>灵猫</strong></td><td>¥25/月</td><td>150GB–350GB</td><td>IPLC 专线</td><td>V2Ray / SS</td><td>4–6 台</td><td><a href="../../airport/lingmao/index.html">档案</a> · <a href="../../review/lingmao/index.html">评测</a> · <a href="https://vip02.civetaff.com/#/?code=SXY8qyrG" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>9</strong></td><td><strong>浪网 WaveNet</strong></td><td>¥30/月</td><td>150GB–360GB</td><td>自研客户端优化线路</td><td>VLESS / Trojan</td><td>5–8 台</td><td><a href="../../airport/wavenet/index.html">档案</a> · <a href="../../review/wavenet/index.html">评测</a> · <a href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>10</strong></td><td><strong>飞V</strong></td><td>¥4.9/月 (¥29不限时)</td><td>100GB / 200GB包</td><td>优化线路</td><td>Trojan / V2Ray</td><td>3–5 台</td><td><a href="../../airport/feiv/index.html">档案</a> · <a href="../../review/feiv/index.html">评测</a> · <a href="https://varnexa.flyvaff.com/#/?code=Ks7qO8qe" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>11</strong></td><td><strong>全球云</strong></td><td>¥20/月</td><td>120GB–300GB</td><td>深度优化中转</td><td>VLESS / Trojan</td><td>4–6 台</td><td><a href="../../airport/quanqiuyun/index.html">档案</a> · <a href="../../review/quanqiuyun/index.html">评测</a> · <a href="https://sswdh.gcvipaff.com/#/?code=8N1mSmYo" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>12</strong></td><td><strong>梯子云 LadderCloud</strong></td><td>¥25/月</td><td>125GB–500GB</td><td>优化中转 / 专线</td><td>SS / Trojan / V2Ray</td><td>4–6 台</td><td><a href="../../airport/laddercloud/index.html">档案</a> · <a href="../../review/laddercloud/index.html">评测</a> · <a href="https://varnexa.ladderaff.com/#/?code=eC6eLAbq" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>13</strong></td><td><strong>萤火虫（Firefly）</strong></td><td>¥8年折 / ¥16月</td><td>60GB–160GB</td><td>优质优化线路</td><td>VLESS / Trojan</td><td>3–5 台</td><td><a href="../../airport/firefly/index.html">档案</a> · <a href="../../review/firefly/index.html">评测</a> · <a href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
+            <tr><td><strong>14</strong></td><td><strong>灵动云</strong></td><td>¥20/月</td><td>100GB–260GB</td><td>优化节点架构</td><td>Trojan / SS</td><td>4–6 台</td><td><a href="../../airport/lingdongcloud/index.html">档案</a> · <a href="../../review/lingdongcloud/index.html">评测</a> · <a href="https://varnexa.lingdongaff.com/#/?code=kd4yTgUr" target="_blank" rel="sponsored noopener noreferrer">官网</a></td></tr>
           </tbody>
         </table>
       </div>
 
-      <h2>各品牌简介与适合人群</h2>
-      <ul>
-        <li><strong>Just My Socks：</strong>搬瓦工官方运营，规则最清晰，美西大流量划算，适合看重透明度与自动换 IP 的用户；<a href="../../review/just-my-socks/index.html">阅读完整评测</a>。</li>
-        <li><strong>FlyingBird：</strong>月付 ¥15 起步配合不限在线设备，适合家庭多设备、常规入门试错用户；<a href="../../review/flyingbird/index.html">阅读完整评测</a>。</li>
-        <li><strong>FlowerCloud：</strong>老牌双入口 IEPL 与 0.2x 实验节点，适合能适应“订阅开关”的进阶用户；<a href="../../review/flowercloud/index.html">阅读完整评测</a>。</li>
-        <li><strong>TAG 机场：</strong>冷门国家与稀缺原生/家宽节点突出，适合外贸、跨境电商与低风控需求；<a href="../../review/tag/index.html">阅读完整评测</a>。</li>
-        <li><strong>魔戒机场：</strong>纯按量不限时且不限设备，适合低频用户及作为主力机场之外的备用包；<a href="../../review/mojie/index.html">阅读完整评测</a>。</li>
-      </ul>
-
       <h2>数据来源说明</h2>
-      <p>本榜单数据统一来自本站结构化数据源（<code>src/data/airports.ts</code>），参考了各服务商公开产品页与 2026-12-02 核验的开源社区资料整理，未纳入任何未经核实的虚构品牌。</p>
+      <p>本榜单数据统一来自本站结构化数据源（<code>src/data/airports.ts</code>），提取核验自参考源 <code>jiediantuijian.shop</code> 公开套餐表（核验日期：2026-12-02），不含任何虚构测试结果。</p>
     </article>
 
     <aside class="sidebar">
@@ -174,9 +114,7 @@
     </aside>
   </main>
 
-  <footer class="site-footer">
-    <div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div>
-  </footer>
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
   <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
   <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
 </body>

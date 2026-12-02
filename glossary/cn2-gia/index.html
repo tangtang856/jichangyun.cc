@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>什么是 CN2 GIA 线路？与普通 163 骨干网、CMI 线路的差异 - 机场云</title>
-  <meta name="description" content="解析中国电信 CN2 GIA（AS4809）、普通 163 骨干网与移动 CMI 线路的区别，以及为什么 Just My Socks 等美西优化方案常采用 CN2 GIA。" />
+  <meta name="description" content="解析中国电信 CN2 GIA（AS4809）、普通 163 骨干网与移动 CMI 线路的区别，以及它们与 IEPL/IPLC 专线和中转优化机场的架构定位差异。" />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://jichangyun.cc/glossary/cn2-gia/index.html" />
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
@@ -59,10 +59,10 @@
       <h2>与其他常见优化线路的对比</h2>
       <ul>
         <li><strong>CN2 GIA vs CN2 GT：</strong>GT 仅部分阶段走 CN2、国内或国际出口段仍可能复用 163 骨干网；GIA 全程优先级最高，晚高峰抗丢包更明显。</li>
-        <li><strong>移动 CMI 线路：</strong>中国移动国际骨干网优化通道，对移动宽带或手机 4G/5G 极友好，但电信/联通访问 CMI 专用节点时可能绕路（例如 <a href="../../airport/just-my-socks/index.html">Just My Socks</a> 的 HK CMI ONLY 即明确标注仅优化移动线）。</li>
+        <li><strong>移动 CMI 线路：</strong>中国移动国际骨干网优化通道，对移动宽带或手机 4G/5G 友好，但电信/联通访问部分 CMI 单线节点时仍可能绕路，因此跨境大流量高频用户通常会对比 <a href="../iepl-iplc/index.html">IEPL / IPLC 内网专线</a> 方案。</li>
       </ul>
 
-      <p>相关教程：<a href="../../guides/windows/index.html">Windows 客户端测速与切换节点指南</a> · <a href="../../review/just-my-socks/index.html">Just My Socks 评测</a></p>
+      <p>相关教程：<a href="../../guides/windows/index.html">Windows 客户端测速与切换节点指南</a> · <a href="../../ranking/stable/index.html">稳定架构参考榜</a></p>
     </article>
 
     <aside class="sidebar">

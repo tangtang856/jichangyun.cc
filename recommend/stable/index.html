@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>稳定 VPN 机场与线路架构参考｜双入口与专线对比 - 机场云</title>
-  <meta name="description" content="如何挑选稳定性更高的 VPN 机场？解析双入口容灾、CN2 GIA 自动换 IP、IEPL 专线架构，以及主力+备用双机场组合策略。" />
+  <title>稳定 VPN 机场与线路架构参考｜专线搭配备用方案 - 机场云</title>
+  <meta name="description" content="如何挑选稳定性更高的 VPN 机场？对比隐形人、闪跃、无忧、跨界、灵猫等 IPLC/IEPL 专线定位，及主力月付搭配飞V不限时备用的高可用组合。" />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://jichangyun.cc/recommend/stable/index.html" />
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
@@ -42,15 +42,14 @@
 
   <main class="container content-layout">
     <article class="prose">
-      <h2>决定“稳不稳”的三个底层工程要素</h2>
+      <h2>决定“稳不稳”的三个工程要素</h2>
       <ol>
-        <li><strong>跨境段传输路径：</strong>普通直连在晚高峰易受国际出口拥塞影响，IEPL/IPLC 专线（如 FlowerCloud、TAG、FlyingBird 所标注架构）或 CN2 GIA 优化回程（如 Just My Socks）在结构上抗拥堵能力更强。</li>
-        <li><strong>入口与节点冗余：</strong>单入口遇到运营商局部波动就容易整组掉线，具备联通+移动双入口（FlowerCloud）或自动替换被阻断 IP 机制（Just My Socks）的方案在架构上更具容灾性。</li>
-        <li><strong>用户侧备份组合：</strong>没有任何单家服务商能承诺 100% 永不维护。最稳妥的做法是“1 家月付专线主力 + 1 家按量不限时备用（如魔戒按量包）”。</li>
+        <li><strong>跨境段传输路径：</strong>普通直连晚高峰易受国际出口拥堵影响；采用 IEPL/IPLC 纯专线架构（如 <a href="../../airport/yinxingren/index.html">隐形人</a>、<a href="../../airport/flashleap/index.html">闪跃 FlashLeap</a>、<a href="../../airport/kuajiecloud/index.html">跨界</a>、<a href="../../airport/lingmao/index.html">灵猫</a>、<a href="../../airport/wuyou/index.html">无忧</a>、<a href="../../airport/breezenet/index.html">微风网络</a>）在路径结构上抗丢包能力更突出。</li>
+        <li><strong>现代抗干扰协议支持：</strong>支持 VLESS、Trojan 或 Hysteria2（如隐形人、暮光网络、浪网 WaveNet）在复杂网络环境下具备更好的协议适配弹性。</li>
+        <li><strong>主备双机场策略：</strong>不要把重要工作全押在单一机场上，建议采用“1 家纯专线月付主力（如隐形人 / 闪跃 / 跨界）+ 1 份不过期的 <a href="../../airport/feiv/index.html">飞V ¥29 不限时 200GB 流量包</a>”作应急备份。</li>
       </ol>
 
-      <h2>参考筛选建议</h2>
-      <p>若偏好官方团队运维与美西直连稳定性，可查阅 <a href="../../review/just-my-socks/index.html">Just My Socks 评测</a>；若偏好国内双入口 IEPL 架构与亚太低延迟节点，可对比 <a href="../../review/flowercloud/index.html">FlowerCloud 花云</a> 与 <a href="../../review/tag/index.html">TAG 机场</a>。更多架构排名详见<a href="../../ranking/stable/index.html">稳定架构参考榜</a>。</p>
+      <p>完整专线规格对照见<a href="../../ranking/stable/index.html">稳定架构参考榜</a>与<a href="../../glossary/iepl-iplc/index.html">《IEPL 与 IPLC 原理解析》</a>。</p>
     </article>
 
     <aside class="sidebar">
@@ -58,7 +57,7 @@
         <h3>稳定相关百科</h3>
         <ul class="sidebar-links">
           <li><a href="../../glossary/iepl-iplc/index.html">IEPL 与 IPLC 专线解析</a></li>
-          <li><a href="../../glossary/cn2-gia/index.html">CN2 GIA 线路解析</a></li>
+          <li><a href="../../glossary/proxy-protocols/index.html">VLESS / Trojan 协议差异</a></li>
           <li><a href="../../ranking/stable/index.html">查看稳定架构参考榜</a></li>
         </ul>
       </div>

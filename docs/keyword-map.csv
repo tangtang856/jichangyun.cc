@@ -1,30 +1,48 @@
 Keyword,Intent,Target URL,Page Type,Priority,Title,H1
 "机场推荐,梯子推荐,vpn推荐,vpn机场",Transactional/Commercial Investigation,https://jichangyun.cc/index.html,Pillar Home,P0,2026 机场推荐与梯子选购指南｜透明资料库与多维对比 - 机场云,2026 机场推荐与梯子选购指南：公开资料核验与多维对比
 vpn推荐,Commercial Investigation,https://jichangyun.cc/recommend/index.html,Category Hub,P0,按场景筛选机场推荐与 VPN 方案｜六大使用需求专题 - 机场云,按使用场景筛选机场与 VPN 推荐方案
-性价比机场,Commercial Investigation,https://jichangyun.cc/recommend/budget/index.html,Cluster Page,P0,低预算与高性价比机场推荐｜按量计费与平价套餐解析 - 机场云,低预算与高性价比机场推荐方案
-高端专线机场,Commercial Investigation,https://jichangyun.cc/recommend/premium/index.html,Cluster Page,P1,高端专线机场推荐｜IEPL 内网专线与多地区节点方案 - 机场云,高端 IEPL 专线机场推荐与适用评估
+性价比机场,Commercial Investigation,https://jichangyun.cc/recommend/budget/index.html,Cluster Page,P0,低预算与高性价比机场推荐｜飞V、微风网络与飞猫云套餐解析 - 机场云,低预算与高性价比机场推荐方案
+高端专线机场,Commercial Investigation,https://jichangyun.cc/recommend/premium/index.html,Cluster Page,P1,高端 IEPL 专线机场推荐｜隐形人、闪跃、灵猫、跨界与浪网方案 - 机场云,高端 IEPL 专线机场推荐与适用评估
 新手梯子推荐,Informational/Commercial,https://jichangyun.cc/recommend/beginner/index.html,Cluster Page,P0,新手梯子与入门机场推荐｜低试错门槛与客户端上手指南 - 机场云,新手梯子与入门机场推荐：降低试错成本的选择思路
-稳定 vpn机场,Commercial Investigation,https://jichangyun.cc/recommend/stable/index.html,Cluster Page,P1,晚高峰稳定机场与线路架构参考｜双入口与专线对比 - 机场云,追求稳定性如何选机场与 VPN 线路架构
-AI 机场节点,Commercial/Informational,https://jichangyun.cc/recommend/ai/index.html,Cluster Page,P0,AI 工具适用机场节点筛选｜ChatGPT 与 Claude 地区及原生 IP 说明 - 机场云,AI 服务适用机场节点筛选与地区兼容说明
-流媒体机场节点,Commercial/Informational,https://jichangyun.cc/recommend/streaming/index.html,Cluster Page,P1,流媒体解锁机场节点说明｜Netflix 与 Disney+ 地区支持核验 - 机场云,流媒体解锁机场节点说明与已核验资料汇总
+稳定 vpn机场,Commercial Investigation,https://jichangyun.cc/recommend/stable/index.html,Cluster Page,P1,稳定 VPN 机场与线路架构参考｜专线搭配备用方案 - 机场云,追求稳定性如何选机场与 VPN 线路架构
+AI 机场节点,Commercial/Informational,https://jichangyun.cc/recommend/ai/index.html,Cluster Page,P0,AI 工具适用机场节点筛选｜ChatGPT 与 Claude 节点方案 - 机场云,AI 服务适用机场节点筛选与地区兼容说明
+流媒体机场节点,Commercial/Informational,https://jichangyun.cc/recommend/streaming/index.html,Cluster Page,P1,流媒体解锁机场节点说明｜Netflix 4K 与 Disney+ 方案汇总 - 机场云,流媒体解锁机场节点说明与已核验资料汇总
 机场排行榜,Commercial Investigation,https://jichangyun.cc/ranking/index.html,Category Hub,P0,机场多维排行榜中心｜综合透明度、性价比、低预算与稳定性榜 - 机场云,2026 机场多维排行榜中心（基于公开核验资料）
-综合机场推荐,Commercial Investigation,https://jichangyun.cc/ranking/overall/index.html,Ranking Page,P0,2026 机场综合排行榜｜基于公开资料透明度与覆盖度评分 - 机场云,2026 机场综合排行榜（公开可核验维度评分）
-性价比机场排行,Commercial Investigation,https://jichangyun.cc/ranking/value/index.html,Ranking Page,P0,性价比机场排行榜｜每 GB 流量单价折算与计费周期对比 - 机场云,性价比机场排行榜：每 GB 单价自动折算对比
-平价机场排行,Commercial Investigation,https://jichangyun.cc/ranking/budget/index.html,Ranking Page,P1,低预算机场门槛排行｜按起步价格与按量门槛排序 - 机场云,低预算机场门槛排行：按最低入手成本排序
-稳定线路机场排行,Commercial Investigation,https://jichangyun.cc/ranking/stable/index.html,Ranking Page,P1,稳定架构机场参考榜｜IEPL/IPLC 专线与 CN2 GIA 机制对比 - 机场云,稳定架构机场参考榜：专线与基础设施透明度对比
+综合机场推荐,Commercial Investigation,https://jichangyun.cc/ranking/overall/index.html,Ranking Page,P0,2026 机场综合排行榜｜14 家品牌公开资料透明度与规格对比 - 机场云,2026 机场综合排行榜（14 家公开可核验维度对比）
+性价比机场排行,Commercial Investigation,https://jichangyun.cc/ranking/value/index.html,Ranking Page,P0,性价比机场排行榜｜14 家每 GB 流量单价折算与计费周期对比 - 机场云,性价比机场排行榜：每 GB 单价自动折算对比
+平价机场排行,Commercial Investigation,https://jichangyun.cc/ranking/budget/index.html,Ranking Page,P1,低预算机场门槛排行｜¥4.9 起至 ¥20 档入手成本排序 - 机场云,低预算机场门槛排行：按最低入手成本排序
+稳定线路机场排行,Commercial Investigation,https://jichangyun.cc/ranking/stable/index.html,Ranking Page,P1,稳定架构机场参考榜｜IEPL/IPLC 纯专线与双协议架构对比 - 机场云,稳定架构机场参考榜：专线与基础设施透明度对比
 机场对比,Comparison Tool,https://jichangyun.cc/compare/index.html,Interactive Tool,P0,机场横向比较工具｜支持 2-4 家套餐价格、每 GB 成本与协议对比 - 机场云,机场横向比较工具：套餐价格、节点与协议逐项对比
-机场资料库,Directory Hub,https://jichangyun.cc/airport/index.html,Directory Hub,P1,机场资料档案库｜已核验品牌官方套餐、协议与节点地区汇总 - 机场云,机场资料档案库：公开套餐与技术参数汇总
-Just My Socks 套餐价格,Navigational/Informational,https://jichangyun.cc/airport/just-my-socks/index.html,Brand Profile,P1,Just My Socks 官网套餐价格、CN2 GIA 线路与参数资料 - 机场云,Just My Socks 套餐价格与官方技术参数档案
-魔戒机场套餐价格,Navigational/Informational,https://jichangyun.cc/airport/mojie/index.html,Brand Profile,P1,魔戒机场 MoJie 按量计费套餐价格与不限时长资料 - 机场云,魔戒机场（MoJie）按量计费套餐与技术参数档案
-TAG机场套餐节点,Navigational/Informational,https://jichangyun.cc/airport/tag/index.html,Brand Profile,P1,TAG 机场（TAGInternet）IEPL 专线套餐与全球节点资料 - 机场云,TAG 机场（TAGInternet）套餐规格与节点覆盖档案
-FlyingBird 飞鸟机场资料,Navigational/Informational,https://jichangyun.cc/airport/flyingbird/index.html,Brand Profile,P1,FlyingBird 飞鸟机场月付套餐、IPLC 专线与客户端支持资料 - 机场云,FlyingBird 飞鸟机场套餐规格与线路参数档案
-FlowerCloud 花云机场资料,Navigational/Informational,https://jichangyun.cc/airport/flowercloud/index.html,Brand Profile,P1,FlowerCloud 花云机场套餐价格、双入口专线与订阅机制资料 - 机场云,FlowerCloud 花云机场套餐规格与安全机制档案
-机场评测汇总,Review Hub,https://jichangyun.cc/review/index.html,Review Hub,P1,独立机场评测与适用性分析汇总｜区分公开资料与未核实项 - 机场云,独立机场评测与适用性分析汇总
-Just My Socks 评测,Review/Investigation,https://jichangyun.cc/review/just-my-socks/index.html,Review Page,P1,Just My Socks 怎么样？CN2 GIA 线路优势、局限与购买注意事项 - 机场云,Just My Socks 独立分析：优势局限与适用人群评估
-魔戒机场评测,Review/Investigation,https://jichangyun.cc/review/mojie/index.html,Review Page,P1,魔戒机场怎么样？按量计费适合哪些人及风险注意事项 - 机场云,魔戒机场（MoJie）独立分析：按量计费优缺点与风险提示
-TAG 机场评测,Review/Investigation,https://jichangyun.cc/review/tag/index.html,Review Page,P1,TAG 机场怎么样？多国家家宽节点定位、成本与购买前检查 - 机场云,TAG 机场独立分析：多地区节点价值与成本评估
-FlyingBird 飞鸟机场评测,Review/Investigation,https://jichangyun.cc/review/flyingbird/index.html,Review Page,P1,FlyingBird 飞鸟机场怎么样？IPLC 专线月付定位与优缺点分析 - 机场云,FlyingBird 飞鸟机场独立分析：月付梯队与适用场景
-FlowerCloud 花云机场评测,Review/Investigation,https://jichangyun.cc/review/flowercloud/index.html,Review Page,P1,FlowerCloud 花云机场怎么样？老牌 IEPL 专线特点与订阅机制解析 - 机场云,FlowerCloud 花云机场独立分析：架构特点与使用门槛
+机场资料库,Directory Hub,https://jichangyun.cc/airport/index.html,Directory Hub,P1,机场资料档案库｜14 家机场官方套餐、协议与节点地区汇总 - 机场云,机场资料档案库：14 家机场公开套餐与技术参数汇总
+微风网络 Breezenet 套餐,Navigational/Informational,https://jichangyun.cc/airport/breezenet/index.html,Brand Profile,P1,微风网络 Breezenet 官网套餐价格、线路协议与节点参数档案 - 机场云,微风网络 Breezenet 套餐价格与官方技术参数档案
+暮光网络套餐,Navigational/Informational,https://jichangyun.cc/airport/muguang/index.html,Brand Profile,P1,暮光网络 官网套餐价格、线路协议与节点参数档案 - 机场云,暮光网络 套餐价格与官方技术参数档案
+飞猫云套餐,Navigational/Informational,https://jichangyun.cc/airport/feimaoyun/index.html,Brand Profile,P1,飞猫云 官网套餐价格、线路协议与节点参数档案 - 机场云,飞猫云 套餐价格与官方技术参数档案
+无忧机场套餐,Navigational/Informational,https://jichangyun.cc/airport/wuyou/index.html,Brand Profile,P1,无忧 官网套餐价格、线路协议与节点参数档案 - 机场云,无忧 套餐价格与官方技术参数档案
+灵猫机场套餐,Navigational/Informational,https://jichangyun.cc/airport/lingmao/index.html,Brand Profile,P1,灵猫 官网套餐价格、线路协议与节点参数档案 - 机场云,灵猫 套餐价格与官方技术参数档案
+闪跃 FlashLeap 套餐,Navigational/Informational,https://jichangyun.cc/airport/flashleap/index.html,Brand Profile,P1,闪跃 FlashLeap 官网套餐价格、线路协议与节点参数档案 - 机场云,闪跃 FlashLeap 套餐价格与官方技术参数档案
+萤火虫 Firefly 套餐,Navigational/Informational,https://jichangyun.cc/airport/firefly/index.html,Brand Profile,P1,萤火虫（Firefly） 官网套餐价格、线路协议与节点参数档案 - 机场云,萤火虫（Firefly） 套餐价格与官方技术参数档案
+跨界机场套餐,Navigational/Informational,https://jichangyun.cc/airport/kuajiecloud/index.html,Brand Profile,P1,跨界 官网套餐价格、线路协议与节点参数档案 - 机场云,跨界 套餐价格与官方技术参数档案
+隐形人机场套餐,Navigational/Informational,https://jichangyun.cc/airport/yinxingren/index.html,Brand Profile,P1,隐形人 官网套餐价格、线路协议与节点参数档案 - 机场云,隐形人 套餐价格与官方技术参数档案
+飞V机场套餐,Navigational/Informational,https://jichangyun.cc/airport/feiv/index.html,Brand Profile,P1,飞V 官网套餐价格、线路协议与节点参数档案 - 机场云,飞V 套餐价格与官方技术参数档案
+梯子云 LadderCloud 套餐,Navigational/Informational,https://jichangyun.cc/airport/laddercloud/index.html,Brand Profile,P1,梯子云 LadderCloud 官网套餐价格、线路协议与节点参数档案 - 机场云,梯子云 LadderCloud 套餐价格与官方技术参数档案
+浪网 WaveNet 套餐,Navigational/Informational,https://jichangyun.cc/airport/wavenet/index.html,Brand Profile,P1,浪网 WaveNet 官网套餐价格、线路协议与节点参数档案 - 机场云,浪网 WaveNet 套餐价格与官方技术参数档案
+灵动云套餐,Navigational/Informational,https://jichangyun.cc/airport/lingdongcloud/index.html,Brand Profile,P1,灵动云 官网套餐价格、线路协议与节点参数档案 - 机场云,灵动云 套餐价格与官方技术参数档案
+全球云套餐,Navigational/Informational,https://jichangyun.cc/airport/quanqiuyun/index.html,Brand Profile,P1,全球云 官网套餐价格、线路协议与节点参数档案 - 机场云,全球云 套餐价格与官方技术参数档案
+机场评测汇总,Review Hub,https://jichangyun.cc/review/index.html,Review Hub,P1,独立机场评测与适用性分析汇总｜14 家品牌深度解析 - 机场云,独立机场评测与适用性分析汇总（14 家品牌）
+微风网络评测,Review/Investigation,https://jichangyun.cc/review/breezenet/index.html,Review Page,P1,微风网络 Breezenet 怎么样？IEPL/IPLC 专线优缺点、价格与适用人群评测 - 机场云,微风网络 Breezenet 独立分析：优缺点、套餐结构与适用人群评估
+暮光网络评测,Review/Investigation,https://jichangyun.cc/review/muguang/index.html,Review Page,P1,暮光网络 怎么样？专线节点架构优缺点、价格与适用人群评测 - 机场云,暮光网络 独立分析：优缺点、套餐结构与适用人群评估
+飞猫云评测,Review/Investigation,https://jichangyun.cc/review/feimaoyun/index.html,Review Page,P1,飞猫云 怎么样？IEPL/IPLC + 优质中转混合优缺点、价格与适用人群评测 - 机场云,飞猫云 独立分析：优缺点、套餐结构与适用人群评估
+无忧机场评测,Review/Investigation,https://jichangyun.cc/review/wuyou/index.html,Review Page,P1,无忧 怎么样？IPLC 内网专线优缺点、价格与适用人群评测 - 机场云,无忧 独立分析：优缺点、套餐结构与适用人群评估
+灵猫机场评测,Review/Investigation,https://jichangyun.cc/review/lingmao/index.html,Review Page,P1,灵猫 怎么样？IPLC 专线优缺点、价格与适用人群评测 - 机场云,灵猫 独立分析：优缺点、套餐结构与适用人群评估
+闪跃 FlashLeap 评测,Review/Investigation,https://jichangyun.cc/review/flashleap/index.html,Review Page,P1,闪跃 FlashLeap 怎么样？IPLC 纯专线优缺点、价格与适用人群评测 - 机场云,闪跃 FlashLeap 独立分析：优缺点、套餐结构与适用人群评估
+萤火虫 Firefly 评测,Review/Investigation,https://jichangyun.cc/review/firefly/index.html,Review Page,P1,萤火虫（Firefly） 怎么样？优质优化线路优缺点、价格与适用人群评测 - 机场云,萤火虫（Firefly） 独立分析：优缺点、套餐结构与适用人群评估
+跨界机场评测,Review/Investigation,https://jichangyun.cc/review/kuajiecloud/index.html,Review Page,P1,跨界 怎么样？全专线架构优缺点、价格与适用人群评测 - 机场云,跨界 独立分析：优缺点、套餐结构与适用人群评估
+隐形人机场评测,Review/Investigation,https://jichangyun.cc/review/yinxingren/index.html,Review Page,P1,隐形人 怎么样？IEPL 纯专线 + 原生双 ISP 落地优缺点、价格与适用人群评测 - 机场云,隐形人 独立分析：优缺点、套餐结构与适用人群评估
+飞V机场评测,Review/Investigation,https://jichangyun.cc/review/feiv/index.html,Review Page,P1,飞V 怎么样？优化线路（含不限时流量包）优缺点、价格与适用人群评测 - 机场云,飞V 独立分析：优缺点、套餐结构与适用人群评估
+梯子云 LadderCloud 评测,Review/Investigation,https://jichangyun.cc/review/laddercloud/index.html,Review Page,P1,梯子云 LadderCloud 怎么样？优化中转 / 专线结合优缺点、价格与适用人群评测 - 机场云,梯子云 LadderCloud 独立分析：优缺点、套餐结构与适用人群评估
+浪网 WaveNet 评测,Review/Investigation,https://jichangyun.cc/review/wavenet/index.html,Review Page,P1,浪网 WaveNet 怎么样？自研客户端优化线路优缺点、价格与适用人群评测 - 机场云,浪网 WaveNet 独立分析：优缺点、套餐结构与适用人群评估
+灵动云评测,Review/Investigation,https://jichangyun.cc/review/lingdongcloud/index.html,Review Page,P1,灵动云 怎么样？优化节点架构优缺点、价格与适用人群评测 - 机场云,灵动云 独立分析：优缺点、套餐结构与适用人群评估
+全球云评测,Review/Investigation,https://jichangyun.cc/review/quanqiuyun/index.html,Review Page,P1,全球云 怎么样？深度优化中转优缺点、价格与适用人群评测 - 机场云,全球云 独立分析：优缺点、套餐结构与适用人群评估
 代理客户端教程,Tutorial Hub,https://jichangyun.cc/guides/index.html,Tutorial Hub,P1,全平台机场客户端使用教程中心｜Windows、Android、iOS 与 macOS - 机场云,全平台机场节点客户端安装与订阅配置教程中心
 Windows 机场教程,How-To,https://jichangyun.cc/guides/windows/index.html,Tutorial Page,P1,Windows 电脑机场使用教程｜Clash Verge Rev 安装与节点导入指南 - 机场云,Windows 机场使用教程：Clash Verge Rev 配置与分流指南
 Android 机场教程,How-To,https://jichangyun.cc/guides/android/index.html,Tutorial Page,P1,Android 安卓手机机场教程｜Clash Meta 与 v2rayNG 节点导入步骤 - 机场云,Android 安卓机场节点配置教程：常见客户端上手指南
