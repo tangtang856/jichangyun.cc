@@ -1,5 +1,5 @@
 Keyword,Intent,Target URL,Page Type,Priority,Title,H1
-"机场推荐,梯子推荐,vpn推荐,vpn机场",Transactional/Commercial Investigation,https://jichangyun.cc/index.html,Pillar Home,P0,2026 机场推荐与梯子选购指南｜透明资料库与多维对比 - 机场云,2026 机场推荐与梯子选购指南：公开资料核验与多维对比
+"机场推荐,梯子推荐,vpn推荐,vpn机场",Transactional/Commercial Investigation,https://jichangyun.cc/index.html,Pillar Home,P0,2027 机场推荐与梯子选购指南｜透明资料库与多维对比 - 机场云,2027 机场推荐与梯子选购指南：公开资料核验与多维对比
 vpn推荐,Commercial Investigation,https://jichangyun.cc/recommend/index.html,Category Hub,P0,按场景筛选机场推荐与 VPN 方案｜六大使用需求专题 - 机场云,按使用场景筛选机场与 VPN 推荐方案
 性价比机场,Commercial Investigation,https://jichangyun.cc/recommend/budget/index.html,Cluster Page,P0,低预算与高性价比机场推荐｜飞V、微风网络与飞猫云套餐解析 - 机场云,低预算与高性价比机场推荐方案
 高端专线机场,Commercial Investigation,https://jichangyun.cc/recommend/premium/index.html,Cluster Page,P1,高端 IEPL 专线机场推荐｜隐形人、闪跃、灵猫、跨界与浪网方案 - 机场云,高端 IEPL 专线机场推荐与适用评估
@@ -7,8 +7,8 @@ vpn推荐,Commercial Investigation,https://jichangyun.cc/recommend/index.html,Ca
 稳定 vpn机场,Commercial Investigation,https://jichangyun.cc/recommend/stable/index.html,Cluster Page,P1,稳定 VPN 机场与线路架构参考｜专线搭配备用方案 - 机场云,追求稳定性如何选机场与 VPN 线路架构
 AI 机场节点,Commercial/Informational,https://jichangyun.cc/recommend/ai/index.html,Cluster Page,P0,AI 工具适用机场节点筛选｜ChatGPT 与 Claude 节点方案 - 机场云,AI 服务适用机场节点筛选与地区兼容说明
 流媒体机场节点,Commercial/Informational,https://jichangyun.cc/recommend/streaming/index.html,Cluster Page,P1,流媒体解锁机场节点说明｜Netflix 4K 与 Disney+ 方案汇总 - 机场云,流媒体解锁机场节点说明与已核验资料汇总
-机场排行榜,Commercial Investigation,https://jichangyun.cc/ranking/index.html,Category Hub,P0,机场多维排行榜中心｜综合透明度、性价比、低预算与稳定性榜 - 机场云,2026 机场多维排行榜中心（基于公开核验资料）
-综合机场推荐,Commercial Investigation,https://jichangyun.cc/ranking/overall/index.html,Ranking Page,P0,2026 机场综合排行榜｜14 家品牌公开资料透明度与规格对比 - 机场云,2026 机场综合排行榜（14 家公开可核验维度对比）
+机场排行榜,Commercial Investigation,https://jichangyun.cc/ranking/index.html,Category Hub,P0,机场多维排行榜中心｜综合透明度、性价比、低预算与稳定性榜 - 机场云,2027 机场多维排行榜中心（基于公开核验资料）
+综合机场推荐,Commercial Investigation,https://jichangyun.cc/ranking/overall/index.html,Ranking Page,P0,2027 机场综合排行榜｜14 家品牌公开资料透明度与规格对比 - 机场云,2027 机场综合排行榜（14 家公开可核验维度对比）
 性价比机场排行,Commercial Investigation,https://jichangyun.cc/ranking/value/index.html,Ranking Page,P0,性价比机场排行榜｜14 家每 GB 流量单价折算与计费周期对比 - 机场云,性价比机场排行榜：每 GB 单价自动折算对比
 平价机场排行,Commercial Investigation,https://jichangyun.cc/ranking/budget/index.html,Ranking Page,P1,低预算机场门槛排行｜¥4.9 起至 ¥20 档入手成本排序 - 机场云,低预算机场门槛排行：按最低入手成本排序
 稳定线路机场排行,Commercial Investigation,https://jichangyun.cc/ranking/stable/index.html,Ranking Page,P1,稳定架构机场参考榜｜IEPL/IPLC 纯专线与双协议架构对比 - 机场云,稳定架构机场参考榜：专线与基础设施透明度对比
@@ -29,20 +29,20 @@ AI 机场节点,Commercial/Informational,https://jichangyun.cc/recommend/ai/inde
 "灵动云,灵动云官网,灵动云套餐价格,灵动云流量配额,灵动云节点测速,"灵动云套餐价格表、流量规格、节点地区与测速基准档案 - 机场云","灵动云套餐价格、流量配额与节点测速参数档案"
 "全球云,全球云官网,全球云套餐价格,全球云流量配额,全球云节点测速,"全球云套餐价格表、流量规格、节点地区与测速基准档案 - 机场云","全球云套餐价格、流量配额与节点测速参数档案"
 机场评测汇总,Review Hub,https://jichangyun.cc/review/index.html,Review Hub,P1,独立机场评测与适用性分析汇总｜14 家品牌深度解析 - 机场云,独立机场评测与适用性分析汇总（14 家品牌）
-"微风网络如何,微风网络怎么样,微风网络 Breezenet,微风网络套餐价格,微风网络流量,"微风网络如何？2026 微风网络 Breezenet套餐价格、200GB-500GB流量、节点分布与测速评测 - 机场云","微风网络如何？微风网络 Breezenet套餐价格、流量节点与测速深度评测"
-"暮光网络如何,暮光网络怎么样,暮光网络,暮光网络套餐价格,暮光网络流量,"暮光网络如何？2026 暮光网络套餐价格、120GB-300GB流量、节点分布与测速评测 - 机场云","暮光网络如何？暮光网络套餐价格、流量节点与测速深度评测"
-"飞猫云如何,飞猫云怎么样,飞猫云,飞猫云套餐价格,飞猫云流量,"飞猫云如何？2026 飞猫云套餐价格、150GB-350GB流量、节点分布与测速评测 - 机场云","飞猫云如何？飞猫云套餐价格、流量节点与测速深度评测"
-"无忧机场如何,无忧机场怎么样,无忧,无忧机场套餐价格,无忧机场流量,"无忧机场如何？2026 无忧套餐价格、100GB-260GB流量、节点分布与测速评测 - 机场云","无忧机场如何？无忧套餐价格、流量节点与测速深度评测"
-"灵猫机场如何,灵猫机场怎么样,灵猫,灵猫机场套餐价格,灵猫机场流量,"灵猫机场如何？2026 灵猫套餐价格、150GB-350GB流量、节点分布与测速评测 - 机场云","灵猫机场如何？灵猫套餐价格、流量节点与测速深度评测"
-"闪跃如何,闪跃怎么样,闪跃 FlashLeap,闪跃套餐价格,闪跃流量,"闪跃 FlashLeap如何？2026 闪跃 FlashLeap套餐价格、150GB-360GB流量、节点分布与测速评测 - 机场云","闪跃 FlashLeap如何？闪跃 FlashLeap套餐价格、流量节点与测速深度评测"
-"萤火虫如何,萤火虫怎么样,萤火虫（Firefly）,萤火虫套餐价格,萤火虫流量,"萤火虫机场如何？2026 萤火虫（Firefly）套餐价格、60GB-160GB流量、节点分布与测速评测 - 机场云","萤火虫机场如何？萤火虫（Firefly）套餐价格、流量节点与测速深度评测"
-"跨界机场如何,跨界机场怎么样,跨界,跨界机场套餐价格,跨界机场流量,"跨界机场如何？2026 跨界套餐价格、120GB-320GB流量、节点分布与测速评测 - 机场云","跨界机场如何？跨界套餐价格、流量节点与测速深度评测"
-"隐形人机场如何,隐形人机场怎么样,隐形人,隐形人机场套餐价格,隐形人机场流量,"隐形人机场如何？2026 隐形人套餐价格、144GB-350GB流量、节点分布与测速评测 - 机场云","隐形人机场如何？隐形人套餐价格、流量节点与测速深度评测"
-"飞V机场如何,飞V机场怎么样,飞V,飞V机场套餐价格,飞V机场流量,"飞V机场如何？2026 飞V套餐价格、100GB-200GB流量、节点分布与测速评测 - 机场云","飞V机场如何？飞V套餐价格、流量节点与测速深度评测"
-"梯子云如何,梯子云怎么样,梯子云 LadderCloud,梯子云套餐价格,梯子云流量,"梯子云 LadderCloud如何？2026 梯子云 LadderCloud套餐价格、125GB-350GB流量、节点分布与测速评测 - 机场云","梯子云 LadderCloud如何？梯子云 LadderCloud套餐价格、流量节点与测速深度评测"
-"浪网如何,浪网怎么样,浪网 WaveNet,浪网套餐价格,浪网流量,"浪网 WaveNet如何？2026 浪网 WaveNet套餐价格、150GB-360GB流量、节点分布与测速评测 - 机场云","浪网 WaveNet如何？浪网 WaveNet套餐价格、流量节点与测速深度评测"
-"灵动云如何,灵动云怎么样,灵动云,灵动云套餐价格,灵动云流量,"灵动云如何？2026 灵动云套餐价格、100GB-260GB流量、节点分布与测速评测 - 机场云","灵动云如何？灵动云套餐价格、流量节点与测速深度评测"
-"全球云如何,全球云怎么样,全球云,全球云套餐价格,全球云流量,"全球云如何？2026 全球云套餐价格、120GB-300GB流量、节点分布与测速评测 - 机场云","全球云如何？全球云套餐价格、流量节点与测速深度评测"
+"微风网络如何,微风网络怎么样,微风网络 Breezenet,微风网络套餐价格,微风网络流量,"微风网络如何？2027 微风网络 Breezenet套餐价格、200GB-500GB流量、节点分布与测速评测 - 机场云","微风网络如何？微风网络 Breezenet套餐价格、流量节点与测速深度评测"
+"暮光网络如何,暮光网络怎么样,暮光网络,暮光网络套餐价格,暮光网络流量,"暮光网络如何？2027 暮光网络套餐价格、120GB-300GB流量、节点分布与测速评测 - 机场云","暮光网络如何？暮光网络套餐价格、流量节点与测速深度评测"
+"飞猫云如何,飞猫云怎么样,飞猫云,飞猫云套餐价格,飞猫云流量,"飞猫云如何？2027 飞猫云套餐价格、150GB-350GB流量、节点分布与测速评测 - 机场云","飞猫云如何？飞猫云套餐价格、流量节点与测速深度评测"
+"无忧机场如何,无忧机场怎么样,无忧,无忧机场套餐价格,无忧机场流量,"无忧机场如何？2027 无忧套餐价格、100GB-260GB流量、节点分布与测速评测 - 机场云","无忧机场如何？无忧套餐价格、流量节点与测速深度评测"
+"灵猫机场如何,灵猫机场怎么样,灵猫,灵猫机场套餐价格,灵猫机场流量,"灵猫机场如何？2027 灵猫套餐价格、150GB-350GB流量、节点分布与测速评测 - 机场云","灵猫机场如何？灵猫套餐价格、流量节点与测速深度评测"
+"闪跃如何,闪跃怎么样,闪跃 FlashLeap,闪跃套餐价格,闪跃流量,"闪跃 FlashLeap如何？2027 闪跃 FlashLeap套餐价格、150GB-360GB流量、节点分布与测速评测 - 机场云","闪跃 FlashLeap如何？闪跃 FlashLeap套餐价格、流量节点与测速深度评测"
+"萤火虫如何,萤火虫怎么样,萤火虫（Firefly）,萤火虫套餐价格,萤火虫流量,"萤火虫机场如何？2027 萤火虫（Firefly）套餐价格、60GB-160GB流量、节点分布与测速评测 - 机场云","萤火虫机场如何？萤火虫（Firefly）套餐价格、流量节点与测速深度评测"
+"跨界机场如何,跨界机场怎么样,跨界,跨界机场套餐价格,跨界机场流量,"跨界机场如何？2027 跨界套餐价格、120GB-320GB流量、节点分布与测速评测 - 机场云","跨界机场如何？跨界套餐价格、流量节点与测速深度评测"
+"隐形人机场如何,隐形人机场怎么样,隐形人,隐形人机场套餐价格,隐形人机场流量,"隐形人机场如何？2027 隐形人套餐价格、144GB-350GB流量、节点分布与测速评测 - 机场云","隐形人机场如何？隐形人套餐价格、流量节点与测速深度评测"
+"飞V机场如何,飞V机场怎么样,飞V,飞V机场套餐价格,飞V机场流量,"飞V机场如何？2027 飞V套餐价格、100GB-200GB流量、节点分布与测速评测 - 机场云","飞V机场如何？飞V套餐价格、流量节点与测速深度评测"
+"梯子云如何,梯子云怎么样,梯子云 LadderCloud,梯子云套餐价格,梯子云流量,"梯子云 LadderCloud如何？2027 梯子云 LadderCloud套餐价格、125GB-350GB流量、节点分布与测速评测 - 机场云","梯子云 LadderCloud如何？梯子云 LadderCloud套餐价格、流量节点与测速深度评测"
+"浪网如何,浪网怎么样,浪网 WaveNet,浪网套餐价格,浪网流量,"浪网 WaveNet如何？2027 浪网 WaveNet套餐价格、150GB-360GB流量、节点分布与测速评测 - 机场云","浪网 WaveNet如何？浪网 WaveNet套餐价格、流量节点与测速深度评测"
+"灵动云如何,灵动云怎么样,灵动云,灵动云套餐价格,灵动云流量,"灵动云如何？2027 灵动云套餐价格、100GB-260GB流量、节点分布与测速评测 - 机场云","灵动云如何？灵动云套餐价格、流量节点与测速深度评测"
+"全球云如何,全球云怎么样,全球云,全球云套餐价格,全球云流量,"全球云如何？2027 全球云套餐价格、120GB-300GB流量、节点分布与测速评测 - 机场云","全球云如何？全球云套餐价格、流量节点与测速深度评测"
 代理客户端教程,Tutorial Hub,https://jichangyun.cc/guides/index.html,Tutorial Hub,P1,全平台机场客户端使用教程中心｜Windows、Android、iOS 与 macOS - 机场云,全平台机场节点客户端安装与订阅配置教程中心
 Windows 机场教程,How-To,https://jichangyun.cc/guides/windows/index.html,Tutorial Page,P1,Windows 电脑机场使用教程｜Clash Verge Rev 安装与节点导入指南 - 机场云,Windows 机场使用教程：Clash Verge Rev 配置与分流指南
 Android 机场教程,How-To,https://jichangyun.cc/guides/android/index.html,Tutorial Page,P1,Android 安卓手机机场教程｜Clash Meta 与 v2rayNG 节点导入步骤 - 机场云,Android 安卓机场节点配置教程：常见客户端上手指南
@@ -136,9 +136,9 @@ CN2 GIA 线路是什么,Informational,https://jichangyun.cc/glossary/cn2-gia/ind
 "Zoom Google Meet 远程办公 专线 机场",Informational,https://jichangyun.cc/blog/remote-work-zoom-meet/index.html,Guide Article,P2,"跨国远程会议（Zoom / Google Meet / Teams）选专线还是中转机场 - 机场云","跨国远程会议（Zoom / Google Meet / Teams）选专线还是中转机场"
 "跨境电商 亚马逊 防关联 机场 独立IP",Informational,https://jichangyun.cc/blog/cross-border-ecommerce/index.html,Guide Article,P2,"跨境电商卖家用机场还是独立住宅 VPS？场景边界与合规提醒 - 机场云","跨境电商卖家用机场还是独立住宅 VPS？场景边界与合规提醒"
 "双ISP 原生落地 IP信誉度 AI风控",Informational,https://jichangyun.cc/blog/dual-isp-vs-datacenter/index.html,Guide Article,P2,"什么是双 ISP 原生落地？它对 AI 与海外账号风控有何实际意义 - 机场云","什么是双 ISP 原生落地？它对 AI 与海外账号风控有何实际意义"
-"VLESS Trojan 协议对比 机场",Informational,https://jichangyun.cc/blog/vless-vs-trojan/index.html,Guide Article,P2,"VLESS 与 Trojan 协议深度对比：2026 年主流机场为何普遍转向它们 - 机场云","VLESS 与 Trojan 协议深度对比：2026 年主流机场为何普遍转向它们"
+"VLESS Trojan 协议对比 机场",Informational,https://jichangyun.cc/blog/vless-vs-trojan/index.html,Guide Article,P2,"VLESS 与 Trojan 协议深度对比：2027 年主流机场为何普遍转向它们 - 机场云","VLESS 与 Trojan 协议深度对比：2027 年主流机场为何普遍转向它们"
 "Hysteria2 协议 UDP QoS 优缺点",Informational,https://jichangyun.cc/blog/hysteria2-pros-cons/index.html,Guide Article,P2,"Hysteria2 协议有什么特点？高丢包环境下提速优势与 UDP QoS 限制 - 机场云","Hysteria2 协议有什么特点？高丢包环境下提速优势与 UDP QoS 限制"
-"Shadowsocks SS 协议 IPLC IEPL 专线",Informational,https://jichangyun.cc/blog/shadowsocks-still-relevant/index.html,Guide Article,P2,"为什么 2026 年很多 IEPL/IPLC 专线机场依然主力采用 Shadowsocks - 机场云","为什么 2026 年很多 IEPL/IPLC 专线机场依然主力采用 Shadowsocks"
+"Shadowsocks SS 协议 IPLC IEPL 专线",Informational,https://jichangyun.cc/blog/shadowsocks-still-relevant/index.html,Guide Article,P2,"为什么 2027 年很多 IEPL/IPLC 专线机场依然主力采用 Shadowsocks - 机场云","为什么 2027 年很多 IEPL/IPLC 专线机场依然主力采用 Shadowsocks"
 "VMess VLESS V2Ray 时间同步",Informational,https://jichangyun.cc/blog/vmess-vs-vless/index.html,Guide Article,P2,"从 VMess 到 VLESS 演进了什么？为何时间同步对 V2Ray 如此关键 - 机场云","从 VMess 到 VLESS 演进了什么？为何时间同步对 V2Ray 如此关键"
 "VLESS Reality TLS 伪装原理",Informational,https://jichangyun.cc/blog/reality-tls-explained/index.html,Guide Article,P2,"VLESS + Reality 免域名伪装技术原理通俗讲解 - 机场云","VLESS + Reality 免域名伪装技术原理通俗讲解"
 "IEPL专线 BGP中转 晚高峰 区别",Informational,https://jichangyun.cc/blog/iepl-vs-transit/index.html,Guide Article,P2,"IEPL 内网专线与普通 BGP 中转机场在晚高峰的本质架构差别 - 机场云","IEPL 内网专线与普通 BGP 中转机场在晚高峰的本质架构差别"
@@ -180,7 +180,7 @@ CN2 GIA 线路是什么,Informational,https://jichangyun.cc/glossary/cn2-gia/ind
 "iPad 考研 网课 YouTube 流量 方案",Informational,https://jichangyun.cc/blog/ipad-pro-study-proxy/index.html,Guide Article,P2,"iPad 搭配 Apple Pencil 看海外网课与查阅外文 PDF 的流量方案 - 机场云","iPad 搭配 Apple Pencil 看海外网课与查阅外文 PDF 的流量方案"
 "留学生 回国探亲 临时梯子 月付",Informational,https://jichangyun.cc/blog/overseas-study-return-note/index.html,Guide Article,P2,"出国留学前与回国短期探亲期间的网络节点切换建议 - 机场云","出国留学前与回国短期探亲期间的网络节点切换建议"
 "Bing Google 技术检索 Rule 分流",Informational,https://jichangyun.cc/blog/bing-google-search-tips/index.html,Guide Article,P2,"学术与技术检索对比：何时需要切换海外搜索与开发者文档直连 - 机场云","学术与技术检索对比：何时需要切换海外搜索与开发者文档直连"
-"机场FAQ 常见问题汇总 2026 速查",Informational,https://jichangyun.cc/blog/airport-faq-2026/index.html,Guide Article,P2,"2026 机场与梯子使用高频 20 问汇总（从购买到日常维护） - 机场云","2026 机场与梯子使用高频 20 问汇总（从购买到日常维护）"
+"机场FAQ 常见问题汇总 2027 速查",Informational,https://jichangyun.cc/blog/airport-faq-2027/index.html,Guide Article,P2,"2027 机场与梯子使用高频 20 问汇总（从购买到日常维护） - 机场云","2027 机场与梯子使用高频 20 问汇总（从购买到日常维护）"
 "机场云 编辑流程 核验标准 透明",Informational,https://jichangyun.cc/blog/how-we-verify-airport-data/index.html,Guide Article,P2,"机场云如何核验 14 家服务商数据？公开透明编辑流程说明 - 机场云","机场云如何核验 14 家服务商数据？公开透明编辑流程说明"
 "月付 季付 半年付 续费周期 风险",Informational,https://jichangyun.cc/blog/single-month-vs-quarterly/index.html,Guide Article,P2,"单月付、季付与半年付折扣到底差多少？不同稳定性预期下的最优续费周期 - 机场云","单月付、季付与半年付折扣到底差多少？不同稳定性预期下的最优续费周期"
 "Windows Defender 误报 木马 Clash Mihomo SHA256",Informational,https://jichangyun.cc/blog/windows-defender-false-positive/index.html,Guide Article,P2,"Clash Verge / Mihomo 内核被杀毒软件误报木马的原因与官方校验方法 - 机场云","Clash Verge / Mihomo 内核被杀毒软件误报木马的原因与官方校验方法"

@@ -18,7 +18,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://edp01.breezenetaff.com/#/?code=h4GlIXwC",
       advantages: ["¥8/月起享 200GB 大流量", "IEPL/IPLC 专线架构", "支持 VLESS/SS/Trojan 三协议", "优惠码 weifeng90 可用"],
       disadvantages: ["入门档大促期间部分节点可能触发智能排队", "未在本站实测晚高峰吞吐"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "feiv",
@@ -38,7 +38,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://varnexa.flyvaff.com/#/?code=Ks7qO8qe",
       advantages: ["¥4.9/月极低试错门槛", "提供 ¥29/200GB 不限时备用流量包", "支持 Trojan/V2Ray 主流协议"],
       disadvantages: ["入门版限 3 台设备与 300Mbps 端口", "晚高峰带宽与 4K 流媒体支持偏基础"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "feimaoyun",
@@ -58,7 +58,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx",
       advantages: ["单月 ¥16 享 350GB、年付折算 ¥7/月享 150GB", "专线与中转智能调度", "优惠码 flycat888 可用"],
       disadvantages: ["冷门小众地区节点较少", "¥7 起步需以年付周期折算"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "firefly",
@@ -78,7 +78,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://vip02.fireflyaff.com/#/?code=uTKLkAyC",
       advantages: ["年付折算约 ¥8/月、标准月付 ¥16/160GB", "VLESS 与 Trojan 现代加密协议", "优惠码 firefly 可用"],
       disadvantages: ["年付入门档仅 60GB 且限 3 台设备", "未披露专线具体占比"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "wuyou",
@@ -98,7 +98,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J",
       advantages: ["¥19/月起即可体验 IPLC 专线", "100GB/260GB 梯队清晰", "优惠码 wuyou666 可用"],
       disadvantages: ["基础档端口上限 400 Mbps 处于中等水平", "未在本站实测晚高峰延迟"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "muguang",
@@ -118,7 +118,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://varnexa.twilightaff.com/#/?code=8EtJCnBT",
       advantages: ["专线节点支持 VLESS 安全协议", "120GB 起步且覆盖德国地区", "300GB 进阶档折合 ¥0.127/GB"],
       disadvantages: ["设备上限 4–6 台", "无免费试用通道"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "lingdongcloud",
@@ -138,7 +138,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://varnexa.lingdongaff.com/#/?code=kd4yTgUr",
       advantages: ["¥20/100GB 参数清晰无套路", "Trojan 与 Shadowsocks 兼容度高", "畅享版 ¥36/260GB 单价更低"],
       disadvantages: ["优惠促销码较少", "未明示内部专线比例"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "quanqiuyun",
@@ -158,7 +158,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://sswdh.gcvipaff.com/#/?code=8N1mSmYo",
       advantages: ["深度优化中转 ¥20/120GB 均衡实用", "VLESS 与 Trojan 双新协议", "优惠码 tt88 可用"],
       disadvantages: ["中转架构理论延迟略高于纯内网专线", "仅覆盖 5 大核心区"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "kuajiecloud",
@@ -178,7 +178,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://vip02.kuajieaff.com/#/?code=CpJKZicY",
       advantages: ["全专线架构定位且不含低端公网中转", "Shadowsocks 轻量协议移动端省电", "覆盖英国节点"],
       disadvantages: ["月付热门款偶有售罄需补货", "暂无公开优惠码"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "yinxingren",
@@ -198,7 +198,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://varnexa.invisibleaff.com/#/?code=5BkMj6bD",
       advantages: ["IEPL 纯专线 + 原生双 ISP 落地", "起步 144GB、主力 8 台设备千兆端口", "支持 Hysteria2 协议与优惠码 yxr888"],
       disadvantages: ["起步门槛 ¥24 高于普通中转机场", "不支持免费试用"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "flashleap",
@@ -218,7 +218,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3",
       advantages: ["IPLC 纯专线骨干定位", "¥24/150GB、¥46/360GB 单价递减合理", "支持优惠码 shanyue"],
       disadvantages: ["促销期热门节点库存较紧", "地区集中于 5 大主流区域"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "lingmao",
@@ -238,7 +238,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://vip02.civetaff.com/#/?code=SXY8qyrG",
       advantages: ["IPLC 专线 150GB 起步配额充裕", "覆盖英国及主流亚太美区", "旗舰版提供千兆端口"],
       disadvantages: ["月付门槛 ¥25 起步", "暂无公开优惠码"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "laddercloud",
@@ -258,7 +258,7 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://varnexa.ladderaff.com/#/?code=eC6eLAbq",
       advantages: ["提供至高 500GB 大流量弹性方案", "SS/Trojan/V2Ray 三协议全兼容", "千兆大带宽端口"],
       disadvantages: ["¥25/125GB 起步单价略高于入门中转", "未公开专属优惠码"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     },
     {
       id: "wavenet",
@@ -278,18 +278,18 @@ window.JICHANGYUN_DATA = {
       affiliateUrl: "https://varnexa.wavenetaff.com/#/?code=8fwQQBdy",
       advantages: ["5–8 台多设备并行支持", "覆盖英、德等 7 国节点", "配套自研客户端优化与 VLESS/Trojan 协议"],
       disadvantages: ["月付门槛 ¥30 起步偏高", "偏向中高阶及多设备用户"],
-      lastVerified: "2026-12-02"
+      lastVerified: "2027-12-02"
     }
   ],
   searchIndex: [
-    { title: "首页：2026 机场推荐与梯子选购指南", url: "index.html", type: "首页", keywords: "机场推荐 梯子推荐 vpn推荐 vpn机场 首页" },
+    { title: "首页：2027 机场推荐与梯子选购指南", url: "index.html", type: "首页", keywords: "机场推荐 梯子推荐 vpn推荐 vpn机场 首页" },
     { title: "低预算与高性价比机场推荐", url: "recommend/budget/index.html", type: "场景推荐", keywords: "性价比机场 低预算 平价 微风 飞V 飞猫云 萤火虫" },
     { title: "高端 IEPL 专线机场推荐", url: "recommend/premium/index.html", type: "场景推荐", keywords: "高端专线 IEPL IPLC 隐形人 闪跃 灵猫 浪网 跨界" },
     { title: "新手梯子与入门机场推荐", url: "recommend/beginner/index.html", type: "场景推荐", keywords: "新手 梯子推荐 入门 微风 飞猫云 无忧 灵动云 全球云" },
     { title: "稳定线路与晚高峰架构选择", url: "recommend/stable/index.html", type: "场景推荐", keywords: "稳定 vpn机场 专线 隐形人 闪跃 无忧 暮光" },
     { title: "AI 工具适用机场节点筛选", url: "recommend/ai/index.html", type: "场景推荐", keywords: "AI 机场节点 ChatGPT Claude 隐形人 微风 浪网" },
     { title: "流媒体解锁机场节点说明", url: "recommend/streaming/index.html", type: "场景推荐", keywords: "流媒体 Netflix Disney+ 机场节点 梯子云 闪跃" },
-    { title: "2026 机场综合排行榜", url: "ranking/overall/index.html", type: "排行榜", keywords: "综合排行 机场排行 14家" },
+    { title: "2027 机场综合排行榜", url: "ranking/overall/index.html", type: "排行榜", keywords: "综合排行 机场排行 14家" },
     { title: "性价比机场排行榜（每 GB 单价折算）", url: "ranking/value/index.html", type: "排行榜", keywords: "性价比机场 每GB单价 流量折算" },
     { title: "低预算机场门槛排行", url: "ranking/budget/index.html", type: "排行榜", keywords: "低预算 起步价格 门槛 飞V 微风 飞猫云" },
     { title: "稳定架构机场参考榜", url: "ranking/stable/index.html", type: "排行榜", keywords: "稳定 专线 IPLC IEPL 隐形人 闪跃" },
@@ -407,9 +407,9 @@ window.JICHANGYUN_DATA = {
     {"title":"跨国远程会议（Zoom / Google Meet / Teams）选专线还是中转机场","url":"blog/remote-work-zoom-meet/index.html","type":"选购文章","keywords":"Zoom Google Meet 远程办公 专线 机场"},
     {"title":"跨境电商卖家用机场还是独立住宅 VPS？场景边界与合规提醒","url":"blog/cross-border-ecommerce/index.html","type":"选购文章","keywords":"跨境电商 亚马逊 防关联 机场 独立IP"},
     {"title":"什么是双 ISP 原生落地？它对 AI 与海外账号风控有何实际意义","url":"blog/dual-isp-vs-datacenter/index.html","type":"选购文章","keywords":"双ISP 原生落地 IP信誉度 AI风控"},
-    {"title":"VLESS 与 Trojan 协议深度对比：2026 年主流机场为何普遍转向它们","url":"blog/vless-vs-trojan/index.html","type":"选购文章","keywords":"VLESS Trojan 协议对比 机场"},
+    {"title":"VLESS 与 Trojan 协议深度对比：2027 年主流机场为何普遍转向它们","url":"blog/vless-vs-trojan/index.html","type":"选购文章","keywords":"VLESS Trojan 协议对比 机场"},
     {"title":"Hysteria2 协议有什么特点？高丢包环境下提速优势与 UDP QoS 限制","url":"blog/hysteria2-pros-cons/index.html","type":"选购文章","keywords":"Hysteria2 协议 UDP QoS 优缺点"},
-    {"title":"为什么 2026 年很多 IEPL/IPLC 专线机场依然主力采用 Shadowsocks","url":"blog/shadowsocks-still-relevant/index.html","type":"选购文章","keywords":"Shadowsocks SS 协议 IPLC IEPL 专线"},
+    {"title":"为什么 2027 年很多 IEPL/IPLC 专线机场依然主力采用 Shadowsocks","url":"blog/shadowsocks-still-relevant/index.html","type":"选购文章","keywords":"Shadowsocks SS 协议 IPLC IEPL 专线"},
     {"title":"从 VMess 到 VLESS 演进了什么？为何时间同步对 V2Ray 如此关键","url":"blog/vmess-vs-vless/index.html","type":"选购文章","keywords":"VMess VLESS V2Ray 时间同步"},
     {"title":"VLESS + Reality 免域名伪装技术原理通俗讲解","url":"blog/reality-tls-explained/index.html","type":"选购文章","keywords":"VLESS Reality TLS 伪装原理"},
     {"title":"IEPL 内网专线与普通 BGP 中转机场在晚高峰的本质架构差别","url":"blog/iepl-vs-transit/index.html","type":"选购文章","keywords":"IEPL专线 BGP中转 晚高峰 区别"},
@@ -451,7 +451,7 @@ window.JICHANGYUN_DATA = {
     {"title":"iPad 搭配 Apple Pencil 看海外网课与查阅外文 PDF 的流量方案","url":"blog/ipad-pro-study-proxy/index.html","type":"选购文章","keywords":"iPad 考研 网课 YouTube 流量 方案"},
     {"title":"出国留学前与回国短期探亲期间的网络节点切换建议","url":"blog/overseas-study-return-note/index.html","type":"选购文章","keywords":"留学生 回国探亲 临时梯子 月付"},
     {"title":"学术与技术检索对比：何时需要切换海外搜索与开发者文档直连","url":"blog/bing-google-search-tips/index.html","type":"选购文章","keywords":"Bing Google 技术检索 Rule 分流"},
-    {"title":"2026 机场与梯子使用高频 20 问汇总（从购买到日常维护）","url":"blog/airport-faq-2026/index.html","type":"选购文章","keywords":"机场FAQ 常见问题汇总 2026 速查"},
+    {"title":"2027 机场与梯子使用高频 20 问汇总（从购买到日常维护）","url":"blog/airport-faq-2027/index.html","type":"选购文章","keywords":"机场FAQ 常见问题汇总 2027 速查"},
     {"title":"机场云如何核验 14 家服务商数据？公开透明编辑流程说明","url":"blog/how-we-verify-airport-data/index.html","type":"选购文章","keywords":"机场云 编辑流程 核验标准 透明"},
     {"title":"单月付、季付与半年付折扣到底差多少？不同稳定性预期下的最优续费周期","url":"blog/single-month-vs-quarterly/index.html","type":"选购文章","keywords":"月付 季付 半年付 续费周期 风险"},
     {"title":"Clash Verge / Mihomo 内核被杀毒软件误报木马的原因与官方校验方法","url":"blog/windows-defender-false-positive/index.html","type":"选购文章","keywords":"Windows Defender 误报 木马 Clash Mihomo SHA256"},
