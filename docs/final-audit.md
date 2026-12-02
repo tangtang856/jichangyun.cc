@@ -14,6 +14,7 @@
 | :--- | :--- | :--- | :--- |
 | 缺失 Title / 重复 Title | `scripts/audit-seo.ts` | **PASS** | 188 个页面均具备独立 `<title>`，0 重复 |
 | 缺失 Description / 重复 Description | `scripts/audit-seo.ts` | **PASS** | 188 个页面均具备独立 `<meta name="description">`，0 重复 |
+| 品牌页 TDK Keywords 完整性 | `scripts/audit-seo.ts` | **PASS** | 全部 14 家品牌的 28 个档案与评测页均具备完整 TDK（Title + Description + Keywords） |
 | 唯一 H1 检查 | `scripts/audit-seo.ts` | **PASS** | 188 个页面均且仅有 1 个 `<h1>` |
 | Canonical 检查 | `scripts/audit-seo.ts` | **PASS** | 全部指向 `https://jichangyun.cc/...`，无 `localhost` 或错误域名 |
 | Robots Meta 检查 | `scripts/audit-seo.ts` | **PASS** | 187 页为 `index,follow`，`404.html` 为 `noindex,follow` |

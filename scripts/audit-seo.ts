@@ -50,6 +50,13 @@ for (const file of files) {
     descriptions.set(desc, [...(descriptions.get(desc) ?? []), rel]);
   }
 
+  if (/^(?:airport|review)\/[^/]+\/index\.html$/i.test(rel)) {
+    const kw = matchOne(html, /<meta\s+name=["']keywords["']\s+content=["']([\s\S]*?)["']\s*\/?>/i);
+    if (!kw) {
+      issues.push({ file: rel, rule: "Missing TDK Keywords", detail: "brand page meta keywords missing or empty" });
+    }
+  }
+
   const h1Matches = html.match(/<h1[\s>]/gi) ?? [];
   if (h1Matches.length !== 1) {
     issues.push({ file: rel, rule: "H1 Count", detail: `Expected 1 <h1>, found ${h1Matches.length}` });
