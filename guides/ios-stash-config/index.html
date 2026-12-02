@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iOS Stash 客户端导入 Clash 订阅、覆写规则与基础设置教程 - 机场云</title>
+  <meta name="description" content="苹果 iPhone/iPad 上 Clash 生态原生客户端 Stash 使用指南：订阅导入、策略组切换、覆写（Override）用途与节能建议。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://jichangyun.cc/guides/ios-stash-config/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangyun.cc/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://jichangyun.cc/guides/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "iOS Stash 客户端导入 Clash 订阅、覆写规则与基础设置教程", "item": "https://jichangyun.cc/guides/ios-stash-config/index.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "iOS Stash 客户端导入 Clash 订阅、覆写规则与基础设置教程",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "author": { "@type": "Organization", "name": "机场云编辑部" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">云</span><span>机场云</span><span class="brand-sub">jichangyun.cc</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a class="active" href="../index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="btn btn-outline btn-sm" data-open-search>站内搜索</button><button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav">菜单</button></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">使用教程</a><span>/</span><span>macOS 与 iOS</span></nav>
+      <h1>iOS Stash 客户端导入 Clash 订阅、覆写规则与基础设置教程</h1>
+      <div class="page-meta"><span>适用平台：iOS / iPadOS</span><span>分类：macOS 与 iOS</span><span>更新：2026-12-02</span></div>
+    </div>
+  </section>
+
+  <main class="container content-layout">
+    <article class="prose">
+      <div class="callout callout-info">
+        <div class="callout-title">与桌面端配置文件互通</div>
+        <p style="margin-bottom:0;">如果你在电脑上习惯 Clash Verge 的策略组命名与分流体验，在手机上直接导入机场的 Clash 订阅链接即可在 Stash 中获得一致的分流逻辑。</p>
+      </div>
+
+      <p>Stash 是 iOS 生态中完整兼容 Clash YAML 配置与规则体系的现代客户端，界面美观且支持按需配置覆写（Override）。</p>
+
+      <h2>准备条件</h2>
+      <ul>
+        <li>已通过外区 Apple ID 下载正版 Stash</li>
+        <li>机场提供的 Clash 格式订阅链接</li>
+      </ul>
+
+      <h2>第一步：导入订阅配置</h2>
+      <ol>
+        <li>打开 Stash，在首页点击当前配置文件栏，选择“从 URL 下载配置”。</li>
+        <li>粘贴机场 Clash 订阅地址并命名保存，确保页面顶部显示配置文件加载成功。</li>
+      </ol>
+
+      <h2>第二步：选择节点与启动连接</h2>
+      <ol>
+        <li>在“策略（Policy）”页查看出站模式为“规则模式（Rule）”，对常用节点组测速后挑选低延迟节点。</li>
+        <li>回到首页点击“启动”，首次使用按 iOS 系统弹窗要求授权 VPN 配置并输入锁屏密码。</li>
+      </ol>
+
+      <h2>常见问题与注意事项</h2>
+      <ul>
+        <li>如遇到部分机场链接含不兼容的特殊实验字段导致解析报错，先检查 Stash 是否已更新至最新版本。</li>
+        <li>不需要复杂抓包调试时不要随意开启 HTTPS 解密（MITM）功能，既省电又避免证书风险。</li>
+      </ul>
+
+      <h2>延伸阅读与相关品牌参考</h2>
+      <p>配置过程中如需要比对不同机场的协议支持与节点地区，可前往<a href="../../compare/index.html">横向比较工具</a>或浏览以下相关页面：</p>
+      <ul>
+        <li><a href="../../blog/ios-shadowrocket-vs-stash/index.html">Shadowrocket 与 Stash 对比</a></li>
+        <li><a href="../ios/index.html">iOS 通用配置教程</a></li>
+      </ul>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>教程快速导航</h3>
+        <ul class="sidebar-links">
+          <li><a href="../index.html">返回全部 30 篇教程目录</a></li>
+          <li><a href="../windows/index.html">Windows Clash Verge 教程</a></li>
+          <li><a href="../android/index.html">Android 基础配置教程</a></li>
+          <li><a href="../ios/index.html">iOS Shadowrocket 教程</a></li>
+          <li><a href="../macos/index.html">macOS 系统代理与 TUN</a></li>
+          <li><a href="../../airport/index.html">14 家机场资料库</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../editorial-policy/index.html">编辑政策</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
+  <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
+  <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
+</body>
+</html>

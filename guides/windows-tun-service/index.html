@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Windows 开启 Clash Verge TUN 虚拟网卡与服务模式教程 - 机场云</title>
+  <meta name="description" content="解决浏览器可翻墙但命令行工具、UWP 应用或部分客户端无法走代理的问题：Windows 下安装服务模式与开启 TUN 模式步骤。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://jichangyun.cc/guides/windows-tun-service/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangyun.cc/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://jichangyun.cc/guides/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "Windows 开启 Clash Verge TUN 虚拟网卡与 Service Mode 完整步骤", "item": "https://jichangyun.cc/guides/windows-tun-service/index.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Windows 开启 Clash Verge TUN 虚拟网卡与 Service Mode 完整步骤",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "author": { "@type": "Organization", "name": "机场云编辑部" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">云</span><span>机场云</span><span class="brand-sub">jichangyun.cc</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a class="active" href="../index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="btn btn-outline btn-sm" data-open-search>站内搜索</button><button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav">菜单</button></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">使用教程</a><span>/</span><span>Windows 与 Linux</span></nav>
+      <h1>Windows 开启 Clash Verge TUN 虚拟网卡与 Service Mode 完整步骤</h1>
+      <div class="page-meta"><span>适用平台：Windows 10 / 11</span><span>分类：Windows 与 Linux</span><span>更新：2026-12-02</span></div>
+    </div>
+  </section>
+
+  <main class="container content-layout">
+    <article class="prose">
+      <div class="callout callout-info">
+        <div class="callout-title">电量与冲突提醒</div>
+        <p style="margin-bottom:0;">普通网页浏览无需强开 TUN 模式；仅当你需要让终端、游戏客户端或不支持系统代理的桌面工具走分流时再开启。</p>
+      </div>
+
+      <p>普通的“系统代理”仅对遵循 HTTP 代理设置的软件生效；开启 TUN 虚拟网卡后，客户端可在网络层接管几乎所有程序的流量并按规则分流。</p>
+
+      <h2>准备条件</h2>
+      <ul>
+        <li>已安装 Clash Verge Rev 并导入有效订阅</li>
+        <li>Windows 管理员账户权限</li>
+      </ul>
+
+      <h2>第一步：安装服务模式（Service Mode）</h2>
+      <ol>
+        <li>打开 Clash Verge Rev 进入“设置”，找到“服务模式（Service Mode）”右侧的安装/管理按钮。</li>
+        <li>点击“安装”并在系统弹出的 UAC 管理员确认窗口中点击“是”，等待状态灯变为绿色正常。</li>
+      </ol>
+
+      <h2>第二步：开启 TUN 模式并关闭多余系统代理</h2>
+      <ol>
+        <li>在设置中打开“TUN 模式（虚拟网卡）”开关，建议使用默认的 gvisor 或 system 栈。</li>
+        <li>开启 TUN 后通常可关闭“系统代理”开关，防止个别软件重复走两层代理。若遇到局部国内软件连网异常，检查连接日志并补齐直连规则。</li>
+      </ol>
+
+      <h2>常见问题与注意事项</h2>
+      <ul>
+        <li>开启 TUN 时如果电脑同时开启了公司内网 VPN（如 Sangfor/AnyConnect），容易出现路由表冲突导致断网，使用内网办公软件前请先关闭 TUN。</li>
+        <li>卸载 Clash Verge Rev 前请先在设置里卸载服务模式。</li>
+      </ul>
+
+      <h2>延伸阅读与相关品牌参考</h2>
+      <p>配置过程中如需要比对不同机场的协议支持与节点地区，可前往<a href="../../compare/index.html">横向比较工具</a>或浏览以下相关页面：</p>
+      <ul>
+        <li><a href="../windows/index.html">Windows Clash Verge 基础教程</a></li>
+        <li><a href="../../blog/tun-mode-vs-system-proxy/index.html">TUN 模式与系统代理区别</a></li>
+      </ul>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>教程快速导航</h3>
+        <ul class="sidebar-links">
+          <li><a href="../index.html">返回全部 30 篇教程目录</a></li>
+          <li><a href="../windows/index.html">Windows Clash Verge 教程</a></li>
+          <li><a href="../android/index.html">Android 基础配置教程</a></li>
+          <li><a href="../ios/index.html">iOS Shadowrocket 教程</a></li>
+          <li><a href="../macos/index.html">macOS 系统代理与 TUN</a></li>
+          <li><a href="../../airport/index.html">14 家机场资料库</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../editorial-policy/index.html">编辑政策</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
+  <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
+  <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
+</body>
+</html>

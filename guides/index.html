@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>全平台机场客户端使用教程中心｜Windows、Android、iOS 与 macOS - 机场云</title>
-  <meta name="description" content="全平台机场与 VPN 节点客户端安装配置教程：涵盖 Windows、Android、iOS、macOS 及 Clash Verge Rev 规则分流设置。" />
+  <title>全平台机场客户端使用教程中心｜30 篇配置与进阶指南 - 机场云</title>
+  <meta name="description" content="机场云 30 篇全平台机场与 VPN 节点客户端配置教程：涵盖 Windows、Android、iOS、macOS、Linux、OpenWrt 软路由及 Git/Docker/Telegram/AI 专项分流。" />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://jichangyun.cc/guides/index.html" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
@@ -34,43 +34,167 @@
   <section class="page-banner">
     <div class="container">
       <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../index.html">首页</a><span>/</span><span>使用教程中心</span></nav>
-      <h1>全平台机场节点客户端安装与订阅配置教程中心</h1>
-      <p class="section-desc">购买机场套餐后只需“安装客户端 + 导入订阅 + 开启规则分流”三步即可使用。请按你的设备系统选择对应教程。</p>
+      <h1>全平台机场节点客户端安装与配置教程中心（共 30 篇）</h1>
+      <p class="section-desc">覆盖基础安装、多系统客户端对比、OpenWrt 软路由、局域网主机共享及终端/Docker/AI 策略组配置。</p>
     </div>
   </section>
 
   <main class="section">
     <div class="container">
-      <div class="grid grid-3">
-        <article class="card">
-          <h2><a href="windows/index.html">Windows 电脑配置教程</a></h2>
+      <div class="compare-controls" style="margin-bottom:22px;">
+        <label for="guide-filter-input" style="font-weight:600;">快速筛选教程：</label>
+        <input id="guide-filter-input" type="search" placeholder="输入关键词如 Clash、iOS、OpenWrt、Git、TUN..." style="flex:1;min-width:200px;padding:8px 12px;border:1px solid var(--border-strong);border-radius:var(--radius-sm);font-family:inherit;" />
+      </div>
+      <div id="guides-grid" class="grid grid-3">
+        <article class="card" data-filter-item="windows 电脑配置教程（clash verge rev） 基础入门必读 clash verge rev 安装包核验、订阅链接导入、开启系统代理及常见端口冲突排查。">
+          <div class="card-header"><h2 class="card-title"><a href="windows/index.html">1. Windows 电脑配置教程（Clash Verge Rev）</a></h2><span class="badge badge-blue">基础入门必读</span></div>
           <p>Clash Verge Rev 安装包核验、订阅链接导入、开启系统代理及常见端口冲突排查。</p>
           <div class="card-footer"><a class="btn btn-primary btn-sm" href="windows/index.html">查看教程</a></div>
         </article>
-        <article class="card">
-          <h2><a href="android/index.html">Android 安卓手机教程</a></h2>
+        <article class="card" data-filter-item="android 安卓手机教程（clash meta / v2rayng） 基础入门必读 clash meta for android 与 v2rayng 配置步骤、电池优化白名单与流量分流说明。">
+          <div class="card-header"><h2 class="card-title"><a href="android/index.html">2. Android 安卓手机教程（Clash Meta / v2rayNG）</a></h2><span class="badge badge-blue">基础入门必读</span></div>
           <p>Clash Meta for Android 与 v2rayNG 配置步骤、电池优化白名单与流量分流说明。</p>
           <div class="card-footer"><a class="btn btn-primary btn-sm" href="android/index.html">查看教程</a></div>
         </article>
-        <article class="card">
-          <h2><a href="ios/index.html">iOS / iPadOS 教程</a></h2>
+        <article class="card" data-filter-item="ios / ipados 教程（shadowrocket / stash） 基础入门必读 非中国大陆区 apple id 准备、shadowrocket（小火箭）与 stash 购买及导入要点。">
+          <div class="card-header"><h2 class="card-title"><a href="ios/index.html">3. iOS / iPadOS 教程（Shadowrocket / Stash）</a></h2><span class="badge badge-blue">基础入门必读</span></div>
           <p>非中国大陆区 Apple ID 准备、Shadowrocket（小火箭）与 Stash 购买及导入要点。</p>
           <div class="card-footer"><a class="btn btn-primary btn-sm" href="ios/index.html">查看教程</a></div>
         </article>
-        <article class="card">
-          <h2><a href="macos/index.html">macOS 苹果电脑教程</a></h2>
+        <article class="card" data-filter-item="macos 苹果电脑教程（系统代理与 tun） 基础入门必读 apple silicon 与 intel 芯片安装包区分、系统代理与 tun 虚拟网卡选择建议。">
+          <div class="card-header"><h2 class="card-title"><a href="macos/index.html">4. macOS 苹果电脑教程（系统代理与 TUN）</a></h2><span class="badge badge-blue">基础入门必读</span></div>
           <p>Apple Silicon 与 Intel 芯片安装包区分、系统代理与 TUN 虚拟网卡选择建议。</p>
           <div class="card-footer"><a class="btn btn-primary btn-sm" href="macos/index.html">查看教程</a></div>
         </article>
-        <article class="card">
-          <h2><a href="clash-verge/index.html">Clash Verge 进阶分流设置</a></h2>
+        <article class="card" data-filter-item="clash verge 进阶分流设置（防漏流量） 基础入门必读 rule 规则模式与 global 模式区别、延迟测速与定时更新订阅，防止流量白白消耗。">
+          <div class="card-header"><h2 class="card-title"><a href="clash-verge/index.html">5. Clash Verge 进阶分流设置（防漏流量）</a></h2><span class="badge badge-blue">基础入门必读</span></div>
           <p>Rule 规则模式与 Global 模式区别、延迟测速与定时更新订阅，防止流量白白消耗。</p>
           <div class="card-footer"><a class="btn btn-primary btn-sm" href="clash-verge/index.html">查看教程</a></div>
         </article>
-        <article class="card card-muted">
-          <h2><a href="../glossary/index.html">基础概念先修：术语百科</a></h2>
-          <p>看不懂订阅、协议、倍率或 IEPL 是什么？先花 3 分钟读完知识百科。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="../glossary/index.html">进入知识百科</a></div>
+        <article class="card" data-filter-item="windows v2rayn 安装、订阅导入与路由规则设置教程 windows 与 linux windows 下使用开源客户端 v2rayn 连接机场节点：核心版本区分、订阅分组添加、系统代理模式切换及绕过大陆规则配置。">
+          <div class="card-header"><h2 class="card-title"><a href="v2rayn-windows/index.html">6. Windows v2rayN 安装、订阅导入与路由规则设置教程</a></h2><span class="badge badge-blue">Windows 与 Linux</span></div>
+          <p>Windows 下使用开源客户端 v2rayN 连接机场节点：核心版本区分、订阅分组添加、系统代理模式切换及绕过大陆规则配置。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="v2rayn-windows/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="flclash 跨平台桌面端安装、界面说明与订阅导入教程 windows 与 linux 基于 flutter 与 clash meta 内核的轻量客户端 flclash 上手教程，覆盖订阅导入、节点测速与系统代理/tun 切换。">
+          <div class="card-header"><h2 class="card-title"><a href="flclash-desktop/index.html">7. FlClash 跨平台桌面端安装、界面说明与订阅导入教程</a></h2><span class="badge badge-blue">Windows 与 Linux</span></div>
+          <p>基于 Flutter 与 Clash Meta 内核的轻量客户端 FlClash 上手教程，覆盖订阅导入、节点测速与系统代理/TUN 切换。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="flclash-desktop/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="hiddify next 全协议客户端安装与 vless/hysteria2 配置教程 windows 与 linux 开源多平台客户端 hiddify next 安装与配置指南，基于 sing-box 内核，轻松支持 vless reality、hysteria2 与订阅导入。">
+          <div class="card-header"><h2 class="card-title"><a href="hiddify-windows/index.html">8. Hiddify Next 全协议客户端安装与 VLESS/Hysteria2 配置教程</a></h2><span class="badge badge-blue">Windows 与 Linux</span></div>
+          <p>开源多平台客户端 Hiddify Next 安装与配置指南，基于 sing-box 内核，轻松支持 VLESS Reality、Hysteria2 与订阅导入。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="hiddify-windows/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="ubuntu / debian linux 下 mihomo (clash meta) 命令行与服务配置 windows 与 linux linux 桌面及服务器环境部署 mihomo 内核步骤：下载二进制文件、拉取机场订阅、配置 systemd 开机自启与终端环境变量。">
+          <div class="card-header"><h2 class="card-title"><a href="linux-clash-mihomo/index.html">9. Ubuntu / Debian Linux 下 Mihomo (Clash Meta) 命令行与服务配置</a></h2><span class="badge badge-blue">Windows 与 Linux</span></div>
+          <p>Linux 桌面及服务器环境部署 Mihomo 内核步骤：下载二进制文件、拉取机场订阅、配置 systemd 开机自启与终端环境变量。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="linux-clash-mihomo/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="windows 开启 clash verge tun 虚拟网卡与 service mode 完整步骤 windows 与 linux 解决浏览器可翻墙但命令行工具、uwp 应用或部分客户端无法走代理的问题：windows 下安装服务模式与开启 tun 模式步骤。">
+          <div class="card-header"><h2 class="card-title"><a href="windows-tun-service/index.html">10. Windows 开启 Clash Verge TUN 虚拟网卡与 Service Mode 完整步骤</a></h2><span class="badge badge-blue">Windows 与 Linux</span></div>
+          <p>解决浏览器可翻墙但命令行工具、UWP 应用或部分客户端无法走代理的问题：Windows 下安装服务模式与开启 TUN 模式步骤。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="windows-tun-service/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="ios stash 客户端导入 clash 订阅、覆写规则与基础设置教程 macos 与 ios 苹果 iphone/ipad 上 clash 生态原生客户端 stash 使用指南：订阅导入、策略组切换、覆写（override）用途与节能建议。">
+          <div class="card-header"><h2 class="card-title"><a href="ios-stash-config/index.html">11. iOS Stash 客户端导入 Clash 订阅、覆写规则与基础设置教程</a></h2><span class="badge badge-blue">macOS 与 iOS</span></div>
+          <p>苹果 iPhone/iPad 上 Clash 生态原生客户端 Stash 使用指南：订阅导入、策略组切换、覆写（Override）用途与节能建议。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="ios-stash-config/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="免费开源客户端 karing 安装、规则选择与机场订阅导入教程 macos 与 ios 不想花钱买付费 ios 软件？全平台开源客户端 karing（基于 sing-box）下载渠道、新手引导设置与导入订阅流程详解。">
+          <div class="card-header"><h2 class="card-title"><a href="ios-karing-setup/index.html">12. 免费开源客户端 Karing 安装、规则选择与机场订阅导入教程</a></h2><span class="badge badge-blue">macOS 与 iOS</span></div>
+          <p>不想花钱买付费 iOS 软件？全平台开源客户端 Karing（基于 sing-box）下载渠道、新手引导设置与导入订阅流程详解。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="ios-karing-setup/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="quantumult x (圈x) 订阅节点导入、分流与延迟测试入门教程 macos 与 ios ios 老牌强力工具 quantumult x 上手基础：添加节点资源（server）、切换分流模式及查看策略组测试结果。">
+          <div class="card-header"><h2 class="card-title"><a href="ios-quantumult-x/index.html">13. Quantumult X (圈X) 订阅节点导入、分流与延迟测试入门教程</a></h2><span class="badge badge-blue">macOS 与 iOS</span></div>
+          <p>iOS 老牌强力工具 Quantumult X 上手基础：添加节点资源（Server）、切换分流模式及查看策略组测试结果。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="ios-quantumult-x/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="macos clashx meta 安装、增强模式与开机自启配置指南 macos 与 ios 偏好 mac 菜单栏极简小猫图标用户的指南：clashx meta 安装、托管配置导入、增强模式（enhanced mode）开启及终端联动。">
+          <div class="card-header"><h2 class="card-title"><a href="macos-clashx-meta/index.html">14. macOS ClashX Meta 安装、增强模式与开机自启配置指南</a></h2><span class="badge badge-blue">macOS 与 iOS</span></div>
+          <p>偏好 Mac 菜单栏极简小猫图标用户的指南：ClashX Meta 安装、托管配置导入、增强模式（Enhanced Mode）开启及终端联动。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="macos-clashx-meta/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="外区 apple id 安全使用规范：只在 app store 登录防锁机指南 macos 与 ios 苹果用户下载 shadowrocket、stash、quantumult x 或海外软件前必读：如何正确切换 app store 账号而绝不误登 icloud 造成锁机风险。">
+          <div class="card-header"><h2 class="card-title"><a href="ios-apple-id-safety/index.html">15. 外区 Apple ID 安全使用规范：只在 App Store 登录防锁机指南</a></h2><span class="badge badge-blue">macOS 与 iOS</span></div>
+          <p>苹果用户下载 Shadowrocket、Stash、Quantumult X 或海外软件前必读：如何正确切换 App Store 账号而绝不误登 iCloud 造成锁机风险。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="ios-apple-id-safety/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="android v2rayng 自定义分流规则：绕过大陆与局域网设置教程 android 进阶 安卓手机使用 v2rayng 总是国内软件变慢或局域网设备连不上？手把手设置预定义“绕过局域网及大陆地址”路由规则与自动更新订阅。">
+          <div class="card-header"><h2 class="card-title"><a href="android-v2rayng-routing/index.html">16. Android v2rayNG 自定义分流规则：绕过大陆与局域网设置教程</a></h2><span class="badge badge-blue">Android 进阶</span></div>
+          <p>安卓手机使用 v2rayNG 总是国内软件变慢或局域网设备连不上？手把手设置预定义“绕过局域网及大陆地址”路由规则与自动更新订阅。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="android-v2rayng-routing/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="android sing-box (sfa) 客户端导入订阅与性能设置教程 android 进阶 新一代通用内核 sing-box 官方安卓端（sfa）使用方法：远程 profile 导入、vless/hysteria2 支持及省电优化。">
+          <div class="card-header"><h2 class="card-title"><a href="android-singbox/index.html">17. Android sing-box (SFA) 客户端导入订阅与性能设置教程</a></h2><span class="badge badge-blue">Android 进阶</span></div>
+          <p>新一代通用内核 sing-box 官方安卓端（SFA）使用方法：远程 Profile 导入、VLESS/Hysteria2 支持及省电优化。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="android-singbox/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="android nekobox 兼容多协议（hysteria2/vless）配置教程 android 进阶 开源安卓客户端 nekobox for android 使用教程：快速导入订阅链接、自定义分组、真连接测速及分应用白名单设置。">
+          <div class="card-header"><h2 class="card-title"><a href="android-nekobox/index.html">18. Android NekoBox 兼容多协议（Hysteria2/VLESS）配置教程</a></h2><span class="badge badge-blue">Android 进阶</span></div>
+          <p>开源安卓客户端 NekoBox for Android 使用教程：快速导入订阅链接、自定义分组、真连接测速及分应用白名单设置。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="android-nekobox/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="安卓电视盒子 / android tv 安装代理客户端与大屏适配指南 android 进阶 在小米盒子、shield tv、sony 电视等 android tv 设备上观看 youtube 4k/netflix 的客户端选择、遥控器适配与流量管控建议。">
+          <div class="card-header"><h2 class="card-title"><a href="android-tv-proxy/index.html">19. 安卓电视盒子 / Android TV 安装代理客户端与大屏适配指南</a></h2><span class="badge badge-blue">Android 进阶</span></div>
+          <p>在小米盒子、Shield TV、Sony 电视等 Android TV 设备上观看 YouTube 4K/Netflix 的客户端选择、遥控器适配与流量管控建议。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="android-tv-proxy/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="openwrt 软路由 openclash 插件安装、内核更新与订阅导入指南 路由器与局域网 家庭局域网全设备无感透明代理指南：openwrt 下 openclash 配置、mihomo 内核准备、fake-ip 模式选择与防 dns 污染要点。">
+          <div class="card-header"><h2 class="card-title"><a href="openwrt-openclash/index.html">20. OpenWrt 软路由 OpenClash 插件安装、内核更新与订阅导入指南</a></h2><span class="badge badge-blue">路由器与局域网</span></div>
+          <p>家庭局域网全设备无感透明代理指南：OpenWrt 下 OpenClash 配置、Mihomo 内核准备、Fake-IP 模式选择与防 DNS 污染要点。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="openwrt-openclash/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="openwrt passwall 分流配置与 vless/trojan 节点切换教程 路由器与局域网 相比 openclash 更轻量的 openwrt 代理插件 passwall 上手教程：节点订阅拉取、gfw/大陆白名单分流与多核并发设置。">
+          <div class="card-header"><h2 class="card-title"><a href="openwrt-passwall/index.html">21. OpenWrt PassWall 分流配置与 VLESS/Trojan 节点切换教程</a></h2><span class="badge badge-blue">路由器与局域网</span></div>
+          <p>相比 OpenClash 更轻量的 OpenWrt 代理插件 PassWall 上手教程：节点订阅拉取、GFW/大陆白名单分流与多核并发设置。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="openwrt-passwall/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="电脑开启局域网共享（allow lan）让 ps5/switch/手机共享梯子教程 路由器与局域网 无需刷软路由！通过 windows clash verge rev 开启 allow lan 局域网代理，让同 wi-fi 下的 switch、ps5、ipad 或测试手机共享代理网络。">
+          <div class="card-header"><h2 class="card-title"><a href="windows-lan-sharing/index.html">22. 电脑开启局域网共享（Allow LAN）让 PS5/Switch/手机共享梯子教程</a></h2><span class="badge badge-blue">路由器与局域网</span></div>
+          <p>无需刷软路由！通过 Windows Clash Verge Rev 开启 Allow LAN 局域网代理，让同 Wi-Fi 下的 Switch、PS5、iPad 或测试手机共享代理网络。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="windows-lan-sharing/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="mac 开启局域网代理共享给同 wi-fi 下 ipad 与测试机教程 路由器与局域网 如何在 macbook 上通过 clash verge rev 开启 allow lan 局域网代理，方便同网络下 iphone、ipad 或开发测试机直接接入海外网络。">
+          <div class="card-header"><h2 class="card-title"><a href="macos-lan-proxy/index.html">23. Mac 开启局域网代理共享给同 Wi-Fi 下 iPad 与测试机教程</a></h2><span class="badge badge-blue">路由器与局域网</span></div>
+          <p>如何在 MacBook 上通过 Clash Verge Rev 开启 Allow LAN 局域网代理，方便同网络下 iPhone、iPad 或开发测试机直接接入海外网络。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="macos-lan-proxy/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="如何检测并防止代理环境下的 dns 泄露与国内网站解析变慢 路由器与局域网 挂了梯子但打开海外网站依然提示所在地异常，或国内网站卡顿？教你用权威测试页排查 dns 泄露并理解 fake-ip 与 doh 分流设置。">
+          <div class="card-header"><h2 class="card-title"><a href="dns-leak-prevention/index.html">24. 如何检测并防止代理环境下的 DNS 泄露与国内网站解析变慢</a></h2><span class="badge badge-blue">路由器与局域网</span></div>
+          <p>挂了梯子但打开海外网站依然提示所在地异常，或国内网站卡顿？教你用权威测试页排查 DNS 泄露并理解 Fake-IP 与 DoH 分流设置。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="dns-leak-prevention/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="git、npm、pip 与终端命令行配置 http/socks5 代理加速指南 开发者工具与软件 解决终端 git clone、npm install、pip 下载超时问题：如何安全设置临时终端环境变量、git 专属代理及用完后一键取消。">
+          <div class="card-header"><h2 class="card-title"><a href="git-terminal-proxy/index.html">25. Git、npm、pip 与终端命令行配置 HTTP/SOCKS5 代理加速指南</a></h2><span class="badge badge-blue">开发者工具与软件</span></div>
+          <p>解决终端 git clone、npm install、pip 下载超时问题：如何安全设置临时终端环境变量、Git 专属代理及用完后一键取消。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="git-terminal-proxy/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="docker / docker desktop 配置拉取镜像代理教程 开发者工具与软件 解决 docker pull 拉取海外官方镜像超时报错：linux systemd drop-in 配置与 windows/macos docker desktop 图形界面代理设置。">
+          <div class="card-header"><h2 class="card-title"><a href="docker-pull-proxy/index.html">26. Docker / Docker Desktop 配置拉取镜像代理教程</a></h2><span class="badge badge-blue">开发者工具与软件</span></div>
+          <p>解决 docker pull 拉取海外官方镜像超时报错：Linux systemd drop-in 配置与 Windows/macOS Docker Desktop 图形界面代理设置。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="docker-pull-proxy/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="telegram 电脑版与手机版内建 socks5 代理设置与防断连教程 开发者工具与软件 遇到桌面系统代理正常但 telegram 一直在“connecting...”转圈？手把手在 telegram 内添加本地 socks5 代理并排查常见端口问题。">
+          <div class="card-header"><h2 class="card-title"><a href="telegram-proxy-setup/index.html">27. Telegram 电脑版与手机版内建 SOCKS5 代理设置与防断连教程</a></h2><span class="badge badge-blue">开发者工具与软件</span></div>
+          <p>遇到桌面系统代理正常但 Telegram 一直在“Connecting...”转圈？手把手在 Telegram 内添加本地 SOCKS5 代理并排查常见端口问题。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="telegram-proxy-setup/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="discord 语音 udp 转发与 steam 社区代理分流设置教程 开发者工具与软件 解决 discord 语音频道一直“rtc 正在连接”和 steam 商店打不开但游戏下载不想走机场流量的问题。">
+          <div class="card-header"><h2 class="card-title"><a href="steam-discord-proxy/index.html">28. Discord 语音 UDP 转发与 Steam 社区代理分流设置教程</a></h2><span class="badge badge-blue">开发者工具与软件</span></div>
+          <p>解决 Discord 语音频道一直“RTC 正在连接”和 Steam 商店打不开但游戏下载不想走机场流量的问题。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="steam-discord-proxy/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="为 chatgpt / claude desktop 配置独立地区策略组防误连教程 开发者工具与软件 刷网页习惯香港低延迟节点，但一打开 chatgpt/claude 就报地区不支持？教你利用客户端策略组把 ai 域名固定路由到新加坡或美国节点。">
+          <div class="card-header"><h2 class="card-title"><a href="chatgpt-client-routing/index.html">29. 为 ChatGPT / Claude Desktop 配置独立地区策略组防误连教程</a></h2><span class="badge badge-blue">开发者工具与软件</span></div>
+          <p>刷网页习惯香港低延迟节点，但一打开 ChatGPT/Claude 就报地区不支持？教你利用客户端策略组把 AI 域名固定路由到新加坡或美国节点。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="chatgpt-client-routing/index.html">查看教程</a></div>
+        </article>
+        <article class="card" data-filter-item="机场订阅转换基础概念：何时需要转换与隐私安全注意事项 开发者工具与软件 了解什么是 subconverter 订阅转换、什么情况下根本不需要转换，以及为什么绝不能把个人机场订阅随便粘贴进陌生在线转换网站。">
+          <div class="card-header"><h2 class="card-title"><a href="clash-subscription-converter/index.html">30. 机场订阅转换基础概念：何时需要转换与隐私安全注意事项</a></h2><span class="badge badge-blue">开发者工具与软件</span></div>
+          <p>了解什么是 Subconverter 订阅转换、什么情况下根本不需要转换，以及为什么绝不能把个人机场订阅随便粘贴进陌生在线转换网站。</p>
+          <div class="card-footer"><a class="btn btn-primary btn-sm" href="clash-subscription-converter/index.html">查看教程</a></div>
         </article>
       </div>
     </div>
@@ -79,5 +203,17 @@
   <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../index.html">返回首页</a> · <a href="../recommend/beginner/index.html">新手推荐</a> · <a href="../sitemap-index.xml">Sitemap</a></span></div></div></footer>
   <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
   <script src="../js/airports-data.js"></script><script src="../js/app.js"></script>
+  <script>
+  (function(){
+    var inp = document.getElementById("guide-filter-input");
+    if (!inp) return;
+    inp.addEventListener("input", function(){
+      var q = inp.value.trim().toLowerCase();
+      document.querySelectorAll("[data-filter-item]").forEach(function(el){
+        el.style.display = !q || el.getAttribute("data-filter-item").indexOf(q) !== -1 ? "" : "none";
+      });
+    });
+  })();
+  </script>
 </body>
 </html>

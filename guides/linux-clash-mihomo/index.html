@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ubuntu / Debian Linux 下 Mihomo (Clash Meta) 命令行配置教程 - 机场云</title>
+  <meta name="description" content="Linux 桌面及服务器环境部署 Mihomo 内核步骤：下载二进制文件、拉取机场订阅、配置 systemd 开机自启与终端环境变量。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://jichangyun.cc/guides/linux-clash-mihomo/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangyun.cc/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://jichangyun.cc/guides/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "Ubuntu / Debian Linux 下 Mihomo (Clash Meta) 命令行与服务配置", "item": "https://jichangyun.cc/guides/linux-clash-mihomo/index.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Ubuntu / Debian Linux 下 Mihomo (Clash Meta) 命令行与服务配置",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "author": { "@type": "Organization", "name": "机场云编辑部" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">云</span><span>机场云</span><span class="brand-sub">jichangyun.cc</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a class="active" href="../index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="btn btn-outline btn-sm" data-open-search>站内搜索</button><button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav">菜单</button></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">使用教程</a><span>/</span><span>Windows 与 Linux</span></nav>
+      <h1>Ubuntu / Debian Linux 下 Mihomo (Clash Meta) 命令行与服务配置</h1>
+      <div class="page-meta"><span>适用平台：Ubuntu / Debian / Arch Linux</span><span>分类：Windows 与 Linux</span><span>更新：2026-12-02</span></div>
+    </div>
+  </section>
+
+  <main class="container content-layout">
+    <article class="prose">
+      <div class="callout callout-info">
+        <div class="callout-title">安全提示</div>
+        <p style="margin-bottom:0;">请仅从开源仓库获取对应架构（amd64/arm64）的 Mihomo 二进制，并核对 SHA256 校验值；不要在公网服务器上暴露无密码的 external-controller 端口。</p>
+      </div>
+
+      <p>在无桌面环境的 Ubuntu/Debian 服务器或 Linux 工作站上，通过原生 Mihomo 二进制配合 systemd 是最轻量稳定的运行方式。</p>
+
+      <h2>准备条件</h2>
+      <ul>
+        <li>Linux 终端 SSH 或本地 sudo 权限</li>
+        <li>机场提供的 Clash YAML 订阅链接</li>
+      </ul>
+
+      <h2>第一步：部署内核与配置目录</h2>
+      <ol>
+        <li>使用 uname -m 确认架构（x86_64 对应 amd64，aarch64 对应 arm64），将解压后的可执行文件重命名为 mihomo 并赋予执行权限（chmod +x）放入 /usr/local/bin/。</li>
+        <li>创建配置目录 /etc/mihomo，使用 curl -A clash-verge/v2.0 -o /etc/mihomo/config.yaml '<订阅URL>' 拉取订阅配置文件。</li>
+      </ol>
+
+      <h2>第二步：注册 systemd 后台服务</h2>
+      <ol>
+        <li>新建 /etc/systemd/system/mihomo.service，设置 ExecStart=/usr/local/bin/mihomo -d /etc/mihomo 并配置 Restart=on-failure。</li>
+        <li>执行 sudo systemctl daemon-reload && sudo systemctl enable --now mihomo 启动服务，并通过 journalctl -u mihomo -f 观察是否正常监听 7890 端口。</li>
+      </ol>
+
+      <h2>第三步：按需启用终端代理</h2>
+      <ol>
+        <li>在 ~/.bashrc 中加入便捷函数，需要加速 git clone 或 apt/pip 时设置 HTTP/SOCKS5 代理环境变量指向本地监听端口即可。</li>
+      </ol>
+
+      <h2>常见问题与注意事项</h2>
+      <ul>
+        <li>若机场订阅地址需要特定 User-Agent 才返回完整 Clash YAML，curl 拉取时需带上常见客户端 UA。</li>
+        <li>首次启动会下载 GeoIP/GeoSite 数据库，若服务器本身直连 GitHub 超时，可先本地下好 MMDB 文件再上传。</li>
+      </ul>
+
+      <h2>延伸阅读与相关品牌参考</h2>
+      <p>配置过程中如需要比对不同机场的协议支持与节点地区，可前往<a href="../../compare/index.html">横向比较工具</a>或浏览以下相关页面：</p>
+      <ul>
+        <li><a href="../git-terminal-proxy/index.html">Git 与终端代理配置指南</a></li>
+        <li><a href="../docker-pull-proxy/index.html">Docker 拉取镜像代理教程</a></li>
+      </ul>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>教程快速导航</h3>
+        <ul class="sidebar-links">
+          <li><a href="../index.html">返回全部 30 篇教程目录</a></li>
+          <li><a href="../windows/index.html">Windows Clash Verge 教程</a></li>
+          <li><a href="../android/index.html">Android 基础配置教程</a></li>
+          <li><a href="../ios/index.html">iOS Shadowrocket 教程</a></li>
+          <li><a href="../macos/index.html">macOS 系统代理与 TUN</a></li>
+          <li><a href="../../airport/index.html">14 家机场资料库</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../editorial-policy/index.html">编辑政策</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
+  <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
+  <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
+</body>
+</html>

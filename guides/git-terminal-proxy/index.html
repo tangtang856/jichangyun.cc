@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Git、npm、pip 与终端命令行配置 HTTP/SOCKS5 代理加速指南 - 机场云</title>
+  <meta name="description" content="解决终端 git clone、npm install、pip 下载超时问题：如何安全设置临时终端环境变量、Git 专属代理及用完后一键取消。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://jichangyun.cc/guides/git-terminal-proxy/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangyun.cc/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://jichangyun.cc/guides/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "Git、npm、pip 与终端命令行配置 HTTP/SOCKS5 代理加速指南", "item": "https://jichangyun.cc/guides/git-terminal-proxy/index.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Git、npm、pip 与终端命令行配置 HTTP/SOCKS5 代理加速指南",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "author": { "@type": "Organization", "name": "机场云编辑部" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">云</span><span>机场云</span><span class="brand-sub">jichangyun.cc</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a class="active" href="../index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="btn btn-outline btn-sm" data-open-search>站内搜索</button><button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav">菜单</button></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">使用教程</a><span>/</span><span>开发者工具与软件</span></nav>
+      <h1>Git、npm、pip 与终端命令行配置 HTTP/SOCKS5 代理加速指南</h1>
+      <div class="page-meta"><span>适用平台：Windows / macOS / Linux</span><span>分类：开发者工具与软件</span><span>更新：2026-12-02</span></div>
+    </div>
+  </section>
+
+  <main class="container content-layout">
+    <article class="prose">
+      <div class="callout callout-info">
+        <div class="callout-title">按需配置优于永久写死</div>
+        <p style="margin-bottom:0;">建议先确认代理客户端的本地混合端口（Clash Verge Rev 默认多为 7897），并且尽量采用仅针对 GitHub 或当前终端会话生效的配置方式，避免影响国内镜像源速度。</p>
+      </div>
+
+      <p>开启桌面端“系统代理”后，很多命令行工具（尤其是 Linux/macOS 终端或部分 Git Bash）并不会自动读取系统代理设置，手动绑定端口能立刻提速。</p>
+
+      <h2>准备条件</h2>
+      <ul>
+        <li>正在运行中的桌面代理客户端</li>
+        <li>确认客户端设置的混合/HTTP 端口（以 <本地端口> 代替，如 7897）</li>
+      </ul>
+
+      <h2>第一步：为当前终端会话设置临时代理</h2>
+      <ol>
+        <li>macOS / Linux / Git Bash 中执行：export https_proxy=http://<本地代理IP>:<端口> http_proxy=http://<本地代理IP>:<端口>（Windows PowerShell 使用 $env:HTTPS_PROXY='http://<本地代理IP>:<端口>'）。</li>
+        <li>测试 curl -I https://github.com 若返回 HTTP 200 即表示终端通道已打通；关闭终端窗口后临时设置自动失效。</li>
+      </ol>
+
+      <h2>第二步：仅针对 GitHub 启用 Git 代理（推荐）</h2>
+      <ol>
+        <li>执行：git config --global http.https://github.com.proxy http://<本地代理IP>:<端口>，这样访问国内 GitLab/Gitee 依然全速直连，只有 GitHub 走代理。</li>
+        <li>如需取消，运行 git config --global --unset http.https://github.com.proxy 即可。</li>
+      </ol>
+
+      <h2>常见问题与注意事项</h2>
+      <ul>
+        <li>切忌设置了全局 Git 代理后又长期忘记，某天关掉机场客户端就会发现连公司内网代码仓库也推拉失败。</li>
+      </ul>
+
+      <h2>延伸阅读与相关品牌参考</h2>
+      <p>配置过程中如需要比对不同机场的协议支持与节点地区，可前往<a href="../../compare/index.html">横向比较工具</a>或浏览以下相关页面：</p>
+      <ul>
+        <li><a href="../../blog/github-clone-slow-fix/index.html">GitHub 克隆慢综合解决</a></li>
+        <li><a href="../docker-pull-proxy/index.html">Docker 镜像拉取代理</a></li>
+      </ul>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>教程快速导航</h3>
+        <ul class="sidebar-links">
+          <li><a href="../index.html">返回全部 30 篇教程目录</a></li>
+          <li><a href="../windows/index.html">Windows Clash Verge 教程</a></li>
+          <li><a href="../android/index.html">Android 基础配置教程</a></li>
+          <li><a href="../ios/index.html">iOS Shadowrocket 教程</a></li>
+          <li><a href="../macos/index.html">macOS 系统代理与 TUN</a></li>
+          <li><a href="../../airport/index.html">14 家机场资料库</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../editorial-policy/index.html">编辑政策</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
+  <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
+  <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hiddify Next 全协议客户端安装与 VLESS/Hysteria2 配置教程 - 机场云</title>
+  <meta name="description" content="开源多平台客户端 Hiddify Next 安装与配置指南，基于 sing-box 内核，轻松支持 VLESS Reality、Hysteria2 与订阅导入。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://jichangyun.cc/guides/hiddify-windows/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangyun.cc/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://jichangyun.cc/guides/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "Hiddify Next 全协议客户端安装与 VLESS/Hysteria2 配置教程", "item": "https://jichangyun.cc/guides/hiddify-windows/index.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Hiddify Next 全协议客户端安装与 VLESS/Hysteria2 配置教程",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "author": { "@type": "Organization", "name": "机场云编辑部" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">云</span><span>机场云</span><span class="brand-sub">jichangyun.cc</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a class="active" href="../index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="btn btn-outline btn-sm" data-open-search>站内搜索</button><button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav">菜单</button></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">使用教程</a><span>/</span><span>Windows 与 Linux</span></nav>
+      <h1>Hiddify Next 全协议客户端安装与 VLESS/Hysteria2 配置教程</h1>
+      <div class="page-meta"><span>适用平台：Windows / macOS / Android</span><span>分类：Windows 与 Linux</span><span>更新：2026-12-02</span></div>
+    </div>
+  </section>
+
+  <main class="container content-layout">
+    <article class="prose">
+      <div class="callout callout-info">
+        <div class="callout-title">地区分流预设</div>
+        <p style="margin-bottom:0;">在 Hiddify 设置中请将“地区（Region）”设为中国（cn），客户端会自动启用对应的绕过国内地址与直连分流规则。</p>
+      </div>
+
+      <p>Hiddify Next 基于新一代 sing-box 通用代理内核构建，对 VLESS、Hysteria2 与 Trojan 等现代协议支持非常完善。</p>
+
+      <h2>准备条件</h2>
+      <ul>
+        <li>机场支持通用订阅或 Clash/Sing-box 订阅</li>
+        <li>Windows 10+ 或 macOS 12+</li>
+      </ul>
+
+      <h2>第一步：配置区域分流</h2>
+      <ol>
+        <li>安装打开 Hiddify Next 后，进入“设置” → “配置选项”，将地区设置为“中国（cn）”，确保国内流量直连。</li>
+        <li>根据日常需求选择“系统代理”模式（日常网页）或“VPN 服务模式”（接管全部程序）。</li>
+      </ol>
+
+      <h2>第二步：导入订阅与测速连接</h2>
+      <ol>
+        <li>点击主界面“+ 添加配置” → “从剪贴板添加”或输入机场订阅链接。</li>
+        <li>点击主界面中央大按钮连接，并在“代理”页面切换至所需国家节点。</li>
+      </ol>
+
+      <h2>常见问题与注意事项</h2>
+      <ul>
+        <li>如果不设置地区为 cn，软件默认可能把所有流量转发给海外节点，造成国内访问变慢。</li>
+        <li>使用 Hysteria2 协议时若本地运营商对 UDP 严重限速，建议切回 Trojan 或 VLESS TCP 节点。</li>
+      </ul>
+
+      <h2>延伸阅读与相关品牌参考</h2>
+      <p>配置过程中如需要比对不同机场的协议支持与节点地区，可前往<a href="../../compare/index.html">横向比较工具</a>或浏览以下相关页面：</p>
+      <ul>
+        <li><a href="../../blog/vless-vs-trojan/index.html">VLESS 与 Trojan 协议对比</a></li>
+        <li><a href="../../blog/hysteria2-pros-cons/index.html">Hysteria2 协议优缺点</a></li>
+      </ul>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>教程快速导航</h3>
+        <ul class="sidebar-links">
+          <li><a href="../index.html">返回全部 30 篇教程目录</a></li>
+          <li><a href="../windows/index.html">Windows Clash Verge 教程</a></li>
+          <li><a href="../android/index.html">Android 基础配置教程</a></li>
+          <li><a href="../ios/index.html">iOS Shadowrocket 教程</a></li>
+          <li><a href="../macos/index.html">macOS 系统代理与 TUN</a></li>
+          <li><a href="../../airport/index.html">14 家机场资料库</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../editorial-policy/index.html">编辑政策</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
+  <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
+  <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
+</body>
+</html>

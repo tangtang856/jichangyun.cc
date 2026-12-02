@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>如何检测并防止代理环境下的 DNS 泄露与国内网站解析变慢 - 机场云</title>
+  <meta name="description" content="挂了梯子但打开海外网站依然提示所在地异常，或国内网站卡顿？教你用权威测试页排查 DNS 泄露并理解 Fake-IP 与 DoH 分流设置。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://jichangyun.cc/guides/dns-leak-prevention/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangyun.cc/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://jichangyun.cc/guides/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "如何检测并防止代理环境下的 DNS 泄露与国内网站解析变慢", "item": "https://jichangyun.cc/guides/dns-leak-prevention/index.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "如何检测并防止代理环境下的 DNS 泄露与国内网站解析变慢",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "author": { "@type": "Organization", "name": "机场云编辑部" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">云</span><span>机场云</span><span class="brand-sub">jichangyun.cc</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a class="active" href="../index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="btn btn-outline btn-sm" data-open-search>站内搜索</button><button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav">菜单</button></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">使用教程</a><span>/</span><span>路由器与局域网</span></nav>
+      <h1>如何检测并防止代理环境下的 DNS 泄露与国内网站解析变慢</h1>
+      <div class="page-meta"><span>适用平台：全平台通用</span><span>分类：路由器与局域网</span><span>更新：2026-12-02</span></div>
+    </div>
+  </section>
+
+  <main class="container content-layout">
+    <article class="prose">
+      <div class="callout callout-info">
+        <div class="callout-title">Rule 规则与 DNS 分离</div>
+        <p style="margin-bottom:0;">理想的 DNS 策略是：国内域名交给阿里/腾讯 DoH 解析直连 IP；海外/代理域名交给远程节点或加密 DNS 解析，各走各路互不干扰。</p>
+      </div>
+
+      <p>DNS 泄露是指本应走海外节点解析的域名，依然悄悄发给了本地国内运营商 DNS 服务器，既可能暴露访问意图，也容易拿到错误的海外 IP 导致访问缓慢。</p>
+
+      <h2>准备条件</h2>
+      <ul>
+        <li>已开启 Rule 分流模式的 Clash / Sing-box 客户端</li>
+        <li>支持远程 DNS 解析的机场订阅配置</li>
+      </ul>
+
+      <h2>第一步：使用 DNS 泄露检测站点排查</h2>
+      <ol>
+        <li>开启代理后在浏览器搜索访问常见公开检测站（如 browserleaks.com/dns 或 dnsleaktest.com 运行 Extended Test）。</li>
+        <li>如果返回结果里混入了中国大陆运营商（China Telecom / Unicom / Mobile）的本地 DNS IP，说明存在 DNS 泄露。</li>
+      </ol>
+
+      <h2>第二步：调整客户端 DNS 与 Fake-IP 设置</h2>
+      <ol>
+        <li>在 Clash 类客户端尽量使用机场下发的完整 Rule 配置（通常已内置 nameserver 与 fallback 分流），优先开启 Fake-IP 模式。</li>
+        <li>在浏览器（Chrome/Edge）设置中关闭与系统冲突的自定义“安全 DNS”，让代理客户端统一接管域名分流。</li>
+      </ol>
+
+      <h2>常见问题与注意事项</h2>
+      <ul>
+        <li>开启“全局海外 DNS”而不做国内域名分流，会导致打开淘宝、百度、网易云时被解析到境外 CDN 节点，网速大幅下降。</li>
+      </ul>
+
+      <h2>延伸阅读与相关品牌参考</h2>
+      <p>配置过程中如需要比对不同机场的协议支持与节点地区，可前往<a href="../../compare/index.html">横向比较工具</a>或浏览以下相关页面：</p>
+      <ul>
+        <li><a href="../../blog/fake-ip-vs-redir-host/index.html">Fake-IP 与 Redir-Host 解析</a></li>
+        <li><a href="../../blog/browser-webrtc-leak/index.html">WebRTC IP 泄露防范</a></li>
+      </ul>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>教程快速导航</h3>
+        <ul class="sidebar-links">
+          <li><a href="../index.html">返回全部 30 篇教程目录</a></li>
+          <li><a href="../windows/index.html">Windows Clash Verge 教程</a></li>
+          <li><a href="../android/index.html">Android 基础配置教程</a></li>
+          <li><a href="../ios/index.html">iOS Shadowrocket 教程</a></li>
+          <li><a href="../macos/index.html">macOS 系统代理与 TUN</a></li>
+          <li><a href="../../airport/index.html">14 家机场资料库</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../editorial-policy/index.html">编辑政策</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
+  <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
+  <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
+</body>
+</html>

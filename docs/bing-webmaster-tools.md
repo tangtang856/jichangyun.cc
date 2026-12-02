@@ -18,7 +18,7 @@
    - `https://jichangyun.cc/sitemap.xml`
    - `https://jichangyun.cc/robots.txt`
 2. 在 Bing Webmaster Tools 左侧菜单进入 **Sitemaps** → **Submit sitemap**。
-3. 提交 `https://jichangyun.cc/sitemap-index.xml`，等待状态变为 `Success` 并核对已发现 URL 数量（全站共 67 个可索引页面，已自动排除 `404.html`）。
+3. 提交 `https://jichangyun.cc/sitemap-index.xml`，等待状态变为 `Success` 并核对已发现 URL 数量（全站共 187 个可索引页面，已自动排除 `404.html`）。
 
 ## 3. IndexNow 验证与日常推送
 

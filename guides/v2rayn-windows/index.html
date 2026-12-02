@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Windows v2rayN 安装、订阅导入与路由规则设置教程 - 机场云</title>
+  <meta name="description" content="Windows 下使用开源客户端 v2rayN 连接机场节点：核心版本区分、订阅分组添加、系统代理模式切换及绕过大陆规则配置。" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://jichangyun.cc/guides/v2rayn-windows/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://jichangyun.cc/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://jichangyun.cc/guides/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "Windows v2rayN 安装、订阅导入与路由规则设置教程", "item": "https://jichangyun.cc/guides/v2rayn-windows/index.html" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Windows v2rayN 安装、订阅导入与路由规则设置教程",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "author": { "@type": "Organization", "name": "机场云编辑部" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">云</span><span>机场云</span><span class="brand-sub">jichangyun.cc</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a class="active" href="../index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions"><button type="button" class="btn btn-outline btn-sm" data-open-search>站内搜索</button><button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav">菜单</button></div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a><span>/</span><a href="../index.html">使用教程</a><span>/</span><span>Windows 与 Linux</span></nav>
+      <h1>Windows v2rayN 安装、订阅导入与路由规则设置教程</h1>
+      <div class="page-meta"><span>适用平台：Windows 10 / 11</span><span>分类：Windows 与 Linux</span><span>更新：2026-12-02</span></div>
+    </div>
+  </section>
+
+  <main class="container content-layout">
+    <article class="prose">
+      <div class="callout callout-info">
+        <div class="callout-title">版本选择提醒</div>
+        <p style="margin-bottom:0;">下载时请认准包含 With-Core（带 Xray/Mihomo/sing-box 内核）的压缩包版本，避免仅下载纯壳包后无法直接启动节点。</p>
+      </div>
+
+      <p>v2rayN 是 Windows 平台历史最久的开源代理客户端之一，原生支持 VLESS、Trojan、VMess、Shadowsocks 与 Hysteria2（配合 sing-box / Xray 核心）。</p>
+
+      <h2>准备条件</h2>
+      <ul>
+        <li>已购买支持 VLESS/Trojan/SS 的机场套餐（如微风网络、隐形人或全球云）</li>
+        <li>电脑具备正常联网环境与完整系统时间同步</li>
+      </ul>
+
+      <h2>第一步：解压并启动程序</h2>
+      <ol>
+        <li>从 GitHub 官方 Release 获取对应系统位数的 zip 包，解压到纯英文路径文件夹（如 D:\Tools\v2rayN），切勿在压缩包内直接双击运行。</li>
+        <li>右键 v2rayN.exe 以常规权限启动，右下角系统托盘出现蓝色 V 字图标。</li>
+      </ol>
+
+      <h2>第二步：添加机场订阅并更新节点</h2>
+      <ol>
+        <li>点击顶部菜单“订阅分组” → “订阅分组设置” → “添加”，备注填入机场名称，地址粘贴后台提供的通用/V2Ray 订阅 URL。</li>
+        <li>返回主界面点击“订阅分组” → “更新全部订阅（不通过代理）”，列表将刷新出全部可用地区节点。</li>
+      </ol>
+
+      <h2>第三步：开启绕过大陆路由与系统代理</h2>
+      <ol>
+        <li>在底部状态栏将“路由”切换为“绕过大陆（Bypass mainland）”，避免国内网站流量消耗套餐配额。</li>
+        <li>右键选中延迟正常的节点设为活动服务器，底部状态栏“系统代理”切换为“自动配置系统代理”（托盘图标变为红色即代表已启用）。</li>
+      </ol>
+
+      <h2>常见问题与注意事项</h2>
+      <ul>
+        <li>关闭软件前请务必正常退出，若强制结束进程可能导致系统代理未恢复。</li>
+        <li>若仅部分浏览器可代理，请检查是否安装了冲突的浏览器代理插件（如 SwitchyOmega 旧配置）。</li>
+      </ul>
+
+      <h2>延伸阅读与相关品牌参考</h2>
+      <p>配置过程中如需要比对不同机场的协议支持与节点地区，可前往<a href="../../compare/index.html">横向比较工具</a>或浏览以下相关页面：</p>
+      <ul>
+        <li><a href="../windows/index.html">Windows Clash Verge Rev 教程</a></li>
+        <li><a href="../../glossary/proxy-protocols/index.html">常见 VPN 与代理协议对比</a></li>
+        <li><a href="../../airport/yinxingren/index.html">隐形人（支持 Hy2/Trojan/SS）</a></li>
+      </ul>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>教程快速导航</h3>
+        <ul class="sidebar-links">
+          <li><a href="../index.html">返回全部 30 篇教程目录</a></li>
+          <li><a href="../windows/index.html">Windows Clash Verge 教程</a></li>
+          <li><a href="../android/index.html">Android 基础配置教程</a></li>
+          <li><a href="../ios/index.html">iOS Shadowrocket 教程</a></li>
+          <li><a href="../macos/index.html">macOS 系统代理与 TUN</a></li>
+          <li><a href="../../airport/index.html">14 家机场资料库</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2026 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../editorial-policy/index.html">编辑政策</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>
+  <div id="search-modal" class="search-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title"><div class="search-dialog"><div class="search-input-wrap"><span id="search-dialog-title" class="sr-only">站内搜索</span><input id="site-search-input" type="search" placeholder="输入关键词搜索..." autocomplete="off" /><button id="search-close-btn" type="button" class="btn btn-outline btn-sm">关闭</button></div><div id="site-search-results" class="search-results"></div></div></div>
+  <script src="../../js/airports-data.js"></script><script src="../../js/app.js"></script>
+</body>
+</html>
