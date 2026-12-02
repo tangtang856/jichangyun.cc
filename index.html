@@ -104,50 +104,106 @@
           </p>
         </div>
 
-        <aside class="workbench-panel" aria-label="热门速览工作台">
+        <aside id="node-region-console" class="workbench-panel" aria-label="全球机场节点动态地区分布">
           <div class="workbench-head">
-            <span>热门速览 · 点击优惠码一键复制</span>
-            <a href="ranking/overall/index.html" style="font-size:0.8rem;">查看完整 14 家 →</a>
+            <span style="display:inline-flex;align-items:center;gap:7px;"><span class="hero-dot" aria-hidden="true"></span>全球节点动态地区分布</span>
+            <span id="nrc-mode-pill" class="badge badge-blue">8 国/地区 · 自动轮播</span>
           </div>
-          <div class="mini-pick">
-            <div>
-              <span class="mini-pick-title"><span class="rank-pill rank-1">#1</span><a href="review/breezenet/index.html">微风网络 Breezenet</a></span>
-              <div class="mini-pick-sub">¥8/月起 · 200GB · IEPL/IPLC · VLESS</div>
+
+          <div class="nrc-route-bar" aria-live="polite">
+            <span class="nrc-origin">CN 骨干入口</span>
+            <span class="nrc-pulse-track" aria-hidden="true"></span>
+            <span class="nrc-target">
+              <span id="nrc-active-country">中国香港 HK</span>
+              <span id="nrc-active-ping" class="nrc-ping-pill">参考 10–22 ms</span>
+            </span>
+          </div>
+
+          <div class="nrc-grid" role="tablist" aria-label="选择国家或地区查看节点详情">
+            <button type="button" class="nrc-tile active" data-region="hk" aria-selected="true">
+              <div class="nrc-tile-top">
+                <svg class="nrc-flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#de2910"/><circle cx="12" cy="8" r="3.2" fill="none" stroke="#fff" stroke-width="1.4" stroke-dasharray="2.4 1.6"/><circle cx="12" cy="8" r="1.1" fill="#fff"/></svg>
+                <span class="nrc-iso">HK</span>
+              </div>
+              <span class="nrc-name">中国香港</span>
+              <span class="nrc-meta">14 家 · 10ms+</span>
+            </button>
+            <button type="button" class="nrc-tile" data-region="jp" aria-selected="false">
+              <div class="nrc-tile-top">
+                <svg class="nrc-flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#ffffff"/><circle cx="12" cy="8" r="4.2" fill="#bc002d"/></svg>
+                <span class="nrc-iso">JP</span>
+              </div>
+              <span class="nrc-name">日本</span>
+              <span class="nrc-meta">14 家 · AI主力</span>
+            </button>
+            <button type="button" class="nrc-tile" data-region="sg" aria-selected="false">
+              <div class="nrc-tile-top">
+                <svg class="nrc-flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="8" fill="#ef3340"/><rect y="8" width="24" height="8" fill="#ffffff"/><circle cx="6.2" cy="4" r="2.2" fill="#ffffff"/><circle cx="7.1" cy="4" r="1.8" fill="#ef3340"/></svg>
+                <span class="nrc-iso">SG</span>
+              </div>
+              <span class="nrc-name">新加坡</span>
+              <span class="nrc-meta">14 家 · GPT优选</span>
+            </button>
+            <button type="button" class="nrc-tile" data-region="tw" aria-selected="false">
+              <div class="nrc-tile-top">
+                <svg class="nrc-flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#fe0000"/><rect width="12" height="8" fill="#000095"/><circle cx="6" cy="4" r="2.1" fill="#ffffff"/></svg>
+                <span class="nrc-iso">TW</span>
+              </div>
+              <span class="nrc-name">中国台湾</span>
+              <span class="nrc-meta">14 家 · 动画疯</span>
+            </button>
+            <button type="button" class="nrc-tile" data-region="us" aria-selected="false">
+              <div class="nrc-tile-top">
+                <svg class="nrc-flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#ffffff"/><rect width="24" height="2.3" y="0" fill="#b22234"/><rect width="24" height="2.3" y="4.6" fill="#b22234"/><rect width="24" height="2.3" y="9.2" fill="#b22234"/><rect width="24" height="2.3" y="13.7" fill="#b22234"/><rect width="11" height="9" fill="#3c3b6e"/></svg>
+                <span class="nrc-iso">US</span>
+              </div>
+              <span class="nrc-name">美国</span>
+              <span class="nrc-meta">14 家 · 免风控</span>
+            </button>
+            <button type="button" class="nrc-tile" data-region="gb" aria-selected="false">
+              <div class="nrc-tile-top">
+                <svg class="nrc-flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#012169"/><path d="M0 0L24 16M24 0L0 16" stroke="#ffffff" stroke-width="2.4"/><path d="M0 0L24 16M24 0L0 16" stroke="#c8102e" stroke-width="1"/><path d="M12 0V16M0 8H24" stroke="#ffffff" stroke-width="4"/><path d="M12 0V16M0 8H24" stroke="#c8102e" stroke-width="2.2"/></svg>
+                <span class="nrc-iso">GB</span>
+              </div>
+              <span class="nrc-name">英国</span>
+              <span class="nrc-meta">6 家 · 欧区外贸</span>
+            </button>
+            <button type="button" class="nrc-tile" data-region="kr" aria-selected="false">
+              <div class="nrc-tile-top">
+                <svg class="nrc-flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#ffffff"/><circle cx="12" cy="8" r="3.6" fill="#cd2e3a"/><path d="M8.4 8a3.6 3.6 0 0 0 7.2 0z" fill="#0047a0"/></svg>
+                <span class="nrc-iso">KR</span>
+              </div>
+              <span class="nrc-name">韩国</span>
+              <span class="nrc-meta">2 家 · 韩服直连</span>
+            </button>
+            <button type="button" class="nrc-tile" data-region="de" aria-selected="false">
+              <div class="nrc-tile-top">
+                <svg class="nrc-flag" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="5.3" y="0" fill="#000000"/><rect width="24" height="5.4" y="5.3" fill="#dd0000"/><rect width="24" height="5.3" y="10.7" fill="#ffce00"/></svg>
+                <span class="nrc-iso">DE</span>
+              </div>
+              <span class="nrc-name">德国</span>
+              <span class="nrc-meta">2 家 · 欧盟科研</span>
+            </button>
+          </div>
+
+          <div class="nrc-detail">
+            <div class="nrc-detail-head">
+              <span id="nrc-detail-title" class="nrc-detail-title">中国香港 HK · 沙田 / 柴湾 Mega-i BGP 参考节点</span>
+              <span id="nrc-detail-badge" class="badge badge-ok">14 家机场全覆盖</span>
             </div>
-            <div style="display:flex;gap:6px;align-items:center;">
-              <button type="button" class="coupon-btn" data-copy-coupon="weifeng90">weifeng90</button>
-              <a class="btn btn-primary btn-sm" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="sponsored noopener noreferrer">官网</a>
+            <p id="nrc-detail-desc" class="nrc-detail-desc">亚太超低延迟核心主力（参考 10–22 ms / 最高 995 Mbps），适合日常网页、涉外办公与港台流媒体；使用 ChatGPT / Claude 建议切出香港。</p>
+            <div id="nrc-detail-brands" class="nrc-brands">
+              <a class="nrc-brand-chip" href="review/breezenet/index.html">微风网络</a>
+              <a class="nrc-brand-chip" href="review/yinxingren/index.html">隐形人</a>
+              <a class="nrc-brand-chip" href="review/flashleap/index.html">闪跃</a>
+              <a class="nrc-brand-chip" href="review/feimaoyun/index.html">飞猫云</a>
+              <a href="compare/index.html" style="font-size:0.76rem;font-weight:700;margin-left:auto;">全站对比 →</a>
             </div>
           </div>
-          <div class="mini-pick">
-            <div>
-              <span class="mini-pick-title"><span class="rank-pill rank-3">#3</span><a href="review/feimaoyun/index.html">飞猫云</a></span>
-              <div class="mini-pick-sub">¥7年折 / ¥16单月 · 150–350GB</div>
-            </div>
-            <div style="display:flex;gap:6px;align-items:center;">
-              <button type="button" class="coupon-btn" data-copy-coupon="flycat888">flycat888</button>
-              <a class="btn btn-primary btn-sm" href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" target="_blank" rel="sponsored noopener noreferrer">官网</a>
-            </div>
-          </div>
-          <div class="mini-pick">
-            <div>
-              <span class="mini-pick-title"><span class="rank-pill">#9</span><a href="review/yinxingren/index.html">隐形人</a></span>
-              <div class="mini-pick-sub">¥24/月 · 144GB · IEPL+双ISP · 5-8台</div>
-            </div>
-            <div style="display:flex;gap:6px;align-items:center;">
-              <button type="button" class="coupon-btn" data-copy-coupon="yxr888">yxr888</button>
-              <a class="btn btn-primary btn-sm" href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" target="_blank" rel="sponsored noopener noreferrer">官网</a>
-            </div>
-          </div>
-          <div class="mini-pick">
-            <div>
-              <span class="mini-pick-title"><span class="rank-pill">#10</span><a href="review/feiv/index.html">飞V</a></span>
-              <div class="mini-pick-sub">¥4.9/月 或 ¥29 不限时 200GB 备用</div>
-            </div>
-            <div style="display:flex;gap:6px;align-items:center;">
-              <a class="btn btn-outline btn-sm" href="airport/feiv/index.html">档案</a>
-              <a class="btn btn-primary btn-sm" href="https://varnexa.flyvaff.com/#/?code=Ks7qO8qe" target="_blank" rel="sponsored noopener noreferrer">官网</a>
-            </div>
+
+          <div class="nrc-foot">
+            <span>来源：14 家公开档案与 jiediantuijian.shop (2026-11-26) 基准</span>
+            <a href="ranking/overall/index.html">查看 14 家榜单 →</a>
           </div>
         </aside>
       </div>
