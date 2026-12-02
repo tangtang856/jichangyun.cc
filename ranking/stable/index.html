@@ -40,8 +40,15 @@
     </div>
   </section>
 
-  <main class="container content-layout">
+  <main class="container content-layout layout-full">
     <article class="prose prose-wide">
+      <div class="filter-pills" role="navigation" aria-label="切换排行榜">
+        <a class="pill-btn" href="../overall/index.html">综合排行榜</a>
+        <a class="pill-btn" href="../value/index.html">性价比排行榜（每 GB 成本）</a>
+        <a class="pill-btn" href="../budget/index.html">低预算门槛排行榜</a>
+        <a class="pill-btn active" href="index.html">稳定架构参考榜（当前）</a>
+        <a class="pill-btn" href="../../compare/index.html">打开 2-4 家对比工具 →</a>
+      </div>
       <div class="callout callout-warn">
         <div class="callout-title">严谨声明</div>
         <p style="margin-bottom:0;">任何机场都无法做到 100% 永不断线。本榜依据公开标注的<strong>IEPL/IPLC 纯内网专线架构、抗干扰协议（VLESS / Hysteria2 / Trojan）与多设备冗余能力</strong>提供架构筛选参考，建议搭配“主力月付 + 飞V ¥29 不限时包”主备使用。</p>
@@ -53,32 +60,20 @@
             <tr><th>参考位次</th><th>品牌</th><th>公开线路架构</th><th>端口与设备上限</th><th>支持协议</th><th>官网 / 评测</th></tr>
           </thead>
           <tbody>
-            <tr><td><strong>1</strong></td><td><strong>隐形人</strong></td><td>IEPL 纯专线 + 原生双 ISP 落地</td><td>500–1000Mbps · 5–8 台</td><td>SS / Trojan / Hysteria2</td><td><a href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/yinxingren/index.html">评测</a></td></tr>
-            <tr><td><strong>2</strong></td><td><strong>闪跃 FlashLeap</strong></td><td>IPLC 纯专线</td><td>500–1000Mbps · 4–6 台</td><td>SS / Trojan / V2Ray</td><td><a href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/flashleap/index.html">评测</a></td></tr>
-            <tr><td><strong>3</strong></td><td><strong>跨界</strong></td><td>全专线架构（无廉价公网中转）</td><td>500–1000Mbps · 4–6 台</td><td>Shadowsocks / Trojan</td><td><a href="https://vip02.kuajieaff.com/#/?code=CpJKZicY" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/kuajiecloud/index.html">评测</a></td></tr>
-            <tr><td><strong>4</strong></td><td><strong>灵猫</strong></td><td>IPLC 专线</td><td>500–1000Mbps · 4–6 台</td><td>V2Ray / Shadowsocks</td><td><a href="https://vip02.civetaff.com/#/?code=SXY8qyrG" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/lingmao/index.html">评测</a></td></tr>
-            <tr><td><strong>5</strong></td><td><strong>微风网络 Breezenet</strong></td><td>IEPL / IPLC 专线</td><td>500–1000Mbps · 4–6 台</td><td>VLESS / SS / Trojan</td><td><a href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/breezenet/index.html">评测</a></td></tr>
-            <tr><td><strong>6</strong></td><td><strong>无忧</strong></td><td>IPLC 内网专线</td><td>400–800Mbps · 4–6 台</td><td>Shadowsocks / V2Ray</td><td><a href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/wuyou/index.html">评测</a></td></tr>
-            <tr><td><strong>7</strong></td><td><strong>浪网 WaveNet</strong></td><td>自研客户端优化线路</td><td>600–1000Mbps · 5–8 台</td><td>VLESS / Trojan</td><td><a href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/wavenet/index.html">评测</a></td></tr>
-            <tr><td><strong>8</strong></td><td><strong>暮光网络</strong></td><td>专线节点架构</td><td>500–800Mbps · 4–6 台</td><td>VLESS / Shadowsocks</td><td><a href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/muguang/index.html">评测</a></td></tr>
+            <tr><td><span class="rank-pill rank-1">#1</span></td><td><strong>隐形人</strong></td><td>IEPL 纯专线 + 原生双 ISP 落地</td><td>500–1000Mbps · 5–8 台</td><td>SS / Trojan / Hysteria2</td><td><a href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/yinxingren/index.html">评测</a></td></tr>
+            <tr><td><span class="rank-pill rank-2">#2</span></td><td><strong>闪跃 FlashLeap</strong></td><td>IPLC 纯专线</td><td>500–1000Mbps · 4–6 台</td><td>SS / Trojan / V2Ray</td><td><a href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/flashleap/index.html">评测</a></td></tr>
+            <tr><td><span class="rank-pill rank-3">#3</span></td><td><strong>跨界</strong></td><td>全专线架构（无廉价公网中转）</td><td>500–1000Mbps · 4–6 台</td><td>Shadowsocks / Trojan</td><td><a href="https://vip02.kuajieaff.com/#/?code=CpJKZicY" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/kuajiecloud/index.html">评测</a></td></tr>
+            <tr><td><span class="rank-pill">#4</span></td><td><strong>灵猫</strong></td><td>IPLC 专线</td><td>500–1000Mbps · 4–6 台</td><td>V2Ray / Shadowsocks</td><td><a href="https://vip02.civetaff.com/#/?code=SXY8qyrG" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/lingmao/index.html">评测</a></td></tr>
+            <tr><td><span class="rank-pill">#5</span></td><td><strong>微风网络 Breezenet</strong></td><td>IEPL / IPLC 专线</td><td>500–1000Mbps · 4–6 台</td><td>VLESS / SS / Trojan</td><td><a href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/breezenet/index.html">评测</a></td></tr>
+            <tr><td><span class="rank-pill">#6</span></td><td><strong>无忧</strong></td><td>IPLC 内网专线</td><td>400–800Mbps · 4–6 台</td><td>Shadowsocks / V2Ray</td><td><a href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/wuyou/index.html">评测</a></td></tr>
+            <tr><td><span class="rank-pill">#7</span></td><td><strong>浪网 WaveNet</strong></td><td>自研客户端优化线路</td><td>600–1000Mbps · 5–8 台</td><td>VLESS / Trojan</td><td><a href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/wavenet/index.html">评测</a></td></tr>
+            <tr><td><span class="rank-pill">#8</span></td><td><strong>暮光网络</strong></td><td>专线节点架构</td><td>500–800Mbps · 4–6 台</td><td>VLESS / Shadowsocks</td><td><a href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" target="_blank" rel="sponsored noopener noreferrer">官网</a> · <a href="../../review/muguang/index.html">评测</a></td></tr>
           </tbody>
         </table>
       </div>
 
       <p>延伸阅读：<a href="../../recommend/stable/index.html">稳定优先专题指南</a> · <a href="../../glossary/iepl-iplc/index.html">什么是 IEPL 与 IPLC 专线</a></p>
     </article>
-
-    <aside class="sidebar">
-      <div class="sidebar-box">
-        <h3>切换排行榜</h3>
-        <ul class="sidebar-links">
-          <li><a href="../overall/index.html">综合排行榜</a></li>
-          <li><a href="../value/index.html">性价比排行榜</a></li>
-          <li><a href="../budget/index.html">低预算门槛榜</a></li>
-          <li><a href="index.html"><strong>稳定架构参考榜（当前）</strong></a></li>
-        </ul>
-      </div>
-    </aside>
   </main>
 
   <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2027 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>

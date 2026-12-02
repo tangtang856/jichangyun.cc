@@ -55,8 +55,15 @@
     </div>
   </section>
 
-  <main class="container content-layout">
+  <main class="container content-layout layout-full">
     <article class="prose prose-wide">
+      <div class="filter-pills" role="navigation" aria-label="切换排行榜">
+        <a class="pill-btn active" href="index.html">综合排行榜（当前）</a>
+        <a class="pill-btn" href="../value/index.html">性价比排行榜（每 GB 成本）</a>
+        <a class="pill-btn" href="../budget/index.html">低预算门槛排行榜</a>
+        <a class="pill-btn" href="../stable/index.html">稳定架构参考榜</a>
+        <a class="pill-btn" href="../../compare/index.html">打开 2-4 家对比工具 →</a>
+      </div>
       <div class="callout callout-info">
         <div class="callout-title">快速结论</div>
         <p style="margin-bottom:0;">高性价比大流量入门优先看 <strong>微风网络 Breezenet（¥8/200GB）</strong> 与 <strong>飞猫云（单月 ¥16/350GB）</strong>；AI 生产力与 5–8 台多设备优选 <strong>隐形人（¥24/144GB）</strong> 或 <strong>浪网 WaveNet</strong>；IPLC 纯专线选 <strong>闪跃 FlashLeap</strong> / <strong>无忧</strong> / <strong>灵猫</strong>；超低门槛及应急不限时包选 <strong>飞V（¥4.9/月 或 ¥29不限时）</strong>。</p>
@@ -91,27 +98,8 @@
       </div>
 
       <h2>数据来源说明</h2>
-      <p>本榜单数据统一来自本站结构化数据源（<code>src/data/airports.ts</code>），提取核验自参考源 <code>jiediantuijian.shop</code> 公开套餐表（核验日期：2027-12-02），不含任何虚构测试结果。</p>
+      <p>本榜单数据统一来自本站结构化数据源（<code>src/data/airports.ts</code>），提取核验自参考源 <code>jiediantuijian.shop</code> 公开套餐表（核验日期：2027-12-02），不含任何虚构测试结果。延伸阅读：<a href="../../blog/how-to-choose-airport/index.html">新手如何挑选机场</a>。</p>
     </article>
-
-    <aside class="sidebar">
-      <div class="sidebar-box">
-        <h3>切换其他排行榜</h3>
-        <ul class="sidebar-links">
-          <li><a href="index.html"><strong>综合排行榜（当前）</strong></a></li>
-          <li><a href="../value/index.html">性价比排行榜（每 GB 成本）</a></li>
-          <li><a href="../budget/index.html">低预算门槛排行榜</a></li>
-          <li><a href="../stable/index.html">稳定架构参考榜</a></li>
-        </ul>
-      </div>
-      <div class="sidebar-box">
-        <h3>下一步工具</h3>
-        <ul class="sidebar-links">
-          <li><a href="../../compare/index.html">打开 2-4 家横向对比工具</a></li>
-          <li><a href="../../blog/how-to-choose-airport/index.html">新手如何挑选机场</a></li>
-        </ul>
-      </div>
-    </aside>
   </main>
 
   <footer class="site-footer"><div class="container"><div class="footer-bottom" style="border-top:none;padding-top:0;"><span>© 2027 机场云 (jichangyun.cc)</span><span><a href="../../index.html">返回首页</a> · <a href="../../sitemap-index.xml">Sitemap</a></span></div></div></footer>

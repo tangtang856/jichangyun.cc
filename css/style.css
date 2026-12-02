@@ -785,12 +785,13 @@ code {
   border-radius: var(--radius-md); margin-bottom: 20px;
   box-shadow: var(--shadow-sm);
 }
-table { width: 100%; border-collapse: collapse; min-width: 660px; font-size: 0.9rem; }
-th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: middle; }
+table { width: 100%; border-collapse: collapse; min-width: 660px; font-size: 0.875rem; }
+th, td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: middle; white-space: nowrap; }
 th {
   background: linear-gradient(180deg, #f8fafc 0%, #eff4fb 100%);
-  color: var(--text-heading); font-weight: 800; white-space: nowrap; font-size: 0.84rem;
+  color: var(--text-heading); font-weight: 800; white-space: nowrap; font-size: 0.83rem;
 }
+#compare-table-wrap td { white-space: normal; }
 tr:last-child td { border-bottom: none; }
 tbody tr { transition: background-color 0.13s ease; }
 tbody tr:nth-child(even) { background: #fafcff; }
@@ -821,6 +822,10 @@ tbody tr:hover { background: var(--bg-accent-soft); }
   display: grid; grid-template-columns: minmax(0, 1fr) 290px;
   gap: 28px; padding: 30px 0 50px; align-items: start;
 }
+.content-layout.layout-full {
+  grid-template-columns: minmax(0, 1fr);
+}
+a.pill-btn:hover { text-decoration: none; }
 
 .prose {
   max-width: var(--prose-max); background: var(--bg-surface);
