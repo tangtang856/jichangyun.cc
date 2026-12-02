@@ -24,7 +24,7 @@
     var q = (query || "").trim().toLowerCase();
     var items = window.JICHANGYUN_DATA.searchIndex;
     var filtered = !q
-      ? items.slice(0, 8)
+      ? items.slice(0, 10)
       : items.filter(function (item) {
           return (
             item.title.toLowerCase().indexOf(q) !== -1 ||
@@ -35,12 +35,12 @@
 
     if (filtered.length === 0) {
       resultsBox.innerHTML =
-        '<p style="padding:12px;color:#64748b;margin:0;">未找到匹配的站内页面，请尝试“机场推荐”、“按量”、“IEPL”或“Windows”等关键词。</p>';
+        '<p style="padding:12px;color:#64748b;margin:0;">未找到匹配的站内页面，请尝试“微风”、“隐形人”、“IEPL”或“Windows”等关键词。</p>';
       return;
     }
 
     resultsBox.innerHTML = filtered
-      .slice(0, 12)
+      .slice(0, 14)
       .map(function (item) {
         return (
           '<a class="search-item" href="' +
@@ -80,24 +80,46 @@
   openSearchBtns.forEach(function (btn) {
     btn.addEventListener("click", openModal);
   });
-
-  if (closeBtn) {
-    closeBtn.addEventListener("click", closeModal);
-  }
-
+  if (closeBtn) closeBtn.addEventListener("click", closeModal);
   if (backdrop) {
     backdrop.addEventListener("click", function (e) {
       if (e.target === backdrop) closeModal();
     });
   }
-
   if (input) {
     input.addEventListener("input", function () {
       renderResults(input.value);
     });
   }
-
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") closeModal();
+  });
+
+  // One-click coupon code copy + toast
+  function showToast(msg) {
+    var toast = document.getElementById("jcy-toast");
+    if (!toast) {
+      toast = document.createElement("div");
+      toast.id = "jcy-toast";
+      toast.className = "toast-msg";
+      document.body.appendChild(toast);
+    }
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(window.__jcyToastTimer);
+    window.__jcyToastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2400);
+  }
+
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-copy-coupon]") : null;
+    if (!btn) return;
+    var code = btn.getAttribute("data-copy-coupon");
+    if (!code) return;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).catch(function () {});
+    }
+    showToast("已复制优惠码：" + code + "（结账时粘贴使用）");
   });
 })();

@@ -41,522 +41,1023 @@
 
   <main class="section">
     <div class="container">
-      <div class="compare-controls" style="margin-bottom:22px;">
-        <label for="blog-filter-input" style="font-weight:600;">关键词过滤文章：</label>
+      <div class="compare-controls" style="margin-bottom:14px;">
+        <label for="blog-filter-input" style="font-weight:600;">关键词检索文章：</label>
         <input id="blog-filter-input" type="search" placeholder="输入关键词如 电信、ChatGPT、VLESS、Hysteria2、钓鱼、4K..." style="flex:1;min-width:200px;padding:8px 12px;border:1px solid var(--border-strong);border-radius:var(--radius-sm);font-family:inherit;" />
-        <select id="blog-cat-select">
-          <option value="">全部分类（100 篇）</option>
-          <option value="选购与避坑">选购与避坑</option>
-          <option value="运营商与网络环境">运营商与网络环境</option>
-          <option value="地区与流媒体">地区与流媒体</option>
-          <option value="AI 与远程办公">AI 与远程办公</option>
-          <option value="协议与底层原理">协议与底层原理</option>
-          <option value="价格与流量核算">价格与流量核算</option>
-          <option value="安全与故障排查">安全与故障排查</option>
-          <option value="客户端与场景精选">客户端与场景精选</option>
-        </select>
+        <span id="blog-count-label" class="badge badge-gray">显示 100 / 100 篇</span>
       </div>
-      <div id="blog-grid" class="grid grid-2">
-        <article class="card" data-cat="选购与避坑" data-filter-item="新手如何挑选靠谱机场与梯子：五大客观核查维度 选购与避坑 建立购前五项核查表：参数透明度、计费周期、线路结构、客户端兼容及备用方案。">
-          <div class="card-header"><h2 class="card-title"><a href="how-to-choose-airport/index.html">1. 新手如何挑选靠谱机场与梯子：五大客观核查维度</a></h2><span class="badge badge-gray">选购与避坑</span></div>
-          <p>建立购前五项核查表：参数透明度、计费周期、线路结构、客户端兼容及备用方案。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="how-to-choose-airport/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="机场节点与 vpn 节点怎么选：地区差异与 ai 兼容解析 地区与流媒体 港/日/新/台/美节点延迟与风控特性对比，解答为什么用 chatgpt/claude 要切换节点地区。">
-          <div class="card-header"><h2 class="card-title"><a href="ai-node-selection/index.html">2. 机场节点与 VPN 节点怎么选：地区差异与 AI 兼容解析</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>港/日/新/台/美节点延迟与风控特性对比，解答为什么用 ChatGPT/Claude 要切换节点地区。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="ai-node-selection/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="如何计算性价比机场的真实每 gb 流量成本 价格与流量核算 手把手带入公式计算倍率折损、月度清零浪费与年付折算规则，看穿虚高流量包装。">
-          <div class="card-header"><h2 class="card-title"><a href="calculate-traffic-cost/index.html">3. 如何计算性价比机场的真实每 GB 流量成本</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>手把手带入公式计算倍率折损、月度清零浪费与年付折算规则，看穿虚高流量包装。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="calculate-traffic-cost/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="月付套餐与按量计费不限时套餐如何选择？ 价格与流量核算 以每月 30gb 消耗作为临界点，分析两种计费模式的经济性与稳定性差异。">
-          <div class="card-header"><h2 class="card-title"><a href="monthly-vs-payg/index.html">4. 月付套餐与按量计费不限时套餐如何选择？</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>以每月 30GB 消耗作为临界点，分析两种计费模式的经济性与稳定性差异。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="monthly-vs-payg/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="选购与避坑" data-filter-item="购买前必查：降低机场跑路与钓鱼网站风险的实用清单 选购与避坑 识别高仿域名钓鱼站、虚假“永久无限流量”跑路盘及保护个人常用密码的方法。">
-          <div class="card-header"><h2 class="card-title"><a href="avoid-scam-airports/index.html">5. 购买前必查：降低机场跑路与钓鱼网站风险的实用清单</a></h2><span class="badge badge-gray">选购与避坑</span></div>
-          <p>识别高仿域名钓鱼站、虚假“永久无限流量”跑路盘及保护个人常用密码的方法。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="avoid-scam-airports/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="选购与避坑" data-filter-item="学生党百元以内年度梯子预算分配与机场选购思路 选购与避坑 高校学生查外文文献、用 github 与 ai 工具该如何控制梯子预算？拆解按月灵活购买、微风/飞v/飞猫云低门槛组合与避坑建议。">
-          <div class="card-header"><h2 class="card-title"><a href="student-airport-guide/index.html">6. 学生党百元以内年度梯子预算分配与机场选购思路</a></h2><span class="badge badge-gray">选购与避坑</span></div>
-          <p>高校学生查外文文献、用 GitHub 与 AI 工具该如何控制梯子预算？拆解按月灵活购买、微风/飞V/飞猫云低门槛组合与避坑建议。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="student-airport-guide/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="选购与避坑" data-filter-item="为什么重度用户需要“主力专线 + 不限时备用”双机场组合 选购与避坑 没有任何单家机场能保证全年 365 天零波动。解析如何用一家纯专线月付主力搭配一份不限时按量包，以最低成本换取高可用冗余。">
-          <div class="card-header"><h2 class="card-title"><a href="backup-airport-strategy/index.html">7. 为什么重度用户需要“主力专线 + 不限时备用”双机场组合</a></h2><span class="badge badge-gray">选购与避坑</span></div>
-          <p>没有任何单家机场能保证全年 365 天零波动。解析如何用一家纯专线月付主力搭配一份不限时按量包，以最低成本换取高可用冗余。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="backup-airport-strategy/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="选购与避坑" data-filter-item="为什么不建议新手第一次购买直接选年付？月付试错的 4 个观察指标 选购与避坑 很多年付套餐折算下来看起来很便宜，但新手首单直接买年付风险极高。本文总结首个单月试用期必查的四项真实指标。">
-          <div class="card-header"><h2 class="card-title"><a href="trial-before-annual/index.html">8. 为什么不建议新手第一次购买直接选年付？月付试错的 4 个观察指标</a></h2><span class="badge badge-gray">选购与避坑</span></div>
-          <p>很多年付套餐折算下来看起来很便宜，但新手首单直接买年付风险极高。本文总结首个单月试用期必查的四项真实指标。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="trial-before-annual/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="选购与避坑" data-filter-item="机场“3–8 台设备限制”如何计算？手机电脑路由器同时在线会超吗 选购与避坑 买套餐时看到限制 3 台、4–6 台或 5–8 台设备是什么意思？解析 ip 并发检测原理、多台手机电脑共用规则以及路由器挂代理的计数方式。">
-          <div class="card-header"><h2 class="card-title"><a href="device-limit-explained/index.html">9. 机场“3–8 台设备限制”如何计算？手机电脑路由器同时在线会超吗</a></h2><span class="badge badge-gray">选购与避坑</span></div>
-          <p>买套餐时看到限制 3 台、4–6 台或 5–8 台设备是什么意思？解析 IP 并发检测原理、多台手机电脑共用规则以及路由器挂代理的计数方式。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="device-limit-explained/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="选购与避坑" data-filter-item="套餐标注的 300mbps / 1000mbps 端口带宽是什么意思？能跑满吗 选购与避坑 看懂机场套餐表里的端口带宽上限（300m/500m/1000m），它与家庭宽带、单线程下载速度及晚高峰实际速率有什么关系？">
-          <div class="card-header"><h2 class="card-title"><a href="port-speed-vs-real-speed/index.html">10. 套餐标注的 300Mbps / 1000Mbps 端口带宽是什么意思？能跑满吗</a></h2><span class="badge badge-gray">选购与避坑</span></div>
-          <p>看懂机场套餐表里的端口带宽上限（300M/500M/1000M），它与家庭宽带、单线程下载速度及晚高峰实际速率有什么关系？</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="port-speed-vs-real-speed/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="选购与避坑" data-filter-item="购买机场如何使用优惠码？续费折扣与首单优惠的区别说明 选购与避坑 汇总站内已收录品牌可用优惠码（weifeng90、flycat888、yxr888、shanyue、wuyou666、firefly、tt88），讲解下单验证位置与续费规则。">
-          <div class="card-header"><h2 class="card-title"><a href="coupon-code-usage/index.html">11. 购买机场如何使用优惠码？续费折扣与首单优惠的区别说明</a></h2><span class="badge badge-gray">选购与避坑</span></div>
-          <p>汇总站内已收录品牌可用优惠码（weifeng90、flycat888、yxr888、shanyue、wuyou666、firefly、tt88），讲解下单验证位置与续费规则。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="coupon-code-usage/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="选购与避坑" data-filter-item="朋友合租机场账号靠谱吗？ip 并发限制与账号风控边界分析 选购与避坑 和室友或同事拼单共用一个机场账号划算吗？分析设备并发上限、订阅泄露风险、个人隐私记录与更安全的替代方案。">
-          <div class="card-header"><h2 class="card-title"><a href="multi-person-sharing-risk/index.html">12. 朋友合租机场账号靠谱吗？IP 并发限制与账号风控边界分析</a></h2><span class="badge badge-gray">选购与避坑</span></div>
-          <p>和室友或同事拼单共用一个机场账号划算吗？分析设备并发上限、订阅泄露风险、个人隐私记录与更安全的替代方案。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="multi-person-sharing-risk/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="运营商与网络环境" data-filter-item="中国电信宽带选什么机场节点？163 骨干网痛点与专线选择建议 运营商与网络环境 电信家庭宽带晚上 8 点后出国丢包卡顿怎么办？解析 163 骨干网国际出口拥堵原因，以及为什么电信用户更需要 iepl/iplc 专线或优化中转机场。">
-          <div class="card-header"><h2 class="card-title"><a href="telecom-broadband-routing/index.html">13. 中国电信宽带选什么机场节点？163 骨干网痛点与专线选择建议</a></h2><span class="badge badge-gray">运营商与网络环境</span></div>
-          <p>电信家庭宽带晚上 8 点后出国丢包卡顿怎么办？解析 163 骨干网国际出口拥堵原因，以及为什么电信用户更需要 IEPL/IPLC 专线或优化中转机场。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="telecom-broadband-routing/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="运营商与网络环境" data-filter-item="中国联通宽带跨境网络特点与适合的机场线路架构分析 运营商与网络环境 北方联通或南方联通宽带使用机场体验如何？分析联通国际出口负载特点、与中转/专线机场的搭配建议及常见协议选择。">
-          <div class="card-header"><h2 class="card-title"><a href="unicom-broadband-routing/index.html">14. 中国联通宽带跨境网络特点与适合的机场线路架构分析</a></h2><span class="badge badge-gray">运营商与网络环境</span></div>
-          <p>北方联通或南方联通宽带使用机场体验如何？分析联通国际出口负载特点、与中转/专线机场的搭配建议及常见协议选择。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="unicom-broadband-routing/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="运营商与网络环境" data-filter-item="中国移动宽带与 5g 流量使用机场节点常见绕路与优化方案 运营商与网络环境 移动宽带连有些机场速度很快但有些却完全连不上？解析移动墙中墙、cmi 出口特点、udp 限速现象与协议切换技巧。">
-          <div class="card-header"><h2 class="card-title"><a href="mobile-broadband-routing/index.html">15. 中国移动宽带与 5G 流量使用机场节点常见绕路与优化方案</a></h2><span class="badge badge-gray">运营商与网络环境</span></div>
-          <p>移动宽带连有些机场速度很快但有些却完全连不上？解析移动墙中墙、CMI 出口特点、UDP 限速现象与协议切换技巧。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="mobile-broadband-routing/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="运营商与网络环境" data-filter-item="大学校园网认证环境使用梯子与防止多设备误判指南 运营商与网络环境 在高校宿舍校园网（web 认证、教育网 cernet 或运营商融合网）下使用机场经常断网、认证页弹不出来或提示设备超限怎么办？">
-          <div class="card-header"><h2 class="card-title"><a href="campus-network-proxy/index.html">16. 大学校园网认证环境使用梯子与防止多设备误判指南</a></h2><span class="badge badge-gray">运营商与网络环境</span></div>
-          <p>在高校宿舍校园网（Web 认证、教育网 CERNET 或运营商融合网）下使用机场经常断网、认证页弹不出来或提示设备超限怎么办？</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="campus-network-proxy/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="运营商与网络环境" data-filter-item="晚高峰 20:00–23:00 机场卡顿原因拆解与排查步骤 运营商与网络环境 白天看视频飞快、一到晚上八九点就转圈？从本地光猫 wi-fi 干扰、国内入口过载、跨境专线与落地机负载四层逐一排查。">
-          <div class="card-header"><h2 class="card-title"><a href="broadband-evening-congestion/index.html">17. 晚高峰 20:00–23:00 机场卡顿原因拆解与排查步骤</a></h2><span class="badge badge-gray">运营商与网络环境</span></div>
-          <p>白天看视频飞快、一到晚上八九点就转圈？从本地光猫 Wi-Fi 干扰、国内入口过载、跨境专线与落地机负载四层逐一排查。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="broadband-evening-congestion/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="运营商与网络环境" data-filter-item="开启宽带 ipv6 对代理分流、速度与网站风控有什么影响 运营商与网络环境 家里光猫和路由器开启了 ipv6 后，访问 chatgpt 或部分网站反而变慢或提示地区错误？解析客户端 ipv6 开关与分流逻辑。">
-          <div class="card-header"><h2 class="card-title"><a href="ipv6-and-proxy/index.html">18. 开启宽带 IPv6 对代理分流、速度与网站风控有什么影响</a></h2><span class="badge badge-gray">运营商与网络环境</span></div>
-          <p>家里光猫和路由器开启了 IPv6 后，访问 ChatGPT 或部分网站反而变慢或提示地区错误？解析客户端 IPv6 开关与分流逻辑。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="ipv6-and-proxy/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="运营商与网络环境" data-filter-item="家里 wi-fi 很快但手机 5g 连机场慢？运营商跨网 qos 差异解释 运营商与网络环境 家里电信宽带和手机移动/联通 5g 用同一个机场订阅，体验却截然不同？分析跨网入口匹配与多入口切换技巧。">
-          <div class="card-header"><h2 class="card-title"><a href="wifi-vs-5g-proxy/index.html">19. 家里 Wi-Fi 很快但手机 5G 连机场慢？运营商跨网 QoS 差异解释</a></h2><span class="badge badge-gray">运营商与网络环境</span></div>
-          <p>家里电信宽带和手机移动/联通 5G 用同一个机场订阅，体验却截然不同？分析跨网入口匹配与多入口切换技巧。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="wifi-vs-5g-proxy/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="运营商与网络环境" data-filter-item="路由器全局科学上网与手机电脑各自运行客户端的优缺点对比 运营商与网络环境 应该折腾 openwrt 软路由（openclash/passwall），还是在手机和电脑各自装 clash verge / shadowrocket？从成本、维护、外出场景对比。">
-          <div class="card-header"><h2 class="card-title"><a href="router-vs-device-proxy/index.html">20. 路由器全局科学上网与手机电脑各自运行客户端的优缺点对比</a></h2><span class="badge badge-gray">运营商与网络环境</span></div>
-          <p>应该折腾 OpenWrt 软路由（OpenClash/PassWall），还是在手机和电脑各自装 Clash Verge / Shadowrocket？从成本、维护、外出场景对比。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="router-vs-device-proxy/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="运营商与网络环境" data-filter-item="公司内网防火墙限制代理端口怎么办？trojan/vless 443 端口优势 运营商与网络环境 家里能正常连上的机场节点，在办公室或酒店 wi-fi 却连不上？解析企业防火墙端口封锁特点及 tls 443 伪装协议的重要性。">
-          <div class="card-header"><h2 class="card-title"><a href="company-wifi-proxy-limits/index.html">21. 公司内网防火墙限制代理端口怎么办？Trojan/VLESS 443 端口优势</a></h2><span class="badge badge-gray">运营商与网络环境</span></div>
-          <p>家里能正常连上的机场节点，在办公室或酒店 Wi-Fi 却连不上？解析企业防火墙端口封锁特点及 TLS 443 伪装协议的重要性。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="company-wifi-proxy-limits/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="运营商与网络环境" data-filter-item="教育网（cernet）环境下如何选择合适的传输协议与节点地区 运营商与网络环境 高校教育网环境下直连出口费用高、运营商融合复杂，学生与科研人员如何挑选稳定、流量足够且适配校园网的节点策略？">
-          <div class="card-header"><h2 class="card-title"><a href="cernet-ipv6-tips/index.html">22. 教育网（CERNET）环境下如何选择合适的传输协议与节点地区</a></h2><span class="badge badge-gray">运营商与网络环境</span></div>
-          <p>高校教育网环境下直连出口费用高、运营商融合复杂，学生与科研人员如何挑选稳定、流量足够且适配校园网的节点策略？</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="cernet-ipv6-tips/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="运营商与网络环境" data-filter-item="本地光猫桥接与路由器 mtu 设置对跨境连接稳定性的细微影响 运营商与网络环境 排除机场本身故障外，家庭光猫性能不足、老旧光猫拨号或 pppoe mtu 过大导致的网页半加载问题简析。">
-          <div class="card-header"><h2 class="card-title"><a href="mtu-and-packet-loss/index.html">23. 本地光猫桥接与路由器 MTU 设置对跨境连接稳定性的细微影响</a></h2><span class="badge badge-gray">运营商与网络环境</span></div>
-          <p>排除机场本身故障外，家庭光猫性能不足、老旧光猫拨号或 PPPoE MTU 过大导致的网页半加载问题简析。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="mtu-and-packet-loss/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="运营商与网络环境" data-filter-item="如何识别本地宽带 dns 污染与客户端 fake-ip 模式的作用 运营商与网络环境 为什么有时候打开某些境外域名明明连了梯子却显示“无法建立安全连接”？科普本地 dns 污染现象与客户端 fake-ip 防护机制。">
-          <div class="card-header"><h2 class="card-title"><a href="dns-hijacking-check/index.html">24. 如何识别本地宽带 DNS 污染与客户端 Fake-IP 模式的作用</a></h2><span class="badge badge-gray">运营商与网络环境</span></div>
-          <p>为什么有时候打开某些境外域名明明连了梯子却显示“无法建立安全连接”？科普本地 DNS 污染现象与客户端 Fake-IP 防护机制。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="dns-hijacking-check/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="香港机场节点全解析：为什么看网页最快，却常不适合 ai 工具 地区与流媒体 香港节点物理距离最近、延迟最低，但在使用 chatgpt、claude 或部分欧美应用时常遇地区限制。本文解析香港节点的最佳用途与规避方式。">
-          <div class="card-header"><h2 class="card-title"><a href="hongkong-nodes-guide/index.html">25. 香港机场节点全解析：为什么看网页最快，却常不适合 AI 工具</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>香港节点物理距离最近、延迟最低，但在使用 ChatGPT、Claude 或部分欧美应用时常遇地区限制。本文解析香港节点的最佳用途与规避方式。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="hongkong-nodes-guide/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="日本节点适合哪些用途？延迟表现、二次元站点与 ai 兼容性 地区与流媒体 日本节点在亚太地区仅次于香港，同时支持 chatgpt/claude 解锁、日区 netflix/abematv 与 pixiv/dmm 等站点，是极佳的通用全能节点。">
-          <div class="card-header"><h2 class="card-title"><a href="japan-nodes-guide/index.html">26. 日本节点适合哪些用途？延迟表现、二次元站点与 AI 兼容性</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>日本节点在亚太地区仅次于香港，同时支持 ChatGPT/Claude 解锁、日区 Netflix/AbemaTV 与 Pixiv/DMM 等站点，是极佳的通用全能节点。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="japan-nodes-guide/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="新加坡节点优势分析：亚太平衡延迟与 chatgpt/claude 高可用主力 地区与流媒体 为什么很多技术博主推荐把新加坡节点设为 ai 与办公首选？对比新加坡节点在华南/全国延迟、东南亚电商与 ai 支持上的综合表现。">
-          <div class="card-header"><h2 class="card-title"><a href="singapore-nodes-guide/index.html">27. 新加坡节点优势分析：亚太平衡延迟与 ChatGPT/Claude 高可用主力</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>为什么很多技术博主推荐把新加坡节点设为 AI 与办公首选？对比新加坡节点在华南/全国延迟、东南亚电商与 AI 支持上的综合表现。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="singapore-nodes-guide/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="台湾节点特色用途：繁体中文资源、巴哈姆特与本地流媒体 地区与流媒体 中国台湾节点延迟接近香港，同时又能观看巴哈姆特动画疯、台区 netflix 及部分 ai 工具，是优质的亚太备份与特定内容节点。">
-          <div class="card-header"><h2 class="card-title"><a href="taiwan-nodes-guide/index.html">28. 台湾节点特色用途：繁体中文资源、巴哈姆特与本地流媒体</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>中国台湾节点延迟接近香港，同时又能观看巴哈姆特动画疯、台区 Netflix 及部分 AI 工具，是优质的亚太备份与特定内容节点。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="taiwan-nodes-guide/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="美国节点选美西还是美东？chatgpt、科研接口与美区流媒体对比 地区与流媒体 同样是美国机场节点，洛杉矶/圣何塞（美西）和纽约/弗吉尼亚（美东）延迟差多少？哪种更适合 openai api、美区 netflix 与大模型测试？">
-          <div class="card-header"><h2 class="card-title"><a href="usa-nodes-guide/index.html">29. 美国节点选美西还是美东？ChatGPT、科研接口与美区流媒体对比</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>同样是美国机场节点，洛杉矶/圣何塞（美西）和纽约/弗吉尼亚（美东）延迟差多少？哪种更适合 OpenAI API、美区 Netflix 与大模型测试？</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="usa-nodes-guide/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="英国与德国欧洲节点有什么用？覆盖英德的品牌对比 地区与流媒体 欧洲外贸、bbc iplayer、英区流媒体或德国学术数据需要用到英德节点。盘点 14 家机场中明确提供英国或德国节点的品牌。">
-          <div class="card-header"><h2 class="card-title"><a href="uk-germany-nodes-guide/index.html">30. 英国与德国欧洲节点有什么用？覆盖英德的品牌对比</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>欧洲外贸、BBC iPlayer、英区流媒体或德国学术数据需要用到英德节点。盘点 14 家机场中明确提供英国或德国节点的品牌。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="uk-germany-nodes-guide/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="韩国节点适合哪些需求？低延迟亚太补充与韩区服务说明 地区与流媒体 北方联通/电信用户访问韩国首尔节点延迟往往极低，同时韩区具备独特的流媒体与游戏/软件生态。盘点支持韩国节点的品牌。">
-          <div class="card-header"><h2 class="card-title"><a href="korea-nodes-guide/index.html">31. 韩国节点适合哪些需求？低延迟亚太补充与韩区服务说明</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>北方联通/电信用户访问韩国首尔节点延迟往往极低，同时韩区具备独特的流媒体与游戏/软件生态。盘点支持韩国节点的品牌。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="korea-nodes-guide/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="解锁 netflix 4k 与避免只看自制剧的节点筛选经验 地区与流媒体 为什么连了机场能打开 netflix 却搜不到非自制版权剧？解析 netflix 自制剧 vs 全解锁、地区库差异以及 4k 观影所需的流量与端口条件。">
-          <div class="card-header"><h2 class="card-title"><a href="netflix-4k-node-guide/index.html">32. 解锁 Netflix 4K 与避免只看自制剧的节点筛选经验</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>为什么连了机场能打开 Netflix 却搜不到非自制版权剧？解析 Netflix 自制剧 vs 全解锁、地区库差异以及 4K 观影所需的流量与端口条件。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="netflix-4k-node-guide/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="disney+ 与 hbo max 地区版权库差异及机场节点配合要点 地区与流媒体 disney+ 港台新日区域均有上线且中文字幕丰富，而 hbo max 对节点地区要求更严格。本文对比两者对机场节点的地区需求。">
-          <div class="card-header"><h2 class="card-title"><a href="disney-plus-hbo-guide/index.html">33. Disney+ 与 HBO Max 地区版权库差异及机场节点配合要点</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>Disney+ 港台新日区域均有上线且中文字幕丰富，而 HBO Max 对节点地区要求更严格。本文对比两者对机场节点的地区需求。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="disney-plus-hbo-guide/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="tiktok 运营与刷视频为何对节点地区与 ip 纯净度要求极高 地区与流媒体 为什么普通机场节点能看 youtube 却打开 tiktok 黑屏或零播放？分析 tiktok 拔卡/定位检测机制以及普通机场与独享住宅 ip 的边界。">
-          <div class="card-header"><h2 class="card-title"><a href="tiktok-region-nodes/index.html">34. TikTok 运营与刷视频为何对节点地区与 IP 纯净度要求极高</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>为什么普通机场节点能看 YouTube 却打开 TikTok 黑屏或零播放？分析 TikTok 拔卡/定位检测机制以及普通机场与独享住宅 IP 的边界。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="tiktok-region-nodes/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="每天看 1 小时 youtube 1080p/4k 一个月需要多少 gb 机场流量 地区与流媒体 买 60gb、100gb、200gb 还是 350gb 套餐才不会月底断粮？用真实视频码率公式帮你精确估算每月的机场流量预算。">
-          <div class="card-header"><h2 class="card-title"><a href="youtube-4k-traffic-plan/index.html">35. 每天看 1 小时 YouTube 1080p/4K 一个月需要多少 GB 机场流量</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>买 60GB、100GB、200GB 还是 350GB 套餐才不会月底断粮？用真实视频码率公式帮你精确估算每月的机场流量预算。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="youtube-4k-traffic-plan/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="海外音乐流媒体（spotify / youtube music）跨区登录与低耗流设置 地区与流媒体 使用 spotify 免费版每 14 天海外 ip 校验提示地区不符怎么办？掌握音乐软件分流策略与节省机场流量的小技巧。">
-          <div class="card-header"><h2 class="card-title"><a href="spotify-apple-music-proxy/index.html">36. 海外音乐流媒体（Spotify / YouTube Music）跨区登录与低耗流设置</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>使用 Spotify 免费版每 14 天海外 IP 校验提示地区不符怎么办？掌握音乐软件分流策略与节省机场流量的小技巧。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="spotify-apple-music-proxy/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="地区与流媒体" data-filter-item="机场节点能用来玩外服联机游戏吗？与专业网游加速器的本质区别 地区与流媒体 能用 clash/机场代替 uu 或雷神加速器玩 apex、pubg、valorant 吗？从路由优化、udp full cone nat 与节点并发稳定性客观对比。">
-          <div class="card-header"><h2 class="card-title"><a href="gaming-latency-and-udp/index.html">37. 机场节点能用来玩外服联机游戏吗？与专业网游加速器的本质区别</a></h2><span class="badge badge-gray">地区与流媒体</span></div>
-          <p>能用 Clash/机场代替 UU 或雷神加速器玩 Apex、PUBG、Valorant 吗？从路由优化、UDP Full Cone NAT 与节点并发稳定性客观对比。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="gaming-latency-and-udp/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="AI 与远程办公" data-filter-item="chatgpt plus 稳定使用攻略：防降智、防 cloudflare 盾与节点固定 ai 与远程办公 开了 chatgpt plus 却频繁遇到“verify you are human”、回答变笨（降智）或被迫切回旧模型？实用节点固定与双 isp 落地选择技巧。">
-          <div class="card-header"><h2 class="card-title"><a href="chatgpt-plus-node-tips/index.html">38. ChatGPT Plus 稳定使用攻略：防降智、防 Cloudflare 盾与节点固定</a></h2><span class="badge badge-gray">AI 与远程办公</span></div>
-          <p>开了 ChatGPT Plus 却频繁遇到“Verify you are human”、回答变笨（降智）或被迫切回旧模型？实用节点固定与双 ISP 落地选择技巧。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="chatgpt-plus-node-tips/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="AI 与远程办公" data-filter-item="anthropic claude 账号防封禁与节点 ip 纯净度注意事项 ai 与远程办公 claude 对代理 ip 的地区合规与风控比 chatgpt 更敏感。本文梳理使用 claude 3.5/4 时应避开的地区、浏览器习惯与机场选择思路。">
-          <div class="card-header"><h2 class="card-title"><a href="claude-account-safety/index.html">39. Anthropic Claude 账号防封禁与节点 IP 纯净度注意事项</a></h2><span class="badge badge-gray">AI 与远程办公</span></div>
-          <p>Claude 对代理 IP 的地区合规与风控比 ChatGPT 更敏感。本文梳理使用 Claude 3.5/4 时应避开的地区、浏览器习惯与机场选择思路。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="claude-account-safety/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="AI 与远程办公" data-filter-item="google gemini 与 ai studio 地区支持清单及节点切换建议 ai 与远程办公 打开 gemini 或 google ai studio 提示“您所在的国家/地区暂不支持”？检查节点归属地与 google 账号关联地区设置。">
-          <div class="card-header"><h2 class="card-title"><a href="gemini-api-region-guide/index.html">40. Google Gemini 与 AI Studio 地区支持清单及节点切换建议</a></h2><span class="badge badge-gray">AI 与远程办公</span></div>
-          <p>打开 Gemini 或 Google AI Studio 提示“您所在的国家/地区暂不支持”？检查节点归属地与 Google 账号关联地区设置。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="gemini-api-region-guide/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="AI 与远程办公" data-filter-item="midjourney 与 discord 生图环境下的代理分流与图片加载优化 ai 与远程办公 用 midjourney 网页版或 discord 生成高清大图时图片加载缓慢、预览转圈？解析 discord cdn 域名分流与带宽需求。">
-          <div class="card-header"><h2 class="card-title"><a href="midjourney-discord-proxy/index.html">41. Midjourney 与 Discord 生图环境下的代理分流与图片加载优化</a></h2><span class="badge badge-gray">AI 与远程办公</span></div>
-          <p>用 Midjourney 网页版或 Discord 生成高清大图时图片加载缓慢、预览转圈？解析 Discord CDN 域名分流与带宽需求。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="midjourney-discord-proxy/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="AI 与远程办公" data-filter-item="cursor、github copilot 与 ide 代码补全加速代理配置思路 ai 与远程办公 写代码时 cursor 补全慢、copilot 报错连接超时或扩展市场加载失败？配置编辑器内建 proxy 与系统 tun 模式经验。">
-          <div class="card-header"><h2 class="card-title"><a href="cursor-copilot-proxy/index.html">42. Cursor、GitHub Copilot 与 IDE 代码补全加速代理配置思路</a></h2><span class="badge badge-gray">AI 与远程办公</span></div>
-          <p>写代码时 Cursor 补全慢、Copilot 报错连接超时或扩展市场加载失败？配置编辑器内建 Proxy 与系统 TUN 模式经验。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="cursor-copilot-proxy/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="AI 与远程办公" data-filter-item="perplexity ai 学术检索适用节点与高速响应设置 ai 与远程办公 使用 perplexity ai 实时联网检索英文资料时，如何选择延迟低、不易被 cloudflare 拦截的节点地区。">
-          <div class="card-header"><h2 class="card-title"><a href="perplexity-search-nodes/index.html">43. Perplexity AI 学术检索适用节点与高速响应设置</a></h2><span class="badge badge-gray">AI 与远程办公</span></div>
-          <p>使用 Perplexity AI 实时联网检索英文资料时，如何选择延迟低、不易被 Cloudflare 拦截的节点地区。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="perplexity-search-nodes/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="AI 与远程办公" data-filter-item="开发者调用 openai / anthropic api 时如何避免本地请求超时 ai 与远程办公 在 python / node.js 本地调试脚本调用海外大模型 api 总是报 connecttimeout？解析环境变量代理、undici/httpx 适配与地区要求。">
-          <div class="card-header"><h2 class="card-title"><a href="openai-api-dev-proxy/index.html">44. 开发者调用 OpenAI / Anthropic API 时如何避免本地请求超时</a></h2><span class="badge badge-gray">AI 与远程办公</span></div>
-          <p>在 Python / Node.js 本地调试脚本调用海外大模型 API 总是报 ConnectTimeout？解析环境变量代理、undici/httpx 适配与地区要求。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="openai-api-dev-proxy/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="AI 与远程办公" data-filter-item="科研人员检索 google scholar、arxiv 与下载文献的流量预算指南 ai 与远程办公 高校师生每天用 google scholar 搜论文、下载 pdf 文献和访问 github 需要多少机场流量？避开“人机验证”的节点筛选建议。">
-          <div class="card-header"><h2 class="card-title"><a href="google-scholar-arxiv/index.html">45. 科研人员检索 Google Scholar、arXiv 与下载文献的流量预算指南</a></h2><span class="badge badge-gray">AI 与远程办公</span></div>
-          <p>高校师生每天用 Google Scholar 搜论文、下载 PDF 文献和访问 GitHub 需要多少机场流量？避开“人机验证”的节点筛选建议。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="google-scholar-arxiv/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="AI 与远程办公" data-filter-item="解决 github 克隆代码慢、release 下载中断的分流与代理建议 ai 与远程办公 解决浏览器打开 github 很快但终端 git clone 只有几十 kb 甚至超时的常见痛点。">
-          <div class="card-header"><h2 class="card-title"><a href="github-clone-slow-fix/index.html">46. 解决 GitHub 克隆代码慢、Release 下载中断的分流与代理建议</a></h2><span class="badge badge-gray">AI 与远程办公</span></div>
-          <p>解决浏览器打开 GitHub 很快但终端 git clone 只有几十 KB 甚至超时的常见痛点。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="github-clone-slow-fix/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="AI 与远程办公" data-filter-item="跨国远程会议（zoom / google meet / teams）选专线还是中转机场 ai 与远程办公 远程视频会议最怕丢包导致声音卡成电音或画面掉帧。分析实时音视频对机场线路架构、udp 转发与抖动控制的要求。">
-          <div class="card-header"><h2 class="card-title"><a href="remote-work-zoom-meet/index.html">47. 跨国远程会议（Zoom / Google Meet / Teams）选专线还是中转机场</a></h2><span class="badge badge-gray">AI 与远程办公</span></div>
-          <p>远程视频会议最怕丢包导致声音卡成电音或画面掉帧。分析实时音视频对机场线路架构、UDP 转发与抖动控制的要求。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="remote-work-zoom-meet/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="AI 与远程办公" data-filter-item="跨境电商卖家用机场还是独立住宅 vps？场景边界与合规提醒 ai 与远程办公 做 amazon、shopify 或海外社媒运营时，什么时候可以用共享机场查竞品资料，什么时候必须上独立静态住宅环境？">
-          <div class="card-header"><h2 class="card-title"><a href="cross-border-ecommerce/index.html">48. 跨境电商卖家用机场还是独立住宅 VPS？场景边界与合规提醒</a></h2><span class="badge badge-gray">AI 与远程办公</span></div>
-          <p>做 Amazon、Shopify 或海外社媒运营时，什么时候可以用共享机场查竞品资料，什么时候必须上独立静态住宅环境？</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="cross-border-ecommerce/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="AI 与远程办公" data-filter-item="什么是双 isp 原生落地？它对 ai 与海外账号风控有何实际意义 ai 与远程办公 在机场介绍中常看到的“双 isp 落地”、“原生 ip”和普通数据中心（idc）机房 ip 有何不同？用通俗语言讲清背后的 ip 信誉度逻辑。">
-          <div class="card-header"><h2 class="card-title"><a href="dual-isp-vs-datacenter/index.html">49. 什么是双 ISP 原生落地？它对 AI 与海外账号风控有何实际意义</a></h2><span class="badge badge-gray">AI 与远程办公</span></div>
-          <p>在机场介绍中常看到的“双 ISP 落地”、“原生 IP”和普通数据中心（IDC）机房 IP 有何不同？用通俗语言讲清背后的 IP 信誉度逻辑。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="dual-isp-vs-datacenter/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="协议与底层原理" data-filter-item="vless 与 trojan 协议深度对比：2026 年主流机场为何普遍转向它们 协议与底层原理 微风网络、暮光网络、浪网 wavenet、萤火虫与全球云均主力支持 vless 或 trojan。解析两种现代代理协议在 tls 伪装与连接性能上的异同。">
-          <div class="card-header"><h2 class="card-title"><a href="vless-vs-trojan/index.html">50. VLESS 与 Trojan 协议深度对比：2026 年主流机场为何普遍转向它们</a></h2><span class="badge badge-gray">协议与底层原理</span></div>
-          <p>微风网络、暮光网络、浪网 WaveNet、萤火虫与全球云均主力支持 VLESS 或 Trojan。解析两种现代代理协议在 TLS 伪装与连接性能上的异同。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="vless-vs-trojan/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="协议与底层原理" data-filter-item="hysteria2 协议有什么特点？高丢包环境下提速优势与 udp qos 限制 协议与底层原理 隐形人等机场提供的 hysteria2 协议是什么原理？解析基于 quic/udp 的暴力抗丢包加速机制，以及为何移动/校园网偶发 udp 限速时需要切回 tcp。">
-          <div class="card-header"><h2 class="card-title"><a href="hysteria2-pros-cons/index.html">51. Hysteria2 协议有什么特点？高丢包环境下提速优势与 UDP QoS 限制</a></h2><span class="badge badge-gray">协议与底层原理</span></div>
-          <p>隐形人等机场提供的 Hysteria2 协议是什么原理？解析基于 QUIC/UDP 的暴力抗丢包加速机制，以及为何移动/校园网偶发 UDP 限速时需要切回 TCP。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="hysteria2-pros-cons/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="协议与底层原理" data-filter-item="为什么 2026 年很多 iepl/iplc 专线机场依然主力采用 shadowsocks 协议与底层原理 都说 shadowsocks 过时了，为什么无忧、跨界、灵猫、闪跃、隐形人等专线机场依然主打 ss？解析内网专线环境与直连环境的本质差异。">
-          <div class="card-header"><h2 class="card-title"><a href="shadowsocks-still-relevant/index.html">52. 为什么 2026 年很多 IEPL/IPLC 专线机场依然主力采用 Shadowsocks</a></h2><span class="badge badge-gray">协议与底层原理</span></div>
-          <p>都说 Shadowsocks 过时了，为什么无忧、跨界、灵猫、闪跃、隐形人等专线机场依然主打 SS？解析内网专线环境与直连环境的本质差异。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="shadowsocks-still-relevant/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="协议与底层原理" data-filter-item="从 vmess 到 vless 演进了什么？为何时间同步对 v2ray 如此关键 协议与底层原理 理解 v2ray 家族中的 vmess 与新一代 vless 差异，以及为什么电脑系统时间偏差超过 90 秒会导致节点全部握手失败。">
-          <div class="card-header"><h2 class="card-title"><a href="vmess-vs-vless/index.html">53. 从 VMess 到 VLESS 演进了什么？为何时间同步对 V2Ray 如此关键</a></h2><span class="badge badge-gray">协议与底层原理</span></div>
-          <p>理解 V2Ray 家族中的 VMess 与新一代 VLESS 差异，以及为什么电脑系统时间偏差超过 90 秒会导致节点全部握手失败。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="vmess-vs-vless/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="协议与底层原理" data-filter-item="vless + reality 免域名伪装技术原理通俗讲解 协议与底层原理 不用专业术语堆砌，用通俗例子讲清 vless reality 是如何借用大厂合法 tls 握手特征实现高隐蔽抗探测的。">
-          <div class="card-header"><h2 class="card-title"><a href="reality-tls-explained/index.html">54. VLESS + Reality 免域名伪装技术原理通俗讲解</a></h2><span class="badge badge-gray">协议与底层原理</span></div>
-          <p>不用专业术语堆砌，用通俗例子讲清 VLESS Reality 是如何借用大厂合法 TLS 握手特征实现高隐蔽抗探测的。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="reality-tls-explained/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="协议与底层原理" data-filter-item="iepl 内网专线与普通 bgp 中转机场在晚高峰的本质架构差别 协议与底层原理 为什么都是国内中转，全 iepl/iplc 纯专线买 ¥24–¥48/月，而普通公网中转只要几块到二十元？从物理路径与抗拥堵能力彻底讲透。">
-          <div class="card-header"><h2 class="card-title"><a href="iepl-vs-transit/index.html">55. IEPL 内网专线与普通 BGP 中转机场在晚高峰的本质架构差别</a></h2><span class="badge badge-gray">协议与底层原理</span></div>
-          <p>为什么都是国内中转，全 IEPL/IPLC 纯专线买 ¥24–¥48/月，而普通公网中转只要几块到二十元？从物理路径与抗拥堵能力彻底讲透。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="iepl-vs-transit/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="协议与底层原理" data-filter-item="什么是 bgp 多线中转？入口与落地分离的设计逻辑 协议与底层原理 为什么机场节点名称里常写着“深圳电信”、“上海移动”、“广港中转”？解析入口服务器（entry）与落地服务器（exit）解耦的作用。">
-          <div class="card-header"><h2 class="card-title"><a href="anycast-and-bgp-routing/index.html">56. 什么是 BGP 多线中转？入口与落地分离的设计逻辑</a></h2><span class="badge badge-gray">协议与底层原理</span></div>
-          <p>为什么机场节点名称里常写着“深圳电信”、“上海移动”、“广港中转”？解析入口服务器（Entry）与落地服务器（Exit）解耦的作用。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="anycast-and-bgp-routing/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="协议与底层原理" data-filter-item="clash 客户端中 fake-ip 模式与 redir-host 模式的差异解析 协议与底层原理 在 openclash 或 clash 配置文件中看到的 enhanced-mode: fake-ip 和 redir-host 到底有什么区别？选哪一个更好？">
-          <div class="card-header"><h2 class="card-title"><a href="fake-ip-vs-redir-host/index.html">57. Clash 客户端中 Fake-IP 模式与 Redir-Host 模式的差异解析</a></h2><span class="badge badge-gray">协议与底层原理</span></div>
-          <p>在 OpenClash 或 Clash 配置文件中看到的 enhanced-mode: fake-ip 和 redir-host 到底有什么区别？选哪一个更好？</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="fake-ip-vs-redir-host/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="协议与底层原理" data-filter-item="系统代理（system proxy）和 tun 虚拟网卡模式该如何选择 协议与底层原理 clash verge rev 设置里“系统代理”和“tun 模式”两个开关到底开哪一个？对比两者耗电量、权限需求与软件覆盖范围。">
-          <div class="card-header"><h2 class="card-title"><a href="tun-mode-vs-system-proxy/index.html">58. 系统代理（System Proxy）和 TUN 虚拟网卡模式该如何选择</a></h2><span class="badge badge-gray">协议与底层原理</span></div>
-          <p>Clash Verge Rev 设置里“系统代理”和“TUN 模式”两个开关到底开哪一个？对比两者耗电量、权限需求与软件覆盖范围。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="tun-mode-vs-system-proxy/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="协议与底层原理" data-filter-item="代理里的 full cone nat 与 udp 转发对语音通话有什么影响 协议与底层原理 为什么有些节点网页秒开，但一进 discord 语音频道或 telegram 语音通话就一直连不上？解析 udp 转发支持与 nat 类型。">
-          <div class="card-header"><h2 class="card-title"><a href="udp-nat-type-explained/index.html">59. 代理里的 Full Cone NAT 与 UDP 转发对语音通话有什么影响</a></h2><span class="badge badge-gray">协议与底层原理</span></div>
-          <p>为什么有些节点网页秒开，但一进 Discord 语音频道或 Telegram 语音通话就一直连不上？解析 UDP 转发支持与 NAT 类型。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="udp-nat-type-explained/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="协议与底层原理" data-filter-item="什么是 tls 指纹（utls）？客户端模拟浏览器指纹有什么用 协议与底层原理 在 vless 或 trojan 高级参数里经常看到的 client-fingerprint: chrome 是什么意思？科普 tls 握手特征与伪装原理。">
-          <div class="card-header"><h2 class="card-title"><a href="tls-fingerprint-utls/index.html">60. 什么是 TLS 指纹（uTLS）？客户端模拟浏览器指纹有什么用</a></h2><span class="badge badge-gray">协议与底层原理</span></div>
-          <p>在 VLESS 或 Trojan 高级参数里经常看到的 client-fingerprint: chrome 是什么意思？科普 TLS 握手特征与伪装原理。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="tls-fingerprint-utls/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="协议与底层原理" data-filter-item="为什么有时打开 youtube 很慢？禁用浏览器 quic 试验排查方法 协议与底层原理 测速几百兆但 chrome 打开 youtube 首屏或快进加载却转半天？有时是因为浏览器默认启用了走 udp 的 http/3 quic 协议。">
-          <div class="card-header"><h2 class="card-title"><a href="quic-http3-blocking/index.html">61. 为什么有时打开 YouTube 很慢？禁用浏览器 QUIC 试验排查方法</a></h2><span class="badge badge-gray">协议与底层原理</span></div>
-          <p>测速几百兆但 Chrome 打开 YouTube 首屏或快进加载却转半天？有时是因为浏览器默认启用了走 UDP 的 HTTP/3 QUIC 协议。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="quic-http3-blocking/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="看懂“¥7/月起”的年付折算口径：单月付、季付与年付的真实门槛对比 价格与流量核算 买套餐时看到“¥7/月”或“¥8/月”，点进去结账却要付一年？教你看懂年付折算定价口径，避免首次下单预期偏差。">
-          <div class="card-header"><h2 class="card-title"><a href="annual-amortized-trap/index.html">62. 看懂“¥7/月起”的年付折算口径：单月付、季付与年付的真实门槛对比</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>买套餐时看到“¥7/月”或“¥8/月”，点进去结账却要付一年？教你看懂年付折算定价口径，避免首次下单预期偏差。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="annual-amortized-trap/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="不限时流量包（如飞v ¥29/200gb）如何最大化利用寿命？ 价格与流量核算 买了不过期、不清零的不限时流量包后，怎样用才不会几个月就莫名消耗光？配合分应用代理与规则分流能用上一整年。">
-          <div class="card-header"><h2 class="card-title"><a href="unlimited-time-traffic-guide/index.html">63. 不限时流量包（如飞V ¥29/200GB）如何最大化利用寿命？</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>买了不过期、不清零的不限时流量包后，怎样用才不会几个月就莫名消耗光？配合分应用代理与规则分流能用上一整年。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="unlimited-time-traffic-guide/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="我的机场流量为什么掉得特别快？后台偷跑流量的 6 大元凶 价格与流量核算 明明只刷了几分钟网页，面板后台却提示一天消耗了几十 gb？逐一排查导致机场流量暴走的常见元凶。">
-          <div class="card-header"><h2 class="card-title"><a href="traffic-consumption-audit/index.html">64. 我的机场流量为什么掉得特别快？后台偷跑流量的 6 大元凶</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>明明只刷了几分钟网页，面板后台却提示一天消耗了几十 GB？逐一排查导致机场流量暴走的常见元凶。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="traffic-consumption-audit/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="云盘同步（onedrive / google drive / icloud）走代理的流量消耗警示 价格与流量核算 很多办公族刚换了新电脑，开启代理后 onedrive 和 icloud 自动拉取几十 gb 历史文件，瞬间榨干整月机场套餐。">
-          <div class="card-header"><h2 class="card-title"><a href="icloud-onedrive-traffic/index.html">65. 云盘同步（OneDrive / Google Drive / iCloud）走代理的流量消耗警示</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>很多办公族刚换了新电脑，开启代理后 OneDrive 和 iCloud 自动拉取几十 GB 历史文件，瞬间榨干整月机场套餐。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="icloud-onedrive-traffic/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="steam / epic 游戏更新千万别走代理！clash 规则防误伤设置 价格与流量核算 挂着机场打开 steam 逛商店顺便点了更新，结果 60gb 游戏包把一个月套餐全扣光？教你确认 steam 下载域名走直连。">
-          <div class="card-header"><h2 class="card-title"><a href="steam-game-update-rules/index.html">66. Steam / Epic 游戏更新千万别走代理！Clash 规则防误伤设置</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>挂着机场打开 Steam 逛商店顺便点了更新，结果 60GB 游戏包把一个月套餐全扣光？教你确认 Steam 下载域名走直连。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="steam-game-update-rules/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="月费 10 元以内的机场有哪些？飞v、微风、飞猫云与萤火虫参数横评 价格与流量核算 十元以内起步的 4 款机场怎么选？详细对比飞v (¥4.9/月)、微风网络 (¥8/月)、飞猫云 (¥7年折) 与萤火虫 (¥8年折) 的真实单月门槛差异。">
-          <div class="card-header"><h2 class="card-title"><a href="low-budget-under-10/index.html">67. 月费 10 元以内的机场有哪些？飞V、微风、飞猫云与萤火虫参数横评</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>十元以内起步的 4 款机场怎么选？详细对比飞V (¥4.9/月)、微风网络 (¥8/月)、飞猫云 (¥7年折) 与萤火虫 (¥8年折) 的真实单月门槛差异。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="low-budget-under-10/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="20 元左右主流价位横评：无忧、暮光、跨界、灵动云与全球云怎么选 价格与流量核算 20 元月付是中文机场竞争最激烈的主力区间。对比无忧 (¥19)、暮光 (¥20)、跨界 (¥20)、灵动云 (¥20) 与全球云 (¥20) 的线路、协议与地区差异。">
-          <div class="card-header"><h2 class="card-title"><a href="mid-tier-20-yuan-compare/index.html">68. 20 元左右主流价位横评：无忧、暮光、跨界、灵动云与全球云怎么选</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>20 元月付是中文机场竞争最激烈的主力区间。对比无忧 (¥19)、暮光 (¥20)、跨界 (¥20)、灵动云 (¥20) 与全球云 (¥20) 的线路、协议与地区差异。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="mid-tier-20-yuan-compare/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="24–30 元纯专线与多设备梯队对比：隐形人、闪跃、灵猫、梯子云、浪网 价格与流量核算 预算提升到每月 24–30 元后能买到什么配置？对比隐形人、闪跃 flashleap、灵猫、梯子云 laddercloud 与浪网 wavenet。">
-          <div class="card-header"><h2 class="card-title"><a href="premium-24-to-30-compare/index.html">69. 24–30 元纯专线与多设备梯队对比：隐形人、闪跃、灵猫、梯子云、浪网</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>预算提升到每月 24–30 元后能买到什么配置？对比隐形人、闪跃 FlashLeap、灵猫、梯子云 LadderCloud 与浪网 WaveNet。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="premium-24-to-30-compare/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="每月需要 300gb–500gb 大流量看 4k 视频？进阶大流量套餐成本核算 价格与流量核算 重度 4k 追剧、大模型镜像下载或家庭共享每月动辄 300gb 以上流量，对比微风进阶版、飞猫云、隐形人、闪跃与梯子云的进阶档单价。">
-          <div class="card-header"><h2 class="card-title"><a href="300gb-plus-heavy-users/index.html">70. 每月需要 300GB–500GB 大流量看 4K 视频？进阶大流量套餐成本核算</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>重度 4K 追剧、大模型镜像下载或家庭共享每月动辄 300GB 以上流量，对比微风进阶版、飞猫云、隐形人、闪跃与梯子云的进阶档单价。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="300gb-plus-heavy-users/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="为什么不要用网上搜到的“永久免费 vpn / 免费公益节点”？隐私与安全隐患 价格与流量核算 服务器与跨境专线都需要真实硬件成本。解析“免费 vpn”与来路不明公开订阅池在流量窃听、广告注入与账户被盗上的现实风险。">
-          <div class="card-header"><h2 class="card-title"><a href="why-free-vpn-dangerous/index.html">71. 为什么不要用网上搜到的“永久免费 VPN / 免费公益节点”？隐私与安全隐患</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>服务器与跨境专线都需要真实硬件成本。解析“免费 VPN”与来路不明公开订阅池在流量窃听、广告注入与账户被盗上的现实风险。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="why-free-vpn-dangerous/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="300mbps、500mbps 与 1000mbps 端口速率在实际家庭宽带中的差异 价格与流量核算 家用宽带是 300m 还是 1000m？需要为了 1000mbps 端口多花一倍钱买进阶套餐吗？从日常应用带宽需求客观评估。">
-          <div class="card-header"><h2 class="card-title"><a href="bandwidth-cap-300-vs-1000/index.html">72. 300Mbps、500Mbps 与 1000Mbps 端口速率在实际家庭宽带中的差异</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>家用宽带是 300M 还是 1000M？需要为了 1000Mbps 端口多花一倍钱买进阶套餐吗？从日常应用带宽需求客观评估。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="bandwidth-cap-300-vs-1000/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="价格与流量核算" data-filter-item="下单前看一眼服务条款（tos）：不退款规则与滥用封号红线 价格与流量核算 大多数机场属于虚拟数字即时消费服务，购买前请务必确认退款政策以及严禁 bt/pt 下载、扫描爆破、传播订阅等封号红线。">
-          <div class="card-header"><h2 class="card-title"><a href="refund-and-tos-check/index.html">73. 下单前看一眼服务条款（TOS）：不退款规则与滥用封号红线</a></h2><span class="badge badge-gray">价格与流量核算</span></div>
-          <p>大多数机场属于虚拟数字即时消费服务，购买前请务必确认退款政策以及严禁 BT/PT 下载、扫描爆破、传播订阅等封号红线。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="refund-and-tos-check/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="安全与故障排查" data-filter-item="高仿机场官网钓鱼手法揭秘：如何核对官方入口防止交智商税 安全与故障排查 在搜索引擎搜某机场名字点进第一条广告，界面一模一样付了钱却给个假订阅？揭秘机场钓鱼站套路与真实官网核验方法。">
-          <div class="card-header"><h2 class="card-title"><a href="phishing-airport-domains/index.html">74. 高仿机场官网钓鱼手法揭秘：如何核对官方入口防止交智商税</a></h2><span class="badge badge-gray">安全与故障排查</span></div>
-          <p>在搜索引擎搜某机场名字点进第一条广告，界面一模一样付了钱却给个假订阅？揭秘机场钓鱼站套路与真实官网核验方法。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="phishing-airport-domains/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="安全与故障排查" data-filter-item="警惕被植入后门的“魔改破解版代理软件”！安全下载源核查清单 安全与故障排查 历史上曾多次爆发在非官方下载站假冒 clash 安装包里捆绑木马盗取浏览器密码与数字钱包的事件。学习核对正版开源客户端来源。">
-          <div class="card-header"><h2 class="card-title"><a href="malicious-clash-clients/index.html">75. 警惕被植入后门的“魔改破解版代理软件”！安全下载源核查清单</a></h2><span class="badge badge-gray">安全与故障排查</span></div>
-          <p>历史上曾多次爆发在非官方下载站假冒 Clash 安装包里捆绑木马盗取浏览器密码与数字钱包的事件。学习核对正版开源客户端来源。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="malicious-clash-clients/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="安全与故障排查" data-filter-item="注册机场与面板账号的密码隔离习惯与邮箱隐私保护建议 安全与故障排查 注册机场面板时应该用常用邮箱和常用密码吗？建立撞库防御习惯，保护自己的主力邮箱、github 与金融账户安全。">
-          <div class="card-header"><h2 class="card-title"><a href="password-hygiene-airports/index.html">76. 注册机场与面板账号的密码隔离习惯与邮箱隐私保护建议</a></h2><span class="badge badge-gray">安全与故障排查</span></div>
-          <p>注册机场面板时应该用常用邮箱和常用密码吗？建立撞库防御习惯，保护自己的主力邮箱、GitHub 与金融账户安全。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="password-hygiene-airports/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="安全与故障排查" data-filter-item="订阅链接千万不要发给别人或传到公开网盘！泄露后的应急重置方法 安全与故障排查 订阅 url 相当于你的节点通行证和流量钱包钥匙。了解如何避免泄露，以及一旦怀疑被他人使用后如何在官网面板立即重置订阅。">
-          <div class="card-header"><h2 class="card-title"><a href="subscription-url-leak/index.html">77. 订阅链接千万不要发给别人或传到公开网盘！泄露后的应急重置方法</a></h2><span class="badge badge-gray">安全与故障排查</span></div>
-          <p>订阅 URL 相当于你的节点通行证和流量钱包钥匙。了解如何避免泄露，以及一旦怀疑被他人使用后如何在官网面板立即重置订阅。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="subscription-url-leak/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="安全与故障排查" data-filter-item="客户端所有节点突然全部超时（timeout）的 7 步快速排查顺序 安全与故障排查 早上还能用，下午突然所有节点延迟测试全部显示 timeout？不要慌，按这 7 步顺序 2 分钟找出是本地断网、系统时间、流量用完还是订阅需要更新。">
-          <div class="card-header"><h2 class="card-title"><a href="all-nodes-timeout-fix/index.html">78. 客户端所有节点突然全部超时（Timeout）的 7 步快速排查顺序</a></h2><span class="badge badge-gray">安全与故障排查</span></div>
-          <p>早上还能用，下午突然所有节点延迟测试全部显示 Timeout？不要慌，按这 7 步顺序 2 分钟找出是本地断网、系统时间、流量用完还是订阅需要更新。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="all-nodes-timeout-fix/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="安全与故障排查" data-filter-item="clash / shadowrocket 更新订阅失败报错的常见原因与解决办法 安全与故障排查 在客户端点击更新订阅弹出 network error、403 forbidden 或解析失败？提供不走代理拉取、开启代理更新及复制新链接三大解法。">
-          <div class="card-header"><h2 class="card-title"><a href="subscription-update-failed/index.html">79. Clash / Shadowrocket 更新订阅失败报错的常见原因与解决办法</a></h2><span class="badge badge-gray">安全与故障排查</span></div>
-          <p>在客户端点击更新订阅弹出 Network Error、403 Forbidden 或解析失败？提供不走代理拉取、开启代理更新及复制新链接三大解法。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="subscription-update-failed/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="安全与故障排查" data-filter-item="电脑系统时间慢了 2 分钟导致 v2ray / trojan 全部连不上怎么办 安全与故障排查 很多人在安装 windows + linux 双系统或更换 cmos 电池后遇到梯子莫名其妙全挂，其实元凶只是系统时间快慢偏差超过了 90 秒。">
-          <div class="card-header"><h2 class="card-title"><a href="system-clock-skew-error/index.html">80. 电脑系统时间慢了 2 分钟导致 V2Ray / Trojan 全部连不上怎么办</a></h2><span class="badge badge-gray">安全与故障排查</span></div>
-          <p>很多人在安装 Windows + Linux 双系统或更换 CMOS 电池后遇到梯子莫名其妙全挂，其实元凶只是系统时间快慢偏差超过了 90 秒。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="system-clock-skew-error/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="安全与故障排查" data-filter-item="关闭代理客户端后浏览器打不开任何网页？系统代理残留修复步骤 安全与故障排查 电脑突然蓝屏或强行在任务管理器杀掉 clash/v2rayn 后，微信能发消息但 chrome/edge 提示无法连接代理服务器怎么恢复？">
-          <div class="card-header"><h2 class="card-title"><a href="kill-switch-network-fix/index.html">81. 关闭代理客户端后浏览器打不开任何网页？系统代理残留修复步骤</a></h2><span class="badge badge-gray">安全与故障排查</span></div>
-          <p>电脑突然蓝屏或强行在任务管理器杀掉 Clash/v2rayN 后，微信能发消息但 Chrome/Edge 提示无法连接代理服务器怎么恢复？</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="kill-switch-network-fix/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="安全与故障排查" data-filter-item="浏览器 webrtc 真实 ip 泄露检测与关闭方法科普 安全与故障排查 在挂着海外节点时，有些高敏感测试网站依然通过 webrtc 探测到了本地真实公网/内网 ip？了解 webrtc 机制与浏览器设置。">
-          <div class="card-header"><h2 class="card-title"><a href="browser-webrtc-leak/index.html">82. 浏览器 WebRTC 真实 IP 泄露检测与关闭方法科普</a></h2><span class="badge badge-gray">安全与故障排查</span></div>
-          <p>在挂着海外节点时，有些高敏感测试网站依然通过 WebRTC 探测到了本地真实公网/内网 IP？了解 WebRTC 机制与浏览器设置。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="browser-webrtc-leak/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="安全与故障排查" data-filter-item="机场突然失联或跑路前的常见信号及用户止损预案 安全与故障排查 提前识别异常信号，保护资金安全与业务连续性：大力度超低折多年充值、公告停更、工单长期无人回复及备胎应急方案。">
-          <div class="card-header"><h2 class="card-title"><a href="airport-exit-audit/index.html">83. 机场突然失联或跑路前的常见信号及用户止损预案</a></h2><span class="badge badge-gray">安全与故障排查</span></div>
-          <p>提前识别异常信号，保护资金安全与业务连续性：大力度超低折多年充值、公告停更、工单长期无人回复及备胎应急方案。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="airport-exit-audit/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="安全与故障排查" data-filter-item="在线支付购买机场套餐时的基本隐私与风控提示 安全与故障排查 使用第三方聚合支付购买月付套餐时偶尔遇到弹窗提示风险拦截怎么办？理性区分正常支付渠道风控与真假网站风险。">
-          <div class="card-header"><h2 class="card-title"><a href="wechat-alipay-payment-safety/index.html">84. 在线支付购买机场套餐时的基本隐私与风控提示</a></h2><span class="badge badge-gray">安全与故障排查</span></div>
-          <p>使用第三方聚合支付购买月付套餐时偶尔遇到弹窗提示风险拦截怎么办？理性区分正常支付渠道风控与真假网站风险。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="wechat-alipay-payment-safety/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="安全与故障排查" data-filter-item="跨境网络工具合法合规使用边界与科研/办公自律说明 安全与故障排查 明确技术学习、学术文献查阅、跨境开发文档访问与涉外正常业务的使用前提，提醒读者严守所在地法律法规。">
-          <div class="card-header"><h2 class="card-title"><a href="lawful-compliance-reminder/index.html">85. 跨境网络工具合法合规使用边界与科研/办公自律说明</a></h2><span class="badge badge-gray">安全与故障排查</span></div>
-          <p>明确技术学习、学术文献查阅、跨境开发文档访问与涉外正常业务的使用前提，提醒读者严守所在地法律法规。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="lawful-compliance-reminder/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="苹果用户纠结买 shadowrocket 还是 stash？两款主流 ios 客户端定位对比 客户端与场景精选 iphone / ipad 上 shadowrocket（小火箭 $2.99）和 stash（兼容 clash yaml）到底买哪一个？从价格、规则生态与新手门槛全面对比。">
-          <div class="card-header"><h2 class="card-title"><a href="ios-shadowrocket-vs-stash/index.html">86. 苹果用户纠结买 Shadowrocket 还是 Stash？两款主流 iOS 客户端定位对比</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>iPhone / iPad 上 Shadowrocket（小火箭 $2.99）和 Stash（兼容 Clash YAML）到底买哪一个？从价格、规则生态与新手门槛全面对比。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="ios-shadowrocket-vs-stash/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="桌面端开源客户端 clash verge rev 与 flclash 怎么选 客户端与场景精选 原版 clash for windows 停更后，电脑端最推荐的两个开源替代品 clash verge rev 与 flclash 在界面、tun 模式与规则编辑上的区别。">
-          <div class="card-header"><h2 class="card-title"><a href="clash-verge-vs-flclash/index.html">87. 桌面端开源客户端 Clash Verge Rev 与 FlClash 怎么选</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>原版 Clash for Windows 停更后，电脑端最推荐的两个开源替代品 Clash Verge Rev 与 FlClash 在界面、TUN 模式与规则编辑上的区别。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="clash-verge-vs-flclash/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="安卓手机用 v2rayng 还是 clash meta？轻量单节点与规则分流抉择 客户端与场景精选 android 安卓用户安装软件二选一：clash meta for android 策略组丰富，v2rayng 极度轻量且支持分应用代理，各适合什么人？">
-          <div class="card-header"><h2 class="card-title"><a href="v2rayng-vs-clashmeta/index.html">88. 安卓手机用 v2rayNG 还是 Clash Meta？轻量单节点与规则分流抉择</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>Android 安卓用户安装软件二选一：Clash Meta for Android 策略组丰富，v2rayNG 极度轻量且支持分应用代理，各适合什么人？</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="v2rayng-vs-clashmeta/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="家庭 5–8 台设备共用选哪家？对比隐形人、浪网 wavenet 与微风进阶版 客户端与场景精选 一个人就有手机、ipad、笔记本、台式机加公司电脑，或者夫妻两人共用需要 6–8 台同时在线？盘点设备上限最宽裕的方案。">
-          <div class="card-header"><h2 class="card-title"><a href="multi-device-family-plan/index.html">89. 家庭 5–8 台设备共用选哪家？对比隐形人、浪网 WaveNet 与微风进阶版</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>一个人就有手机、iPad、笔记本、台式机加公司电脑，或者夫妻两人共用需要 6–8 台同时在线？盘点设备上限最宽裕的方案。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="multi-device-family-plan/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="m 系列芯片 macbook 外出办公省电与睡眠唤醒不断流设置经验 客户端与场景精选 使用 apple silicon (m1/m2/m3/m4) macbook 合盖休眠再打开后代理断流、或者客户端耗电过快？实用优化设置分享。">
-          <div class="card-header"><h2 class="card-title"><a href="mac-m-series-proxy-tips/index.html">90. M 系列芯片 MacBook 外出办公省电与睡眠唤醒不断流设置经验</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>使用 Apple Silicon (M1/M2/M3/M4) MacBook 合盖休眠再打开后代理断流、或者客户端耗电过快？实用优化设置分享。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="mac-m-series-proxy-tips/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="ipad 搭配 apple pencil 看海外网课与查阅外文 pdf 的流量方案 客户端与场景精选 用 ipad 看 youtube 公开课（如 mit/stanford 公开课）和在浏览器查文献，选哪种流量档位和客户端配置最合适？">
-          <div class="card-header"><h2 class="card-title"><a href="ipad-pro-study-proxy/index.html">91. iPad 搭配 Apple Pencil 看海外网课与查阅外文 PDF 的流量方案</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>用 iPad 看 YouTube 公开课（如 MIT/Stanford 公开课）和在浏览器查文献，选哪种流量档位和客户端配置最合适？</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="ipad-pro-study-proxy/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="出国留学前与回国短期探亲期间的网络节点切换建议 客户端与场景精选 留学生假期回国探亲 1–2 个月需要临时访问学校邮箱和学术系统，或者准备出国前提前测试海外软件该如何选套餐？">
-          <div class="card-header"><h2 class="card-title"><a href="overseas-study-return-note/index.html">92. 出国留学前与回国短期探亲期间的网络节点切换建议</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>留学生假期回国探亲 1–2 个月需要临时访问学校邮箱和学术系统，或者准备出国前提前测试海外软件该如何选套餐？</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="overseas-study-return-note/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="学术与技术检索对比：何时需要切换海外搜索与开发者文档直连 客户端与场景精选 日常中文搜索用 bing 已很足够，但在检索 github issues、stackoverflow、官方英文 sdk 文档与前沿论文时该如何配合节点分流？">
-          <div class="card-header"><h2 class="card-title"><a href="bing-google-search-tips/index.html">93. 学术与技术检索对比：何时需要切换海外搜索与开发者文档直连</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>日常中文搜索用 Bing 已很足够，但在检索 GitHub Issues、StackOverflow、官方英文 SDK 文档与前沿论文时该如何配合节点分流？</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="bing-google-search-tips/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="2026 机场与梯子使用高频 20 问汇总（从购买到日常维护） 客户端与场景精选 整理新手购买前、配置中、日常使用及售后排查中最常问的高频问题速查表，一站直达对应解决方案。">
-          <div class="card-header"><h2 class="card-title"><a href="airport-faq-2026/index.html">94. 2026 机场与梯子使用高频 20 问汇总（从购买到日常维护）</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>整理新手购买前、配置中、日常使用及售后排查中最常问的高频问题速查表，一站直达对应解决方案。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="airport-faq-2026/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="机场云如何核验 14 家服务商数据？公开透明编辑流程说明 客户端与场景精选 介绍机场云 (jichangyun.cc) 从统一数据表提取、交叉核对套餐周期、标明未核实字段到拒绝虚构测速数字的编辑原则。">
-          <div class="card-header"><h2 class="card-title"><a href="how-we-verify-airport-data/index.html">95. 机场云如何核验 14 家服务商数据？公开透明编辑流程说明</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>介绍机场云 (jichangyun.cc) 从统一数据表提取、交叉核对套餐周期、标明未核实字段到拒绝虚构测速数字的编辑原则。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="how-we-verify-airport-data/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="单月付、季付与半年付折扣到底差多少？不同稳定性预期下的最优续费周期 客户端与场景精选 已经用完第一个月觉得不错，第二个月续费该继续月付还是改季付/半年付？分析折算收益与资金风险的平衡点。">
-          <div class="card-header"><h2 class="card-title"><a href="single-month-vs-quarterly/index.html">96. 单月付、季付与半年付折扣到底差多少？不同稳定性预期下的最优续费周期</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>已经用完第一个月觉得不错，第二个月续费该继续月付还是改季付/半年付？分析折算收益与资金风险的平衡点。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="single-month-vs-quarterly/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="clash verge / mihomo 内核被杀毒软件误报木马的原因与官方校验方法 客户端与场景精选 刚从 github 官方仓库下载的开源客户端被 windows defender 或 360 报毒拦截？解析安全软件误报原因及哈希值核验步骤。">
-          <div class="card-header"><h2 class="card-title"><a href="windows-defender-false-positive/index.html">97. Clash Verge / Mihomo 内核被杀毒软件误报木马的原因与官方校验方法</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>刚从 GitHub 官方仓库下载的开源客户端被 Windows Defender 或 360 报毒拦截？解析安全软件误报原因及哈希值核验步骤。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="windows-defender-false-positive/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="如何让微信、网易云音乐和国内银行 app 彻底绕过代理直连不卡顿 客户端与场景精选 开启手机代理后微信传图变慢、手机银行提示当前处于 vpn 环境拦截交易？使用分应用代理或规则分流彻底解决国内 app 干扰。">
-          <div class="card-header"><h2 class="card-title"><a href="split-tunneling-apps/index.html">98. 如何让微信、网易云音乐和国内银行 App 彻底绕过代理直连不卡顿</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>开启手机代理后微信传图变慢、手机银行提示当前处于 VPN 环境拦截交易？使用分应用代理或规则分流彻底解决国内 App 干扰。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="split-tunneling-apps/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="客户端 url-test 自动测速选节点好用吗？为什么有时手动固定节点更稳 客户端与场景精选 clash 策略组里常见的“自动选择（url-test）”和“手动选择（select）”怎么选？分析频繁切换出口 ip 对 ai、登录态与流媒体的副作用。">
-          <div class="card-header"><h2 class="card-title"><a href="node-auto-select-vs-manual/index.html">99. 客户端 url-test 自动测速选节点好用吗？为什么有时手动固定节点更稳</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>Clash 策略组里常见的“自动选择（url-test）”和“手动选择（select）”怎么选？分析频繁切换出口 IP 对 AI、登录态与流媒体的副作用。</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="node-auto-select-vs-manual/index.html">阅读全文</a></div>
-        </article>
-        <article class="card" data-cat="客户端与场景精选" data-filter-item="更换新机场时的平滑迁移清单：旧订阅清理、规则备份与流量核对 客户端与场景精选 打算从旧机场换到新服务商时，怎么在无缝过渡的同时避免两个配置冲突、规则丢失或新账号多设备同时冲突？">
-          <div class="card-header"><h2 class="card-title"><a href="airport-migration-checklist/index.html">100. 更换新机场时的平滑迁移清单：旧订阅清理、规则备份与流量核对</a></h2><span class="badge badge-gray">客户端与场景精选</span></div>
-          <p>打算从旧机场换到新服务商时，怎么在无缝过渡的同时避免两个配置冲突、规则丢失或新账号多设备同时冲突？</p>
-          <div class="card-footer"><a class="btn btn-outline btn-sm" href="airport-migration-checklist/index.html">阅读全文</a></div>
-        </article>
+      <div class="filter-pills" id="blog-cat-pills" role="tablist" aria-label="文章分类筛选">
+        <button type="button" class="pill-btn active" data-cat="">全部文章 (100)</button>
+        <button type="button" class="pill-btn" data-cat="选购与避坑">选购与避坑 (9)</button>
+        <button type="button" class="pill-btn" data-cat="地区与流媒体">地区与流媒体 (14)</button>
+        <button type="button" class="pill-btn" data-cat="价格与流量核算">价格与流量核算 (14)</button>
+        <button type="button" class="pill-btn" data-cat="运营商与网络环境">运营商与网络环境 (12)</button>
+        <button type="button" class="pill-btn" data-cat="AI 与远程办公">AI 与远程办公 (12)</button>
+        <button type="button" class="pill-btn" data-cat="协议与底层原理">协议与底层原理 (12)</button>
+        <button type="button" class="pill-btn" data-cat="安全与故障排查">安全与故障排查 (12)</button>
+        <button type="button" class="pill-btn" data-cat="客户端与场景精选">客户端与场景精选 (15)</button>
+      </div>
+      <div id="blog-list" class="directory-list">
+        <div class="directory-row" data-cat="选购与避坑" data-filter-item="新手如何挑选靠谱机场与梯子：五大客观核查维度 选购与避坑 建立购前五项核查表：参数透明度、计费周期、线路结构、客户端兼容及备用方案。">
+          <div class="directory-main">
+            <a class="directory-title" href="how-to-choose-airport/index.html">1. 新手如何挑选靠谱机场与梯子：五大客观核查维度</a>
+            <p class="directory-desc">建立购前五项核查表：参数透明度、计费周期、线路结构、客户端兼容及备用方案。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">选购与避坑</span>
+            <a class="btn btn-outline btn-sm" href="how-to-choose-airport/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="机场节点与 vpn 节点怎么选：地区差异与 ai 兼容解析 地区与流媒体 港/日/新/台/美节点延迟与风控特性对比，解答为什么用 chatgpt/claude 要切换节点地区。">
+          <div class="directory-main">
+            <a class="directory-title" href="ai-node-selection/index.html">2. 机场节点与 VPN 节点怎么选：地区差异与 AI 兼容解析</a>
+            <p class="directory-desc">港/日/新/台/美节点延迟与风控特性对比，解答为什么用 ChatGPT/Claude 要切换节点地区。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="ai-node-selection/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="如何计算性价比机场的真实每 gb 流量成本 价格与流量核算 手把手带入公式计算倍率折损、月度清零浪费与年付折算规则，看穿虚高流量包装。">
+          <div class="directory-main">
+            <a class="directory-title" href="calculate-traffic-cost/index.html">3. 如何计算性价比机场的真实每 GB 流量成本</a>
+            <p class="directory-desc">手把手带入公式计算倍率折损、月度清零浪费与年付折算规则，看穿虚高流量包装。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="calculate-traffic-cost/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="月付套餐与按量计费不限时套餐如何选择？ 价格与流量核算 以每月 30gb 消耗作为临界点，分析两种计费模式的经济性与稳定性差异。">
+          <div class="directory-main">
+            <a class="directory-title" href="monthly-vs-payg/index.html">4. 月付套餐与按量计费不限时套餐如何选择？</a>
+            <p class="directory-desc">以每月 30GB 消耗作为临界点，分析两种计费模式的经济性与稳定性差异。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="monthly-vs-payg/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="选购与避坑" data-filter-item="购买前必查：降低机场跑路与钓鱼网站风险的实用清单 选购与避坑 识别高仿域名钓鱼站、虚假“永久无限流量”跑路盘及保护个人常用密码的方法。">
+          <div class="directory-main">
+            <a class="directory-title" href="avoid-scam-airports/index.html">5. 购买前必查：降低机场跑路与钓鱼网站风险的实用清单</a>
+            <p class="directory-desc">识别高仿域名钓鱼站、虚假“永久无限流量”跑路盘及保护个人常用密码的方法。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">选购与避坑</span>
+            <a class="btn btn-outline btn-sm" href="avoid-scam-airports/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="选购与避坑" data-filter-item="学生党百元以内年度梯子预算分配与机场选购思路 选购与避坑 高校学生查外文文献、用 github 与 ai 工具该如何控制梯子预算？拆解按月灵活购买、微风/飞v/飞猫云低门槛组合与避坑建议。">
+          <div class="directory-main">
+            <a class="directory-title" href="student-airport-guide/index.html">6. 学生党百元以内年度梯子预算分配与机场选购思路</a>
+            <p class="directory-desc">高校学生查外文文献、用 GitHub 与 AI 工具该如何控制梯子预算？拆解按月灵活购买、微风/飞V/飞猫云低门槛组合与避坑建议。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">选购与避坑</span>
+            <a class="btn btn-outline btn-sm" href="student-airport-guide/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="选购与避坑" data-filter-item="为什么重度用户需要“主力专线 + 不限时备用”双机场组合 选购与避坑 没有任何单家机场能保证全年 365 天零波动。解析如何用一家纯专线月付主力搭配一份不限时按量包，以最低成本换取高可用冗余。">
+          <div class="directory-main">
+            <a class="directory-title" href="backup-airport-strategy/index.html">7. 为什么重度用户需要“主力专线 + 不限时备用”双机场组合</a>
+            <p class="directory-desc">没有任何单家机场能保证全年 365 天零波动。解析如何用一家纯专线月付主力搭配一份不限时按量包，以最低成本换取高可用冗余。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">选购与避坑</span>
+            <a class="btn btn-outline btn-sm" href="backup-airport-strategy/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="选购与避坑" data-filter-item="为什么不建议新手第一次购买直接选年付？月付试错的 4 个观察指标 选购与避坑 很多年付套餐折算下来看起来很便宜，但新手首单直接买年付风险极高。本文总结首个单月试用期必查的四项真实指标。">
+          <div class="directory-main">
+            <a class="directory-title" href="trial-before-annual/index.html">8. 为什么不建议新手第一次购买直接选年付？月付试错的 4 个观察指标</a>
+            <p class="directory-desc">很多年付套餐折算下来看起来很便宜，但新手首单直接买年付风险极高。本文总结首个单月试用期必查的四项真实指标。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">选购与避坑</span>
+            <a class="btn btn-outline btn-sm" href="trial-before-annual/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="选购与避坑" data-filter-item="机场“3–8 台设备限制”如何计算？手机电脑路由器同时在线会超吗 选购与避坑 买套餐时看到限制 3 台、4–6 台或 5–8 台设备是什么意思？解析 ip 并发检测原理、多台手机电脑共用规则以及路由器挂代理的计数方式。">
+          <div class="directory-main">
+            <a class="directory-title" href="device-limit-explained/index.html">9. 机场“3–8 台设备限制”如何计算？手机电脑路由器同时在线会超吗</a>
+            <p class="directory-desc">买套餐时看到限制 3 台、4–6 台或 5–8 台设备是什么意思？解析 IP 并发检测原理、多台手机电脑共用规则以及路由器挂代理的计数方式。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">选购与避坑</span>
+            <a class="btn btn-outline btn-sm" href="device-limit-explained/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="选购与避坑" data-filter-item="套餐标注的 300mbps / 1000mbps 端口带宽是什么意思？能跑满吗 选购与避坑 看懂机场套餐表里的端口带宽上限（300m/500m/1000m），它与家庭宽带、单线程下载速度及晚高峰实际速率有什么关系？">
+          <div class="directory-main">
+            <a class="directory-title" href="port-speed-vs-real-speed/index.html">10. 套餐标注的 300Mbps / 1000Mbps 端口带宽是什么意思？能跑满吗</a>
+            <p class="directory-desc">看懂机场套餐表里的端口带宽上限（300M/500M/1000M），它与家庭宽带、单线程下载速度及晚高峰实际速率有什么关系？</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">选购与避坑</span>
+            <a class="btn btn-outline btn-sm" href="port-speed-vs-real-speed/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="选购与避坑" data-filter-item="购买机场如何使用优惠码？续费折扣与首单优惠的区别说明 选购与避坑 汇总站内已收录品牌可用优惠码（weifeng90、flycat888、yxr888、shanyue、wuyou666、firefly、tt88），讲解下单验证位置与续费规则。">
+          <div class="directory-main">
+            <a class="directory-title" href="coupon-code-usage/index.html">11. 购买机场如何使用优惠码？续费折扣与首单优惠的区别说明</a>
+            <p class="directory-desc">汇总站内已收录品牌可用优惠码（weifeng90、flycat888、yxr888、shanyue、wuyou666、firefly、tt88），讲解下单验证位置与续费规则。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">选购与避坑</span>
+            <a class="btn btn-outline btn-sm" href="coupon-code-usage/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="选购与避坑" data-filter-item="朋友合租机场账号靠谱吗？ip 并发限制与账号风控边界分析 选购与避坑 和室友或同事拼单共用一个机场账号划算吗？分析设备并发上限、订阅泄露风险、个人隐私记录与更安全的替代方案。">
+          <div class="directory-main">
+            <a class="directory-title" href="multi-person-sharing-risk/index.html">12. 朋友合租机场账号靠谱吗？IP 并发限制与账号风控边界分析</a>
+            <p class="directory-desc">和室友或同事拼单共用一个机场账号划算吗？分析设备并发上限、订阅泄露风险、个人隐私记录与更安全的替代方案。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">选购与避坑</span>
+            <a class="btn btn-outline btn-sm" href="multi-person-sharing-risk/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="运营商与网络环境" data-filter-item="中国电信宽带选什么机场节点？163 骨干网痛点与专线选择建议 运营商与网络环境 电信家庭宽带晚上 8 点后出国丢包卡顿怎么办？解析 163 骨干网国际出口拥堵原因，以及为什么电信用户更需要 iepl/iplc 专线或优化中转机场。">
+          <div class="directory-main">
+            <a class="directory-title" href="telecom-broadband-routing/index.html">13. 中国电信宽带选什么机场节点？163 骨干网痛点与专线选择建议</a>
+            <p class="directory-desc">电信家庭宽带晚上 8 点后出国丢包卡顿怎么办？解析 163 骨干网国际出口拥堵原因，以及为什么电信用户更需要 IEPL/IPLC 专线或优化中转机场。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">运营商与网络环境</span>
+            <a class="btn btn-outline btn-sm" href="telecom-broadband-routing/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="运营商与网络环境" data-filter-item="中国联通宽带跨境网络特点与适合的机场线路架构分析 运营商与网络环境 北方联通或南方联通宽带使用机场体验如何？分析联通国际出口负载特点、与中转/专线机场的搭配建议及常见协议选择。">
+          <div class="directory-main">
+            <a class="directory-title" href="unicom-broadband-routing/index.html">14. 中国联通宽带跨境网络特点与适合的机场线路架构分析</a>
+            <p class="directory-desc">北方联通或南方联通宽带使用机场体验如何？分析联通国际出口负载特点、与中转/专线机场的搭配建议及常见协议选择。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">运营商与网络环境</span>
+            <a class="btn btn-outline btn-sm" href="unicom-broadband-routing/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="运营商与网络环境" data-filter-item="中国移动宽带与 5g 流量使用机场节点常见绕路与优化方案 运营商与网络环境 移动宽带连有些机场速度很快但有些却完全连不上？解析移动墙中墙、cmi 出口特点、udp 限速现象与协议切换技巧。">
+          <div class="directory-main">
+            <a class="directory-title" href="mobile-broadband-routing/index.html">15. 中国移动宽带与 5G 流量使用机场节点常见绕路与优化方案</a>
+            <p class="directory-desc">移动宽带连有些机场速度很快但有些却完全连不上？解析移动墙中墙、CMI 出口特点、UDP 限速现象与协议切换技巧。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">运营商与网络环境</span>
+            <a class="btn btn-outline btn-sm" href="mobile-broadband-routing/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="运营商与网络环境" data-filter-item="大学校园网认证环境使用梯子与防止多设备误判指南 运营商与网络环境 在高校宿舍校园网（web 认证、教育网 cernet 或运营商融合网）下使用机场经常断网、认证页弹不出来或提示设备超限怎么办？">
+          <div class="directory-main">
+            <a class="directory-title" href="campus-network-proxy/index.html">16. 大学校园网认证环境使用梯子与防止多设备误判指南</a>
+            <p class="directory-desc">在高校宿舍校园网（Web 认证、教育网 CERNET 或运营商融合网）下使用机场经常断网、认证页弹不出来或提示设备超限怎么办？</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">运营商与网络环境</span>
+            <a class="btn btn-outline btn-sm" href="campus-network-proxy/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="运营商与网络环境" data-filter-item="晚高峰 20:00–23:00 机场卡顿原因拆解与排查步骤 运营商与网络环境 白天看视频飞快、一到晚上八九点就转圈？从本地光猫 wi-fi 干扰、国内入口过载、跨境专线与落地机负载四层逐一排查。">
+          <div class="directory-main">
+            <a class="directory-title" href="broadband-evening-congestion/index.html">17. 晚高峰 20:00–23:00 机场卡顿原因拆解与排查步骤</a>
+            <p class="directory-desc">白天看视频飞快、一到晚上八九点就转圈？从本地光猫 Wi-Fi 干扰、国内入口过载、跨境专线与落地机负载四层逐一排查。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">运营商与网络环境</span>
+            <a class="btn btn-outline btn-sm" href="broadband-evening-congestion/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="运营商与网络环境" data-filter-item="开启宽带 ipv6 对代理分流、速度与网站风控有什么影响 运营商与网络环境 家里光猫和路由器开启了 ipv6 后，访问 chatgpt 或部分网站反而变慢或提示地区错误？解析客户端 ipv6 开关与分流逻辑。">
+          <div class="directory-main">
+            <a class="directory-title" href="ipv6-and-proxy/index.html">18. 开启宽带 IPv6 对代理分流、速度与网站风控有什么影响</a>
+            <p class="directory-desc">家里光猫和路由器开启了 IPv6 后，访问 ChatGPT 或部分网站反而变慢或提示地区错误？解析客户端 IPv6 开关与分流逻辑。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">运营商与网络环境</span>
+            <a class="btn btn-outline btn-sm" href="ipv6-and-proxy/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="运营商与网络环境" data-filter-item="家里 wi-fi 很快但手机 5g 连机场慢？运营商跨网 qos 差异解释 运营商与网络环境 家里电信宽带和手机移动/联通 5g 用同一个机场订阅，体验却截然不同？分析跨网入口匹配与多入口切换技巧。">
+          <div class="directory-main">
+            <a class="directory-title" href="wifi-vs-5g-proxy/index.html">19. 家里 Wi-Fi 很快但手机 5G 连机场慢？运营商跨网 QoS 差异解释</a>
+            <p class="directory-desc">家里电信宽带和手机移动/联通 5G 用同一个机场订阅，体验却截然不同？分析跨网入口匹配与多入口切换技巧。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">运营商与网络环境</span>
+            <a class="btn btn-outline btn-sm" href="wifi-vs-5g-proxy/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="运营商与网络环境" data-filter-item="路由器全局科学上网与手机电脑各自运行客户端的优缺点对比 运营商与网络环境 应该折腾 openwrt 软路由（openclash/passwall），还是在手机和电脑各自装 clash verge / shadowrocket？从成本、维护、外出场景对比。">
+          <div class="directory-main">
+            <a class="directory-title" href="router-vs-device-proxy/index.html">20. 路由器全局科学上网与手机电脑各自运行客户端的优缺点对比</a>
+            <p class="directory-desc">应该折腾 OpenWrt 软路由（OpenClash/PassWall），还是在手机和电脑各自装 Clash Verge / Shadowrocket？从成本、维护、外出场景对比。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">运营商与网络环境</span>
+            <a class="btn btn-outline btn-sm" href="router-vs-device-proxy/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="运营商与网络环境" data-filter-item="公司内网防火墙限制代理端口怎么办？trojan/vless 443 端口优势 运营商与网络环境 家里能正常连上的机场节点，在办公室或酒店 wi-fi 却连不上？解析企业防火墙端口封锁特点及 tls 443 伪装协议的重要性。">
+          <div class="directory-main">
+            <a class="directory-title" href="company-wifi-proxy-limits/index.html">21. 公司内网防火墙限制代理端口怎么办？Trojan/VLESS 443 端口优势</a>
+            <p class="directory-desc">家里能正常连上的机场节点，在办公室或酒店 Wi-Fi 却连不上？解析企业防火墙端口封锁特点及 TLS 443 伪装协议的重要性。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">运营商与网络环境</span>
+            <a class="btn btn-outline btn-sm" href="company-wifi-proxy-limits/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="运营商与网络环境" data-filter-item="教育网（cernet）环境下如何选择合适的传输协议与节点地区 运营商与网络环境 高校教育网环境下直连出口费用高、运营商融合复杂，学生与科研人员如何挑选稳定、流量足够且适配校园网的节点策略？">
+          <div class="directory-main">
+            <a class="directory-title" href="cernet-ipv6-tips/index.html">22. 教育网（CERNET）环境下如何选择合适的传输协议与节点地区</a>
+            <p class="directory-desc">高校教育网环境下直连出口费用高、运营商融合复杂，学生与科研人员如何挑选稳定、流量足够且适配校园网的节点策略？</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">运营商与网络环境</span>
+            <a class="btn btn-outline btn-sm" href="cernet-ipv6-tips/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="运营商与网络环境" data-filter-item="本地光猫桥接与路由器 mtu 设置对跨境连接稳定性的细微影响 运营商与网络环境 排除机场本身故障外，家庭光猫性能不足、老旧光猫拨号或 pppoe mtu 过大导致的网页半加载问题简析。">
+          <div class="directory-main">
+            <a class="directory-title" href="mtu-and-packet-loss/index.html">23. 本地光猫桥接与路由器 MTU 设置对跨境连接稳定性的细微影响</a>
+            <p class="directory-desc">排除机场本身故障外，家庭光猫性能不足、老旧光猫拨号或 PPPoE MTU 过大导致的网页半加载问题简析。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">运营商与网络环境</span>
+            <a class="btn btn-outline btn-sm" href="mtu-and-packet-loss/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="运营商与网络环境" data-filter-item="如何识别本地宽带 dns 污染与客户端 fake-ip 模式的作用 运营商与网络环境 为什么有时候打开某些境外域名明明连了梯子却显示“无法建立安全连接”？科普本地 dns 污染现象与客户端 fake-ip 防护机制。">
+          <div class="directory-main">
+            <a class="directory-title" href="dns-hijacking-check/index.html">24. 如何识别本地宽带 DNS 污染与客户端 Fake-IP 模式的作用</a>
+            <p class="directory-desc">为什么有时候打开某些境外域名明明连了梯子却显示“无法建立安全连接”？科普本地 DNS 污染现象与客户端 Fake-IP 防护机制。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">运营商与网络环境</span>
+            <a class="btn btn-outline btn-sm" href="dns-hijacking-check/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="香港机场节点全解析：为什么看网页最快，却常不适合 ai 工具 地区与流媒体 香港节点物理距离最近、延迟最低，但在使用 chatgpt、claude 或部分欧美应用时常遇地区限制。本文解析香港节点的最佳用途与规避方式。">
+          <div class="directory-main">
+            <a class="directory-title" href="hongkong-nodes-guide/index.html">25. 香港机场节点全解析：为什么看网页最快，却常不适合 AI 工具</a>
+            <p class="directory-desc">香港节点物理距离最近、延迟最低，但在使用 ChatGPT、Claude 或部分欧美应用时常遇地区限制。本文解析香港节点的最佳用途与规避方式。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="hongkong-nodes-guide/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="日本节点适合哪些用途？延迟表现、二次元站点与 ai 兼容性 地区与流媒体 日本节点在亚太地区仅次于香港，同时支持 chatgpt/claude 解锁、日区 netflix/abematv 与 pixiv/dmm 等站点，是极佳的通用全能节点。">
+          <div class="directory-main">
+            <a class="directory-title" href="japan-nodes-guide/index.html">26. 日本节点适合哪些用途？延迟表现、二次元站点与 AI 兼容性</a>
+            <p class="directory-desc">日本节点在亚太地区仅次于香港，同时支持 ChatGPT/Claude 解锁、日区 Netflix/AbemaTV 与 Pixiv/DMM 等站点，是极佳的通用全能节点。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="japan-nodes-guide/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="新加坡节点优势分析：亚太平衡延迟与 chatgpt/claude 高可用主力 地区与流媒体 为什么很多技术博主推荐把新加坡节点设为 ai 与办公首选？对比新加坡节点在华南/全国延迟、东南亚电商与 ai 支持上的综合表现。">
+          <div class="directory-main">
+            <a class="directory-title" href="singapore-nodes-guide/index.html">27. 新加坡节点优势分析：亚太平衡延迟与 ChatGPT/Claude 高可用主力</a>
+            <p class="directory-desc">为什么很多技术博主推荐把新加坡节点设为 AI 与办公首选？对比新加坡节点在华南/全国延迟、东南亚电商与 AI 支持上的综合表现。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="singapore-nodes-guide/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="台湾节点特色用途：繁体中文资源、巴哈姆特与本地流媒体 地区与流媒体 中国台湾节点延迟接近香港，同时又能观看巴哈姆特动画疯、台区 netflix 及部分 ai 工具，是优质的亚太备份与特定内容节点。">
+          <div class="directory-main">
+            <a class="directory-title" href="taiwan-nodes-guide/index.html">28. 台湾节点特色用途：繁体中文资源、巴哈姆特与本地流媒体</a>
+            <p class="directory-desc">中国台湾节点延迟接近香港，同时又能观看巴哈姆特动画疯、台区 Netflix 及部分 AI 工具，是优质的亚太备份与特定内容节点。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="taiwan-nodes-guide/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="美国节点选美西还是美东？chatgpt、科研接口与美区流媒体对比 地区与流媒体 同样是美国机场节点，洛杉矶/圣何塞（美西）和纽约/弗吉尼亚（美东）延迟差多少？哪种更适合 openai api、美区 netflix 与大模型测试？">
+          <div class="directory-main">
+            <a class="directory-title" href="usa-nodes-guide/index.html">29. 美国节点选美西还是美东？ChatGPT、科研接口与美区流媒体对比</a>
+            <p class="directory-desc">同样是美国机场节点，洛杉矶/圣何塞（美西）和纽约/弗吉尼亚（美东）延迟差多少？哪种更适合 OpenAI API、美区 Netflix 与大模型测试？</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="usa-nodes-guide/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="英国与德国欧洲节点有什么用？覆盖英德的品牌对比 地区与流媒体 欧洲外贸、bbc iplayer、英区流媒体或德国学术数据需要用到英德节点。盘点 14 家机场中明确提供英国或德国节点的品牌。">
+          <div class="directory-main">
+            <a class="directory-title" href="uk-germany-nodes-guide/index.html">30. 英国与德国欧洲节点有什么用？覆盖英德的品牌对比</a>
+            <p class="directory-desc">欧洲外贸、BBC iPlayer、英区流媒体或德国学术数据需要用到英德节点。盘点 14 家机场中明确提供英国或德国节点的品牌。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="uk-germany-nodes-guide/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="韩国节点适合哪些需求？低延迟亚太补充与韩区服务说明 地区与流媒体 北方联通/电信用户访问韩国首尔节点延迟往往极低，同时韩区具备独特的流媒体与游戏/软件生态。盘点支持韩国节点的品牌。">
+          <div class="directory-main">
+            <a class="directory-title" href="korea-nodes-guide/index.html">31. 韩国节点适合哪些需求？低延迟亚太补充与韩区服务说明</a>
+            <p class="directory-desc">北方联通/电信用户访问韩国首尔节点延迟往往极低，同时韩区具备独特的流媒体与游戏/软件生态。盘点支持韩国节点的品牌。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="korea-nodes-guide/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="解锁 netflix 4k 与避免只看自制剧的节点筛选经验 地区与流媒体 为什么连了机场能打开 netflix 却搜不到非自制版权剧？解析 netflix 自制剧 vs 全解锁、地区库差异以及 4k 观影所需的流量与端口条件。">
+          <div class="directory-main">
+            <a class="directory-title" href="netflix-4k-node-guide/index.html">32. 解锁 Netflix 4K 与避免只看自制剧的节点筛选经验</a>
+            <p class="directory-desc">为什么连了机场能打开 Netflix 却搜不到非自制版权剧？解析 Netflix 自制剧 vs 全解锁、地区库差异以及 4K 观影所需的流量与端口条件。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="netflix-4k-node-guide/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="disney+ 与 hbo max 地区版权库差异及机场节点配合要点 地区与流媒体 disney+ 港台新日区域均有上线且中文字幕丰富，而 hbo max 对节点地区要求更严格。本文对比两者对机场节点的地区需求。">
+          <div class="directory-main">
+            <a class="directory-title" href="disney-plus-hbo-guide/index.html">33. Disney+ 与 HBO Max 地区版权库差异及机场节点配合要点</a>
+            <p class="directory-desc">Disney+ 港台新日区域均有上线且中文字幕丰富，而 HBO Max 对节点地区要求更严格。本文对比两者对机场节点的地区需求。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="disney-plus-hbo-guide/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="tiktok 运营与刷视频为何对节点地区与 ip 纯净度要求极高 地区与流媒体 为什么普通机场节点能看 youtube 却打开 tiktok 黑屏或零播放？分析 tiktok 拔卡/定位检测机制以及普通机场与独享住宅 ip 的边界。">
+          <div class="directory-main">
+            <a class="directory-title" href="tiktok-region-nodes/index.html">34. TikTok 运营与刷视频为何对节点地区与 IP 纯净度要求极高</a>
+            <p class="directory-desc">为什么普通机场节点能看 YouTube 却打开 TikTok 黑屏或零播放？分析 TikTok 拔卡/定位检测机制以及普通机场与独享住宅 IP 的边界。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="tiktok-region-nodes/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="每天看 1 小时 youtube 1080p/4k 一个月需要多少 gb 机场流量 地区与流媒体 买 60gb、100gb、200gb 还是 350gb 套餐才不会月底断粮？用真实视频码率公式帮你精确估算每月的机场流量预算。">
+          <div class="directory-main">
+            <a class="directory-title" href="youtube-4k-traffic-plan/index.html">35. 每天看 1 小时 YouTube 1080p/4K 一个月需要多少 GB 机场流量</a>
+            <p class="directory-desc">买 60GB、100GB、200GB 还是 350GB 套餐才不会月底断粮？用真实视频码率公式帮你精确估算每月的机场流量预算。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="youtube-4k-traffic-plan/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="海外音乐流媒体（spotify / youtube music）跨区登录与低耗流设置 地区与流媒体 使用 spotify 免费版每 14 天海外 ip 校验提示地区不符怎么办？掌握音乐软件分流策略与节省机场流量的小技巧。">
+          <div class="directory-main">
+            <a class="directory-title" href="spotify-apple-music-proxy/index.html">36. 海外音乐流媒体（Spotify / YouTube Music）跨区登录与低耗流设置</a>
+            <p class="directory-desc">使用 Spotify 免费版每 14 天海外 IP 校验提示地区不符怎么办？掌握音乐软件分流策略与节省机场流量的小技巧。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="spotify-apple-music-proxy/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="地区与流媒体" data-filter-item="机场节点能用来玩外服联机游戏吗？与专业网游加速器的本质区别 地区与流媒体 能用 clash/机场代替 uu 或雷神加速器玩 apex、pubg、valorant 吗？从路由优化、udp full cone nat 与节点并发稳定性客观对比。">
+          <div class="directory-main">
+            <a class="directory-title" href="gaming-latency-and-udp/index.html">37. 机场节点能用来玩外服联机游戏吗？与专业网游加速器的本质区别</a>
+            <p class="directory-desc">能用 Clash/机场代替 UU 或雷神加速器玩 Apex、PUBG、Valorant 吗？从路由优化、UDP Full Cone NAT 与节点并发稳定性客观对比。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">地区与流媒体</span>
+            <a class="btn btn-outline btn-sm" href="gaming-latency-and-udp/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="AI 与远程办公" data-filter-item="chatgpt plus 稳定使用攻略：防降智、防 cloudflare 盾与节点固定 ai 与远程办公 开了 chatgpt plus 却频繁遇到“verify you are human”、回答变笨（降智）或被迫切回旧模型？实用节点固定与双 isp 落地选择技巧。">
+          <div class="directory-main">
+            <a class="directory-title" href="chatgpt-plus-node-tips/index.html">38. ChatGPT Plus 稳定使用攻略：防降智、防 Cloudflare 盾与节点固定</a>
+            <p class="directory-desc">开了 ChatGPT Plus 却频繁遇到“Verify you are human”、回答变笨（降智）或被迫切回旧模型？实用节点固定与双 ISP 落地选择技巧。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">AI 与远程办公</span>
+            <a class="btn btn-outline btn-sm" href="chatgpt-plus-node-tips/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="AI 与远程办公" data-filter-item="anthropic claude 账号防封禁与节点 ip 纯净度注意事项 ai 与远程办公 claude 对代理 ip 的地区合规与风控比 chatgpt 更敏感。本文梳理使用 claude 3.5/4 时应避开的地区、浏览器习惯与机场选择思路。">
+          <div class="directory-main">
+            <a class="directory-title" href="claude-account-safety/index.html">39. Anthropic Claude 账号防封禁与节点 IP 纯净度注意事项</a>
+            <p class="directory-desc">Claude 对代理 IP 的地区合规与风控比 ChatGPT 更敏感。本文梳理使用 Claude 3.5/4 时应避开的地区、浏览器习惯与机场选择思路。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">AI 与远程办公</span>
+            <a class="btn btn-outline btn-sm" href="claude-account-safety/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="AI 与远程办公" data-filter-item="google gemini 与 ai studio 地区支持清单及节点切换建议 ai 与远程办公 打开 gemini 或 google ai studio 提示“您所在的国家/地区暂不支持”？检查节点归属地与 google 账号关联地区设置。">
+          <div class="directory-main">
+            <a class="directory-title" href="gemini-api-region-guide/index.html">40. Google Gemini 与 AI Studio 地区支持清单及节点切换建议</a>
+            <p class="directory-desc">打开 Gemini 或 Google AI Studio 提示“您所在的国家/地区暂不支持”？检查节点归属地与 Google 账号关联地区设置。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">AI 与远程办公</span>
+            <a class="btn btn-outline btn-sm" href="gemini-api-region-guide/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="AI 与远程办公" data-filter-item="midjourney 与 discord 生图环境下的代理分流与图片加载优化 ai 与远程办公 用 midjourney 网页版或 discord 生成高清大图时图片加载缓慢、预览转圈？解析 discord cdn 域名分流与带宽需求。">
+          <div class="directory-main">
+            <a class="directory-title" href="midjourney-discord-proxy/index.html">41. Midjourney 与 Discord 生图环境下的代理分流与图片加载优化</a>
+            <p class="directory-desc">用 Midjourney 网页版或 Discord 生成高清大图时图片加载缓慢、预览转圈？解析 Discord CDN 域名分流与带宽需求。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">AI 与远程办公</span>
+            <a class="btn btn-outline btn-sm" href="midjourney-discord-proxy/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="AI 与远程办公" data-filter-item="cursor、github copilot 与 ide 代码补全加速代理配置思路 ai 与远程办公 写代码时 cursor 补全慢、copilot 报错连接超时或扩展市场加载失败？配置编辑器内建 proxy 与系统 tun 模式经验。">
+          <div class="directory-main">
+            <a class="directory-title" href="cursor-copilot-proxy/index.html">42. Cursor、GitHub Copilot 与 IDE 代码补全加速代理配置思路</a>
+            <p class="directory-desc">写代码时 Cursor 补全慢、Copilot 报错连接超时或扩展市场加载失败？配置编辑器内建 Proxy 与系统 TUN 模式经验。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">AI 与远程办公</span>
+            <a class="btn btn-outline btn-sm" href="cursor-copilot-proxy/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="AI 与远程办公" data-filter-item="perplexity ai 学术检索适用节点与高速响应设置 ai 与远程办公 使用 perplexity ai 实时联网检索英文资料时，如何选择延迟低、不易被 cloudflare 拦截的节点地区。">
+          <div class="directory-main">
+            <a class="directory-title" href="perplexity-search-nodes/index.html">43. Perplexity AI 学术检索适用节点与高速响应设置</a>
+            <p class="directory-desc">使用 Perplexity AI 实时联网检索英文资料时，如何选择延迟低、不易被 Cloudflare 拦截的节点地区。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">AI 与远程办公</span>
+            <a class="btn btn-outline btn-sm" href="perplexity-search-nodes/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="AI 与远程办公" data-filter-item="开发者调用 openai / anthropic api 时如何避免本地请求超时 ai 与远程办公 在 python / node.js 本地调试脚本调用海外大模型 api 总是报 connecttimeout？解析环境变量代理、undici/httpx 适配与地区要求。">
+          <div class="directory-main">
+            <a class="directory-title" href="openai-api-dev-proxy/index.html">44. 开发者调用 OpenAI / Anthropic API 时如何避免本地请求超时</a>
+            <p class="directory-desc">在 Python / Node.js 本地调试脚本调用海外大模型 API 总是报 ConnectTimeout？解析环境变量代理、undici/httpx 适配与地区要求。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">AI 与远程办公</span>
+            <a class="btn btn-outline btn-sm" href="openai-api-dev-proxy/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="AI 与远程办公" data-filter-item="科研人员检索 google scholar、arxiv 与下载文献的流量预算指南 ai 与远程办公 高校师生每天用 google scholar 搜论文、下载 pdf 文献和访问 github 需要多少机场流量？避开“人机验证”的节点筛选建议。">
+          <div class="directory-main">
+            <a class="directory-title" href="google-scholar-arxiv/index.html">45. 科研人员检索 Google Scholar、arXiv 与下载文献的流量预算指南</a>
+            <p class="directory-desc">高校师生每天用 Google Scholar 搜论文、下载 PDF 文献和访问 GitHub 需要多少机场流量？避开“人机验证”的节点筛选建议。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">AI 与远程办公</span>
+            <a class="btn btn-outline btn-sm" href="google-scholar-arxiv/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="AI 与远程办公" data-filter-item="解决 github 克隆代码慢、release 下载中断的分流与代理建议 ai 与远程办公 解决浏览器打开 github 很快但终端 git clone 只有几十 kb 甚至超时的常见痛点。">
+          <div class="directory-main">
+            <a class="directory-title" href="github-clone-slow-fix/index.html">46. 解决 GitHub 克隆代码慢、Release 下载中断的分流与代理建议</a>
+            <p class="directory-desc">解决浏览器打开 GitHub 很快但终端 git clone 只有几十 KB 甚至超时的常见痛点。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">AI 与远程办公</span>
+            <a class="btn btn-outline btn-sm" href="github-clone-slow-fix/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="AI 与远程办公" data-filter-item="跨国远程会议（zoom / google meet / teams）选专线还是中转机场 ai 与远程办公 远程视频会议最怕丢包导致声音卡成电音或画面掉帧。分析实时音视频对机场线路架构、udp 转发与抖动控制的要求。">
+          <div class="directory-main">
+            <a class="directory-title" href="remote-work-zoom-meet/index.html">47. 跨国远程会议（Zoom / Google Meet / Teams）选专线还是中转机场</a>
+            <p class="directory-desc">远程视频会议最怕丢包导致声音卡成电音或画面掉帧。分析实时音视频对机场线路架构、UDP 转发与抖动控制的要求。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">AI 与远程办公</span>
+            <a class="btn btn-outline btn-sm" href="remote-work-zoom-meet/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="AI 与远程办公" data-filter-item="跨境电商卖家用机场还是独立住宅 vps？场景边界与合规提醒 ai 与远程办公 做 amazon、shopify 或海外社媒运营时，什么时候可以用共享机场查竞品资料，什么时候必须上独立静态住宅环境？">
+          <div class="directory-main">
+            <a class="directory-title" href="cross-border-ecommerce/index.html">48. 跨境电商卖家用机场还是独立住宅 VPS？场景边界与合规提醒</a>
+            <p class="directory-desc">做 Amazon、Shopify 或海外社媒运营时，什么时候可以用共享机场查竞品资料，什么时候必须上独立静态住宅环境？</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">AI 与远程办公</span>
+            <a class="btn btn-outline btn-sm" href="cross-border-ecommerce/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="AI 与远程办公" data-filter-item="什么是双 isp 原生落地？它对 ai 与海外账号风控有何实际意义 ai 与远程办公 在机场介绍中常看到的“双 isp 落地”、“原生 ip”和普通数据中心（idc）机房 ip 有何不同？用通俗语言讲清背后的 ip 信誉度逻辑。">
+          <div class="directory-main">
+            <a class="directory-title" href="dual-isp-vs-datacenter/index.html">49. 什么是双 ISP 原生落地？它对 AI 与海外账号风控有何实际意义</a>
+            <p class="directory-desc">在机场介绍中常看到的“双 ISP 落地”、“原生 IP”和普通数据中心（IDC）机房 IP 有何不同？用通俗语言讲清背后的 IP 信誉度逻辑。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">AI 与远程办公</span>
+            <a class="btn btn-outline btn-sm" href="dual-isp-vs-datacenter/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="协议与底层原理" data-filter-item="vless 与 trojan 协议深度对比：2026 年主流机场为何普遍转向它们 协议与底层原理 微风网络、暮光网络、浪网 wavenet、萤火虫与全球云均主力支持 vless 或 trojan。解析两种现代代理协议在 tls 伪装与连接性能上的异同。">
+          <div class="directory-main">
+            <a class="directory-title" href="vless-vs-trojan/index.html">50. VLESS 与 Trojan 协议深度对比：2026 年主流机场为何普遍转向它们</a>
+            <p class="directory-desc">微风网络、暮光网络、浪网 WaveNet、萤火虫与全球云均主力支持 VLESS 或 Trojan。解析两种现代代理协议在 TLS 伪装与连接性能上的异同。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">协议与底层原理</span>
+            <a class="btn btn-outline btn-sm" href="vless-vs-trojan/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="协议与底层原理" data-filter-item="hysteria2 协议有什么特点？高丢包环境下提速优势与 udp qos 限制 协议与底层原理 隐形人等机场提供的 hysteria2 协议是什么原理？解析基于 quic/udp 的暴力抗丢包加速机制，以及为何移动/校园网偶发 udp 限速时需要切回 tcp。">
+          <div class="directory-main">
+            <a class="directory-title" href="hysteria2-pros-cons/index.html">51. Hysteria2 协议有什么特点？高丢包环境下提速优势与 UDP QoS 限制</a>
+            <p class="directory-desc">隐形人等机场提供的 Hysteria2 协议是什么原理？解析基于 QUIC/UDP 的暴力抗丢包加速机制，以及为何移动/校园网偶发 UDP 限速时需要切回 TCP。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">协议与底层原理</span>
+            <a class="btn btn-outline btn-sm" href="hysteria2-pros-cons/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="协议与底层原理" data-filter-item="为什么 2026 年很多 iepl/iplc 专线机场依然主力采用 shadowsocks 协议与底层原理 都说 shadowsocks 过时了，为什么无忧、跨界、灵猫、闪跃、隐形人等专线机场依然主打 ss？解析内网专线环境与直连环境的本质差异。">
+          <div class="directory-main">
+            <a class="directory-title" href="shadowsocks-still-relevant/index.html">52. 为什么 2026 年很多 IEPL/IPLC 专线机场依然主力采用 Shadowsocks</a>
+            <p class="directory-desc">都说 Shadowsocks 过时了，为什么无忧、跨界、灵猫、闪跃、隐形人等专线机场依然主打 SS？解析内网专线环境与直连环境的本质差异。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">协议与底层原理</span>
+            <a class="btn btn-outline btn-sm" href="shadowsocks-still-relevant/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="协议与底层原理" data-filter-item="从 vmess 到 vless 演进了什么？为何时间同步对 v2ray 如此关键 协议与底层原理 理解 v2ray 家族中的 vmess 与新一代 vless 差异，以及为什么电脑系统时间偏差超过 90 秒会导致节点全部握手失败。">
+          <div class="directory-main">
+            <a class="directory-title" href="vmess-vs-vless/index.html">53. 从 VMess 到 VLESS 演进了什么？为何时间同步对 V2Ray 如此关键</a>
+            <p class="directory-desc">理解 V2Ray 家族中的 VMess 与新一代 VLESS 差异，以及为什么电脑系统时间偏差超过 90 秒会导致节点全部握手失败。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">协议与底层原理</span>
+            <a class="btn btn-outline btn-sm" href="vmess-vs-vless/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="协议与底层原理" data-filter-item="vless + reality 免域名伪装技术原理通俗讲解 协议与底层原理 不用专业术语堆砌，用通俗例子讲清 vless reality 是如何借用大厂合法 tls 握手特征实现高隐蔽抗探测的。">
+          <div class="directory-main">
+            <a class="directory-title" href="reality-tls-explained/index.html">54. VLESS + Reality 免域名伪装技术原理通俗讲解</a>
+            <p class="directory-desc">不用专业术语堆砌，用通俗例子讲清 VLESS Reality 是如何借用大厂合法 TLS 握手特征实现高隐蔽抗探测的。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">协议与底层原理</span>
+            <a class="btn btn-outline btn-sm" href="reality-tls-explained/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="协议与底层原理" data-filter-item="iepl 内网专线与普通 bgp 中转机场在晚高峰的本质架构差别 协议与底层原理 为什么都是国内中转，全 iepl/iplc 纯专线买 ¥24–¥48/月，而普通公网中转只要几块到二十元？从物理路径与抗拥堵能力彻底讲透。">
+          <div class="directory-main">
+            <a class="directory-title" href="iepl-vs-transit/index.html">55. IEPL 内网专线与普通 BGP 中转机场在晚高峰的本质架构差别</a>
+            <p class="directory-desc">为什么都是国内中转，全 IEPL/IPLC 纯专线买 ¥24–¥48/月，而普通公网中转只要几块到二十元？从物理路径与抗拥堵能力彻底讲透。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">协议与底层原理</span>
+            <a class="btn btn-outline btn-sm" href="iepl-vs-transit/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="协议与底层原理" data-filter-item="什么是 bgp 多线中转？入口与落地分离的设计逻辑 协议与底层原理 为什么机场节点名称里常写着“深圳电信”、“上海移动”、“广港中转”？解析入口服务器（entry）与落地服务器（exit）解耦的作用。">
+          <div class="directory-main">
+            <a class="directory-title" href="anycast-and-bgp-routing/index.html">56. 什么是 BGP 多线中转？入口与落地分离的设计逻辑</a>
+            <p class="directory-desc">为什么机场节点名称里常写着“深圳电信”、“上海移动”、“广港中转”？解析入口服务器（Entry）与落地服务器（Exit）解耦的作用。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">协议与底层原理</span>
+            <a class="btn btn-outline btn-sm" href="anycast-and-bgp-routing/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="协议与底层原理" data-filter-item="clash 客户端中 fake-ip 模式与 redir-host 模式的差异解析 协议与底层原理 在 openclash 或 clash 配置文件中看到的 enhanced-mode: fake-ip 和 redir-host 到底有什么区别？选哪一个更好？">
+          <div class="directory-main">
+            <a class="directory-title" href="fake-ip-vs-redir-host/index.html">57. Clash 客户端中 Fake-IP 模式与 Redir-Host 模式的差异解析</a>
+            <p class="directory-desc">在 OpenClash 或 Clash 配置文件中看到的 enhanced-mode: fake-ip 和 redir-host 到底有什么区别？选哪一个更好？</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">协议与底层原理</span>
+            <a class="btn btn-outline btn-sm" href="fake-ip-vs-redir-host/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="协议与底层原理" data-filter-item="系统代理（system proxy）和 tun 虚拟网卡模式该如何选择 协议与底层原理 clash verge rev 设置里“系统代理”和“tun 模式”两个开关到底开哪一个？对比两者耗电量、权限需求与软件覆盖范围。">
+          <div class="directory-main">
+            <a class="directory-title" href="tun-mode-vs-system-proxy/index.html">58. 系统代理（System Proxy）和 TUN 虚拟网卡模式该如何选择</a>
+            <p class="directory-desc">Clash Verge Rev 设置里“系统代理”和“TUN 模式”两个开关到底开哪一个？对比两者耗电量、权限需求与软件覆盖范围。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">协议与底层原理</span>
+            <a class="btn btn-outline btn-sm" href="tun-mode-vs-system-proxy/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="协议与底层原理" data-filter-item="代理里的 full cone nat 与 udp 转发对语音通话有什么影响 协议与底层原理 为什么有些节点网页秒开，但一进 discord 语音频道或 telegram 语音通话就一直连不上？解析 udp 转发支持与 nat 类型。">
+          <div class="directory-main">
+            <a class="directory-title" href="udp-nat-type-explained/index.html">59. 代理里的 Full Cone NAT 与 UDP 转发对语音通话有什么影响</a>
+            <p class="directory-desc">为什么有些节点网页秒开，但一进 Discord 语音频道或 Telegram 语音通话就一直连不上？解析 UDP 转发支持与 NAT 类型。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">协议与底层原理</span>
+            <a class="btn btn-outline btn-sm" href="udp-nat-type-explained/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="协议与底层原理" data-filter-item="什么是 tls 指纹（utls）？客户端模拟浏览器指纹有什么用 协议与底层原理 在 vless 或 trojan 高级参数里经常看到的 client-fingerprint: chrome 是什么意思？科普 tls 握手特征与伪装原理。">
+          <div class="directory-main">
+            <a class="directory-title" href="tls-fingerprint-utls/index.html">60. 什么是 TLS 指纹（uTLS）？客户端模拟浏览器指纹有什么用</a>
+            <p class="directory-desc">在 VLESS 或 Trojan 高级参数里经常看到的 client-fingerprint: chrome 是什么意思？科普 TLS 握手特征与伪装原理。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">协议与底层原理</span>
+            <a class="btn btn-outline btn-sm" href="tls-fingerprint-utls/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="协议与底层原理" data-filter-item="为什么有时打开 youtube 很慢？禁用浏览器 quic 试验排查方法 协议与底层原理 测速几百兆但 chrome 打开 youtube 首屏或快进加载却转半天？有时是因为浏览器默认启用了走 udp 的 http/3 quic 协议。">
+          <div class="directory-main">
+            <a class="directory-title" href="quic-http3-blocking/index.html">61. 为什么有时打开 YouTube 很慢？禁用浏览器 QUIC 试验排查方法</a>
+            <p class="directory-desc">测速几百兆但 Chrome 打开 YouTube 首屏或快进加载却转半天？有时是因为浏览器默认启用了走 UDP 的 HTTP/3 QUIC 协议。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">协议与底层原理</span>
+            <a class="btn btn-outline btn-sm" href="quic-http3-blocking/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="看懂“¥7/月起”的年付折算口径：单月付、季付与年付的真实门槛对比 价格与流量核算 买套餐时看到“¥7/月”或“¥8/月”，点进去结账却要付一年？教你看懂年付折算定价口径，避免首次下单预期偏差。">
+          <div class="directory-main">
+            <a class="directory-title" href="annual-amortized-trap/index.html">62. 看懂“¥7/月起”的年付折算口径：单月付、季付与年付的真实门槛对比</a>
+            <p class="directory-desc">买套餐时看到“¥7/月”或“¥8/月”，点进去结账却要付一年？教你看懂年付折算定价口径，避免首次下单预期偏差。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="annual-amortized-trap/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="不限时流量包（如飞v ¥29/200gb）如何最大化利用寿命？ 价格与流量核算 买了不过期、不清零的不限时流量包后，怎样用才不会几个月就莫名消耗光？配合分应用代理与规则分流能用上一整年。">
+          <div class="directory-main">
+            <a class="directory-title" href="unlimited-time-traffic-guide/index.html">63. 不限时流量包（如飞V ¥29/200GB）如何最大化利用寿命？</a>
+            <p class="directory-desc">买了不过期、不清零的不限时流量包后，怎样用才不会几个月就莫名消耗光？配合分应用代理与规则分流能用上一整年。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="unlimited-time-traffic-guide/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="我的机场流量为什么掉得特别快？后台偷跑流量的 6 大元凶 价格与流量核算 明明只刷了几分钟网页，面板后台却提示一天消耗了几十 gb？逐一排查导致机场流量暴走的常见元凶。">
+          <div class="directory-main">
+            <a class="directory-title" href="traffic-consumption-audit/index.html">64. 我的机场流量为什么掉得特别快？后台偷跑流量的 6 大元凶</a>
+            <p class="directory-desc">明明只刷了几分钟网页，面板后台却提示一天消耗了几十 GB？逐一排查导致机场流量暴走的常见元凶。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="traffic-consumption-audit/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="云盘同步（onedrive / google drive / icloud）走代理的流量消耗警示 价格与流量核算 很多办公族刚换了新电脑，开启代理后 onedrive 和 icloud 自动拉取几十 gb 历史文件，瞬间榨干整月机场套餐。">
+          <div class="directory-main">
+            <a class="directory-title" href="icloud-onedrive-traffic/index.html">65. 云盘同步（OneDrive / Google Drive / iCloud）走代理的流量消耗警示</a>
+            <p class="directory-desc">很多办公族刚换了新电脑，开启代理后 OneDrive 和 iCloud 自动拉取几十 GB 历史文件，瞬间榨干整月机场套餐。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="icloud-onedrive-traffic/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="steam / epic 游戏更新千万别走代理！clash 规则防误伤设置 价格与流量核算 挂着机场打开 steam 逛商店顺便点了更新，结果 60gb 游戏包把一个月套餐全扣光？教你确认 steam 下载域名走直连。">
+          <div class="directory-main">
+            <a class="directory-title" href="steam-game-update-rules/index.html">66. Steam / Epic 游戏更新千万别走代理！Clash 规则防误伤设置</a>
+            <p class="directory-desc">挂着机场打开 Steam 逛商店顺便点了更新，结果 60GB 游戏包把一个月套餐全扣光？教你确认 Steam 下载域名走直连。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="steam-game-update-rules/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="月费 10 元以内的机场有哪些？飞v、微风、飞猫云与萤火虫参数横评 价格与流量核算 十元以内起步的 4 款机场怎么选？详细对比飞v (¥4.9/月)、微风网络 (¥8/月)、飞猫云 (¥7年折) 与萤火虫 (¥8年折) 的真实单月门槛差异。">
+          <div class="directory-main">
+            <a class="directory-title" href="low-budget-under-10/index.html">67. 月费 10 元以内的机场有哪些？飞V、微风、飞猫云与萤火虫参数横评</a>
+            <p class="directory-desc">十元以内起步的 4 款机场怎么选？详细对比飞V (¥4.9/月)、微风网络 (¥8/月)、飞猫云 (¥7年折) 与萤火虫 (¥8年折) 的真实单月门槛差异。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="low-budget-under-10/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="20 元左右主流价位横评：无忧、暮光、跨界、灵动云与全球云怎么选 价格与流量核算 20 元月付是中文机场竞争最激烈的主力区间。对比无忧 (¥19)、暮光 (¥20)、跨界 (¥20)、灵动云 (¥20) 与全球云 (¥20) 的线路、协议与地区差异。">
+          <div class="directory-main">
+            <a class="directory-title" href="mid-tier-20-yuan-compare/index.html">68. 20 元左右主流价位横评：无忧、暮光、跨界、灵动云与全球云怎么选</a>
+            <p class="directory-desc">20 元月付是中文机场竞争最激烈的主力区间。对比无忧 (¥19)、暮光 (¥20)、跨界 (¥20)、灵动云 (¥20) 与全球云 (¥20) 的线路、协议与地区差异。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="mid-tier-20-yuan-compare/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="24–30 元纯专线与多设备梯队对比：隐形人、闪跃、灵猫、梯子云、浪网 价格与流量核算 预算提升到每月 24–30 元后能买到什么配置？对比隐形人、闪跃 flashleap、灵猫、梯子云 laddercloud 与浪网 wavenet。">
+          <div class="directory-main">
+            <a class="directory-title" href="premium-24-to-30-compare/index.html">69. 24–30 元纯专线与多设备梯队对比：隐形人、闪跃、灵猫、梯子云、浪网</a>
+            <p class="directory-desc">预算提升到每月 24–30 元后能买到什么配置？对比隐形人、闪跃 FlashLeap、灵猫、梯子云 LadderCloud 与浪网 WaveNet。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="premium-24-to-30-compare/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="每月需要 300gb–500gb 大流量看 4k 视频？进阶大流量套餐成本核算 价格与流量核算 重度 4k 追剧、大模型镜像下载或家庭共享每月动辄 300gb 以上流量，对比微风进阶版、飞猫云、隐形人、闪跃与梯子云的进阶档单价。">
+          <div class="directory-main">
+            <a class="directory-title" href="300gb-plus-heavy-users/index.html">70. 每月需要 300GB–500GB 大流量看 4K 视频？进阶大流量套餐成本核算</a>
+            <p class="directory-desc">重度 4K 追剧、大模型镜像下载或家庭共享每月动辄 300GB 以上流量，对比微风进阶版、飞猫云、隐形人、闪跃与梯子云的进阶档单价。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="300gb-plus-heavy-users/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="为什么不要用网上搜到的“永久免费 vpn / 免费公益节点”？隐私与安全隐患 价格与流量核算 服务器与跨境专线都需要真实硬件成本。解析“免费 vpn”与来路不明公开订阅池在流量窃听、广告注入与账户被盗上的现实风险。">
+          <div class="directory-main">
+            <a class="directory-title" href="why-free-vpn-dangerous/index.html">71. 为什么不要用网上搜到的“永久免费 VPN / 免费公益节点”？隐私与安全隐患</a>
+            <p class="directory-desc">服务器与跨境专线都需要真实硬件成本。解析“免费 VPN”与来路不明公开订阅池在流量窃听、广告注入与账户被盗上的现实风险。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="why-free-vpn-dangerous/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="300mbps、500mbps 与 1000mbps 端口速率在实际家庭宽带中的差异 价格与流量核算 家用宽带是 300m 还是 1000m？需要为了 1000mbps 端口多花一倍钱买进阶套餐吗？从日常应用带宽需求客观评估。">
+          <div class="directory-main">
+            <a class="directory-title" href="bandwidth-cap-300-vs-1000/index.html">72. 300Mbps、500Mbps 与 1000Mbps 端口速率在实际家庭宽带中的差异</a>
+            <p class="directory-desc">家用宽带是 300M 还是 1000M？需要为了 1000Mbps 端口多花一倍钱买进阶套餐吗？从日常应用带宽需求客观评估。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="bandwidth-cap-300-vs-1000/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="价格与流量核算" data-filter-item="下单前看一眼服务条款（tos）：不退款规则与滥用封号红线 价格与流量核算 大多数机场属于虚拟数字即时消费服务，购买前请务必确认退款政策以及严禁 bt/pt 下载、扫描爆破、传播订阅等封号红线。">
+          <div class="directory-main">
+            <a class="directory-title" href="refund-and-tos-check/index.html">73. 下单前看一眼服务条款（TOS）：不退款规则与滥用封号红线</a>
+            <p class="directory-desc">大多数机场属于虚拟数字即时消费服务，购买前请务必确认退款政策以及严禁 BT/PT 下载、扫描爆破、传播订阅等封号红线。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">价格与流量核算</span>
+            <a class="btn btn-outline btn-sm" href="refund-and-tos-check/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="安全与故障排查" data-filter-item="高仿机场官网钓鱼手法揭秘：如何核对官方入口防止交智商税 安全与故障排查 在搜索引擎搜某机场名字点进第一条广告，界面一模一样付了钱却给个假订阅？揭秘机场钓鱼站套路与真实官网核验方法。">
+          <div class="directory-main">
+            <a class="directory-title" href="phishing-airport-domains/index.html">74. 高仿机场官网钓鱼手法揭秘：如何核对官方入口防止交智商税</a>
+            <p class="directory-desc">在搜索引擎搜某机场名字点进第一条广告，界面一模一样付了钱却给个假订阅？揭秘机场钓鱼站套路与真实官网核验方法。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">安全与故障排查</span>
+            <a class="btn btn-outline btn-sm" href="phishing-airport-domains/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="安全与故障排查" data-filter-item="警惕被植入后门的“魔改破解版代理软件”！安全下载源核查清单 安全与故障排查 历史上曾多次爆发在非官方下载站假冒 clash 安装包里捆绑木马盗取浏览器密码与数字钱包的事件。学习核对正版开源客户端来源。">
+          <div class="directory-main">
+            <a class="directory-title" href="malicious-clash-clients/index.html">75. 警惕被植入后门的“魔改破解版代理软件”！安全下载源核查清单</a>
+            <p class="directory-desc">历史上曾多次爆发在非官方下载站假冒 Clash 安装包里捆绑木马盗取浏览器密码与数字钱包的事件。学习核对正版开源客户端来源。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">安全与故障排查</span>
+            <a class="btn btn-outline btn-sm" href="malicious-clash-clients/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="安全与故障排查" data-filter-item="注册机场与面板账号的密码隔离习惯与邮箱隐私保护建议 安全与故障排查 注册机场面板时应该用常用邮箱和常用密码吗？建立撞库防御习惯，保护自己的主力邮箱、github 与金融账户安全。">
+          <div class="directory-main">
+            <a class="directory-title" href="password-hygiene-airports/index.html">76. 注册机场与面板账号的密码隔离习惯与邮箱隐私保护建议</a>
+            <p class="directory-desc">注册机场面板时应该用常用邮箱和常用密码吗？建立撞库防御习惯，保护自己的主力邮箱、GitHub 与金融账户安全。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">安全与故障排查</span>
+            <a class="btn btn-outline btn-sm" href="password-hygiene-airports/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="安全与故障排查" data-filter-item="订阅链接千万不要发给别人或传到公开网盘！泄露后的应急重置方法 安全与故障排查 订阅 url 相当于你的节点通行证和流量钱包钥匙。了解如何避免泄露，以及一旦怀疑被他人使用后如何在官网面板立即重置订阅。">
+          <div class="directory-main">
+            <a class="directory-title" href="subscription-url-leak/index.html">77. 订阅链接千万不要发给别人或传到公开网盘！泄露后的应急重置方法</a>
+            <p class="directory-desc">订阅 URL 相当于你的节点通行证和流量钱包钥匙。了解如何避免泄露，以及一旦怀疑被他人使用后如何在官网面板立即重置订阅。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">安全与故障排查</span>
+            <a class="btn btn-outline btn-sm" href="subscription-url-leak/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="安全与故障排查" data-filter-item="客户端所有节点突然全部超时（timeout）的 7 步快速排查顺序 安全与故障排查 早上还能用，下午突然所有节点延迟测试全部显示 timeout？不要慌，按这 7 步顺序 2 分钟找出是本地断网、系统时间、流量用完还是订阅需要更新。">
+          <div class="directory-main">
+            <a class="directory-title" href="all-nodes-timeout-fix/index.html">78. 客户端所有节点突然全部超时（Timeout）的 7 步快速排查顺序</a>
+            <p class="directory-desc">早上还能用，下午突然所有节点延迟测试全部显示 Timeout？不要慌，按这 7 步顺序 2 分钟找出是本地断网、系统时间、流量用完还是订阅需要更新。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">安全与故障排查</span>
+            <a class="btn btn-outline btn-sm" href="all-nodes-timeout-fix/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="安全与故障排查" data-filter-item="clash / shadowrocket 更新订阅失败报错的常见原因与解决办法 安全与故障排查 在客户端点击更新订阅弹出 network error、403 forbidden 或解析失败？提供不走代理拉取、开启代理更新及复制新链接三大解法。">
+          <div class="directory-main">
+            <a class="directory-title" href="subscription-update-failed/index.html">79. Clash / Shadowrocket 更新订阅失败报错的常见原因与解决办法</a>
+            <p class="directory-desc">在客户端点击更新订阅弹出 Network Error、403 Forbidden 或解析失败？提供不走代理拉取、开启代理更新及复制新链接三大解法。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">安全与故障排查</span>
+            <a class="btn btn-outline btn-sm" href="subscription-update-failed/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="安全与故障排查" data-filter-item="电脑系统时间慢了 2 分钟导致 v2ray / trojan 全部连不上怎么办 安全与故障排查 很多人在安装 windows + linux 双系统或更换 cmos 电池后遇到梯子莫名其妙全挂，其实元凶只是系统时间快慢偏差超过了 90 秒。">
+          <div class="directory-main">
+            <a class="directory-title" href="system-clock-skew-error/index.html">80. 电脑系统时间慢了 2 分钟导致 V2Ray / Trojan 全部连不上怎么办</a>
+            <p class="directory-desc">很多人在安装 Windows + Linux 双系统或更换 CMOS 电池后遇到梯子莫名其妙全挂，其实元凶只是系统时间快慢偏差超过了 90 秒。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">安全与故障排查</span>
+            <a class="btn btn-outline btn-sm" href="system-clock-skew-error/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="安全与故障排查" data-filter-item="关闭代理客户端后浏览器打不开任何网页？系统代理残留修复步骤 安全与故障排查 电脑突然蓝屏或强行在任务管理器杀掉 clash/v2rayn 后，微信能发消息但 chrome/edge 提示无法连接代理服务器怎么恢复？">
+          <div class="directory-main">
+            <a class="directory-title" href="kill-switch-network-fix/index.html">81. 关闭代理客户端后浏览器打不开任何网页？系统代理残留修复步骤</a>
+            <p class="directory-desc">电脑突然蓝屏或强行在任务管理器杀掉 Clash/v2rayN 后，微信能发消息但 Chrome/Edge 提示无法连接代理服务器怎么恢复？</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">安全与故障排查</span>
+            <a class="btn btn-outline btn-sm" href="kill-switch-network-fix/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="安全与故障排查" data-filter-item="浏览器 webrtc 真实 ip 泄露检测与关闭方法科普 安全与故障排查 在挂着海外节点时，有些高敏感测试网站依然通过 webrtc 探测到了本地真实公网/内网 ip？了解 webrtc 机制与浏览器设置。">
+          <div class="directory-main">
+            <a class="directory-title" href="browser-webrtc-leak/index.html">82. 浏览器 WebRTC 真实 IP 泄露检测与关闭方法科普</a>
+            <p class="directory-desc">在挂着海外节点时，有些高敏感测试网站依然通过 WebRTC 探测到了本地真实公网/内网 IP？了解 WebRTC 机制与浏览器设置。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">安全与故障排查</span>
+            <a class="btn btn-outline btn-sm" href="browser-webrtc-leak/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="安全与故障排查" data-filter-item="机场突然失联或跑路前的常见信号及用户止损预案 安全与故障排查 提前识别异常信号，保护资金安全与业务连续性：大力度超低折多年充值、公告停更、工单长期无人回复及备胎应急方案。">
+          <div class="directory-main">
+            <a class="directory-title" href="airport-exit-audit/index.html">83. 机场突然失联或跑路前的常见信号及用户止损预案</a>
+            <p class="directory-desc">提前识别异常信号，保护资金安全与业务连续性：大力度超低折多年充值、公告停更、工单长期无人回复及备胎应急方案。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">安全与故障排查</span>
+            <a class="btn btn-outline btn-sm" href="airport-exit-audit/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="安全与故障排查" data-filter-item="在线支付购买机场套餐时的基本隐私与风控提示 安全与故障排查 使用第三方聚合支付购买月付套餐时偶尔遇到弹窗提示风险拦截怎么办？理性区分正常支付渠道风控与真假网站风险。">
+          <div class="directory-main">
+            <a class="directory-title" href="wechat-alipay-payment-safety/index.html">84. 在线支付购买机场套餐时的基本隐私与风控提示</a>
+            <p class="directory-desc">使用第三方聚合支付购买月付套餐时偶尔遇到弹窗提示风险拦截怎么办？理性区分正常支付渠道风控与真假网站风险。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">安全与故障排查</span>
+            <a class="btn btn-outline btn-sm" href="wechat-alipay-payment-safety/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="安全与故障排查" data-filter-item="跨境网络工具合法合规使用边界与科研/办公自律说明 安全与故障排查 明确技术学习、学术文献查阅、跨境开发文档访问与涉外正常业务的使用前提，提醒读者严守所在地法律法规。">
+          <div class="directory-main">
+            <a class="directory-title" href="lawful-compliance-reminder/index.html">85. 跨境网络工具合法合规使用边界与科研/办公自律说明</a>
+            <p class="directory-desc">明确技术学习、学术文献查阅、跨境开发文档访问与涉外正常业务的使用前提，提醒读者严守所在地法律法规。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">安全与故障排查</span>
+            <a class="btn btn-outline btn-sm" href="lawful-compliance-reminder/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="苹果用户纠结买 shadowrocket 还是 stash？两款主流 ios 客户端定位对比 客户端与场景精选 iphone / ipad 上 shadowrocket（小火箭 $2.99）和 stash（兼容 clash yaml）到底买哪一个？从价格、规则生态与新手门槛全面对比。">
+          <div class="directory-main">
+            <a class="directory-title" href="ios-shadowrocket-vs-stash/index.html">86. 苹果用户纠结买 Shadowrocket 还是 Stash？两款主流 iOS 客户端定位对比</a>
+            <p class="directory-desc">iPhone / iPad 上 Shadowrocket（小火箭 $2.99）和 Stash（兼容 Clash YAML）到底买哪一个？从价格、规则生态与新手门槛全面对比。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="ios-shadowrocket-vs-stash/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="桌面端开源客户端 clash verge rev 与 flclash 怎么选 客户端与场景精选 原版 clash for windows 停更后，电脑端最推荐的两个开源替代品 clash verge rev 与 flclash 在界面、tun 模式与规则编辑上的区别。">
+          <div class="directory-main">
+            <a class="directory-title" href="clash-verge-vs-flclash/index.html">87. 桌面端开源客户端 Clash Verge Rev 与 FlClash 怎么选</a>
+            <p class="directory-desc">原版 Clash for Windows 停更后，电脑端最推荐的两个开源替代品 Clash Verge Rev 与 FlClash 在界面、TUN 模式与规则编辑上的区别。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="clash-verge-vs-flclash/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="安卓手机用 v2rayng 还是 clash meta？轻量单节点与规则分流抉择 客户端与场景精选 android 安卓用户安装软件二选一：clash meta for android 策略组丰富，v2rayng 极度轻量且支持分应用代理，各适合什么人？">
+          <div class="directory-main">
+            <a class="directory-title" href="v2rayng-vs-clashmeta/index.html">88. 安卓手机用 v2rayNG 还是 Clash Meta？轻量单节点与规则分流抉择</a>
+            <p class="directory-desc">Android 安卓用户安装软件二选一：Clash Meta for Android 策略组丰富，v2rayNG 极度轻量且支持分应用代理，各适合什么人？</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="v2rayng-vs-clashmeta/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="家庭 5–8 台设备共用选哪家？对比隐形人、浪网 wavenet 与微风进阶版 客户端与场景精选 一个人就有手机、ipad、笔记本、台式机加公司电脑，或者夫妻两人共用需要 6–8 台同时在线？盘点设备上限最宽裕的方案。">
+          <div class="directory-main">
+            <a class="directory-title" href="multi-device-family-plan/index.html">89. 家庭 5–8 台设备共用选哪家？对比隐形人、浪网 WaveNet 与微风进阶版</a>
+            <p class="directory-desc">一个人就有手机、iPad、笔记本、台式机加公司电脑，或者夫妻两人共用需要 6–8 台同时在线？盘点设备上限最宽裕的方案。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="multi-device-family-plan/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="m 系列芯片 macbook 外出办公省电与睡眠唤醒不断流设置经验 客户端与场景精选 使用 apple silicon (m1/m2/m3/m4) macbook 合盖休眠再打开后代理断流、或者客户端耗电过快？实用优化设置分享。">
+          <div class="directory-main">
+            <a class="directory-title" href="mac-m-series-proxy-tips/index.html">90. M 系列芯片 MacBook 外出办公省电与睡眠唤醒不断流设置经验</a>
+            <p class="directory-desc">使用 Apple Silicon (M1/M2/M3/M4) MacBook 合盖休眠再打开后代理断流、或者客户端耗电过快？实用优化设置分享。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="mac-m-series-proxy-tips/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="ipad 搭配 apple pencil 看海外网课与查阅外文 pdf 的流量方案 客户端与场景精选 用 ipad 看 youtube 公开课（如 mit/stanford 公开课）和在浏览器查文献，选哪种流量档位和客户端配置最合适？">
+          <div class="directory-main">
+            <a class="directory-title" href="ipad-pro-study-proxy/index.html">91. iPad 搭配 Apple Pencil 看海外网课与查阅外文 PDF 的流量方案</a>
+            <p class="directory-desc">用 iPad 看 YouTube 公开课（如 MIT/Stanford 公开课）和在浏览器查文献，选哪种流量档位和客户端配置最合适？</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="ipad-pro-study-proxy/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="出国留学前与回国短期探亲期间的网络节点切换建议 客户端与场景精选 留学生假期回国探亲 1–2 个月需要临时访问学校邮箱和学术系统，或者准备出国前提前测试海外软件该如何选套餐？">
+          <div class="directory-main">
+            <a class="directory-title" href="overseas-study-return-note/index.html">92. 出国留学前与回国短期探亲期间的网络节点切换建议</a>
+            <p class="directory-desc">留学生假期回国探亲 1–2 个月需要临时访问学校邮箱和学术系统，或者准备出国前提前测试海外软件该如何选套餐？</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="overseas-study-return-note/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="学术与技术检索对比：何时需要切换海外搜索与开发者文档直连 客户端与场景精选 日常中文搜索用 bing 已很足够，但在检索 github issues、stackoverflow、官方英文 sdk 文档与前沿论文时该如何配合节点分流？">
+          <div class="directory-main">
+            <a class="directory-title" href="bing-google-search-tips/index.html">93. 学术与技术检索对比：何时需要切换海外搜索与开发者文档直连</a>
+            <p class="directory-desc">日常中文搜索用 Bing 已很足够，但在检索 GitHub Issues、StackOverflow、官方英文 SDK 文档与前沿论文时该如何配合节点分流？</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="bing-google-search-tips/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="2026 机场与梯子使用高频 20 问汇总（从购买到日常维护） 客户端与场景精选 整理新手购买前、配置中、日常使用及售后排查中最常问的高频问题速查表，一站直达对应解决方案。">
+          <div class="directory-main">
+            <a class="directory-title" href="airport-faq-2026/index.html">94. 2026 机场与梯子使用高频 20 问汇总（从购买到日常维护）</a>
+            <p class="directory-desc">整理新手购买前、配置中、日常使用及售后排查中最常问的高频问题速查表，一站直达对应解决方案。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="airport-faq-2026/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="机场云如何核验 14 家服务商数据？公开透明编辑流程说明 客户端与场景精选 介绍机场云 (jichangyun.cc) 从统一数据表提取、交叉核对套餐周期、标明未核实字段到拒绝虚构测速数字的编辑原则。">
+          <div class="directory-main">
+            <a class="directory-title" href="how-we-verify-airport-data/index.html">95. 机场云如何核验 14 家服务商数据？公开透明编辑流程说明</a>
+            <p class="directory-desc">介绍机场云 (jichangyun.cc) 从统一数据表提取、交叉核对套餐周期、标明未核实字段到拒绝虚构测速数字的编辑原则。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="how-we-verify-airport-data/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="单月付、季付与半年付折扣到底差多少？不同稳定性预期下的最优续费周期 客户端与场景精选 已经用完第一个月觉得不错，第二个月续费该继续月付还是改季付/半年付？分析折算收益与资金风险的平衡点。">
+          <div class="directory-main">
+            <a class="directory-title" href="single-month-vs-quarterly/index.html">96. 单月付、季付与半年付折扣到底差多少？不同稳定性预期下的最优续费周期</a>
+            <p class="directory-desc">已经用完第一个月觉得不错，第二个月续费该继续月付还是改季付/半年付？分析折算收益与资金风险的平衡点。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="single-month-vs-quarterly/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="clash verge / mihomo 内核被杀毒软件误报木马的原因与官方校验方法 客户端与场景精选 刚从 github 官方仓库下载的开源客户端被 windows defender 或 360 报毒拦截？解析安全软件误报原因及哈希值核验步骤。">
+          <div class="directory-main">
+            <a class="directory-title" href="windows-defender-false-positive/index.html">97. Clash Verge / Mihomo 内核被杀毒软件误报木马的原因与官方校验方法</a>
+            <p class="directory-desc">刚从 GitHub 官方仓库下载的开源客户端被 Windows Defender 或 360 报毒拦截？解析安全软件误报原因及哈希值核验步骤。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="windows-defender-false-positive/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="如何让微信、网易云音乐和国内银行 app 彻底绕过代理直连不卡顿 客户端与场景精选 开启手机代理后微信传图变慢、手机银行提示当前处于 vpn 环境拦截交易？使用分应用代理或规则分流彻底解决国内 app 干扰。">
+          <div class="directory-main">
+            <a class="directory-title" href="split-tunneling-apps/index.html">98. 如何让微信、网易云音乐和国内银行 App 彻底绕过代理直连不卡顿</a>
+            <p class="directory-desc">开启手机代理后微信传图变慢、手机银行提示当前处于 VPN 环境拦截交易？使用分应用代理或规则分流彻底解决国内 App 干扰。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="split-tunneling-apps/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="客户端 url-test 自动测速选节点好用吗？为什么有时手动固定节点更稳 客户端与场景精选 clash 策略组里常见的“自动选择（url-test）”和“手动选择（select）”怎么选？分析频繁切换出口 ip 对 ai、登录态与流媒体的副作用。">
+          <div class="directory-main">
+            <a class="directory-title" href="node-auto-select-vs-manual/index.html">99. 客户端 url-test 自动测速选节点好用吗？为什么有时手动固定节点更稳</a>
+            <p class="directory-desc">Clash 策略组里常见的“自动选择（url-test）”和“手动选择（select）”怎么选？分析频繁切换出口 IP 对 AI、登录态与流媒体的副作用。</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="node-auto-select-vs-manual/index.html">阅读全文</a>
+          </div>
+        </div>
+        <div class="directory-row" data-cat="客户端与场景精选" data-filter-item="更换新机场时的平滑迁移清单：旧订阅清理、规则备份与流量核对 客户端与场景精选 打算从旧机场换到新服务商时，怎么在无缝过渡的同时避免两个配置冲突、规则丢失或新账号多设备同时冲突？">
+          <div class="directory-main">
+            <a class="directory-title" href="airport-migration-checklist/index.html">100. 更换新机场时的平滑迁移清单：旧订阅清理、规则备份与流量核对</a>
+            <p class="directory-desc">打算从旧机场换到新服务商时，怎么在无缝过渡的同时避免两个配置冲突、规则丢失或新账号多设备同时冲突？</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+            <span class="badge badge-gray">客户端与场景精选</span>
+            <a class="btn btn-outline btn-sm" href="airport-migration-checklist/index.html">阅读全文</a>
+          </div>
+        </div>
       </div>
     </div>
   </main>
@@ -567,18 +1068,31 @@
   <script>
   (function(){
     var inp = document.getElementById("blog-filter-input");
-    var sel = document.getElementById("blog-cat-select");
+    var pills = document.querySelectorAll("#blog-cat-pills .pill-btn");
+    var countEl = document.getElementById("blog-count-label");
+    var activeCat = "";
     function applyFilter(){
       var q = (inp ? inp.value : "").trim().toLowerCase();
-      var cat = sel ? sel.value : "";
-      document.querySelectorAll("#blog-grid [data-filter-item]").forEach(function(el){
-        var okCat = !cat || el.getAttribute("data-cat") === cat;
-        var okText = !q || el.getAttribute("data-filter-item").indexOf(q) !== -1;
-        el.style.display = (okCat && okText) ? "" : "none";
+      var rows = document.querySelectorAll("#blog-list [data-filter-item]");
+      var visible = 0;
+      rows.forEach(function(el){
+        var okCat = !activeCat || el.getAttribute("data-cat") === activeCat;
+        var okText = !q || el.getAttribute("data-filter-item").toLowerCase().indexOf(q) !== -1;
+        var show = okCat && okText;
+        el.style.display = show ? "" : "none";
+        if (show) visible++;
       });
+      if (countEl) countEl.textContent = "显示 " + visible + " / " + rows.length + " 篇";
     }
+    pills.forEach(function(btn){
+      btn.addEventListener("click", function(){
+        pills.forEach(function(b){ b.classList.remove("active"); });
+        btn.classList.add("active");
+        activeCat = btn.getAttribute("data-cat") || "";
+        applyFilter();
+      });
+    });
     if (inp) inp.addEventListener("input", applyFilter);
-    if (sel) sel.addEventListener("change", applyFilter);
   })();
   </script>
 </body>
