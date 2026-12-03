@@ -175,7 +175,7 @@ window.JICHANGYUN_DATA = {
       aiSupport: "ChatGPT、Claude、Perplexity",
       streamingSupport: "Netflix、Disney+、YouTube 4K",
       couponCode: "",
-      affiliateUrl: "https://vip02.kuajieaff.com/#/?code=CpJKZicY",
+      affiliateUrl: "https://vip02.kuajieaff.com/#/?code=gUdHVaoC",
       advantages: ["全专线架构定位且不含低端公网中转", "Shadowsocks 轻量协议移动端省电", "覆盖英国节点"],
       disadvantages: ["月付热门款偶有售罄需补货", "暂无公开优惠码"],
       lastVerified: "2027-12-02"

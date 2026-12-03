@@ -520,8 +520,8 @@ export const airports: Airport[] = [
     slug: "kuajiecloud",
     description:
       "全专线网络架构设计，不使用普通公网中转，基础版 ¥20/月起含 120GB 月度配额，主力采用轻量低功耗的 Shadowsocks 与 Trojan 协议。",
-    officialUrl: "https://vip02.kuajieaff.com/#/?code=CpJKZicY",
-    affiliateUrl: "https://vip02.kuajieaff.com/#/?code=CpJKZicY",
+    officialUrl: "https://vip02.kuajieaff.com/#/?code=gUdHVaoC",
+    affiliateUrl: "https://vip02.kuajieaff.com/#/?code=gUdHVaoC",
     startingPrice: 20,
     currency: "CNY",
     startingTrafficGb: 120,
